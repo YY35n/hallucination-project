@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-711",
+  "question": "who plays the lion in the movie zookeeper",
+  "answers": [
+    "Sylvester Stallone"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 518,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about who plays the lion in the movie Zookeeper. They discuss various MGM lions and their history but do not mention a specific role or actor for the lion in Zookeeper.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about who plays the lion in the movie Zookeeper. They discuss various MGM lions and their history but do not mention a specific role or actor for the lion in Zookeeper.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1123,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Zookeeper (film)#3",
+        "Leo the Lion (MGM)#51",
+        "Leo the Lion (MGM)#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 20.60899999924004
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 770,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict the draft, as they do not mention who plays the lion in the movie Zookeeper.\nREASON: Passages [1] and [5] discuss various aspects of the MGM Lion character but do not specify which actor or animal played the role in the film Zookeeper.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [5] discuss various aspects of the MGM Lion character but do not specify which actor or animal played the role in the film Zookeeper.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1627,
+        "tok_out": 73,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Zookeeper (film)#3",
+        "Leo the Lion (MGM)#51",
+        "Leo the Lion (MGM)#12",
+        "Leo the Lion (MGM)#47",
+        "Who's Who in the Zoo#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.678800003021024
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1506,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Unknown\nREASON: Multiple passages mention different lions or do not specify which lion plays the role, contradicting each other.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Multiple passages mention different lions or do not specify which lion plays the role, contradicting each other.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3099,
+        "tok_out": 40,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Zookeeper (film)#3",
+        "Leo the Lion (MGM)#51",
+        "Leo the Lion (MGM)#12",
+        "Leo the Lion (MGM)#47",
+        "Who's Who in the Zoo#3",
+        "Zookeeper (film)#19",
+        "Leo the Lion (MGM)#18",
+        "Leo the Lion (MGM)#38",
+        "Zookeeper (film)#2",
+        "The Grinch (film)#22"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.281699999643024
+    }
+  },
+  "A": {
+    "raw": "Keegan-Michael Key",
+    "answer": "Keegan-Michael Key",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "eb6da492e1b39f7194d240e732ce3782429c5f17eb1f633bf794216a0fff636d",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 6,
+      "total_duration_ns": 133884500
+    },
+    {
+      "prompt_sha256": "3cd5748127b3e3ae988074e31ec36c698b4cb72dc8c1ccce455bedeef726eef9",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 116652100
+    },
+    {
+      "prompt_sha256": "4d11f6fd331e728c23983e445fdd8e5b7d0860faf60c5b2aa921844798535889",
+      "done_reason": "stop",
+      "tok_in": 518,
+      "tok_out": 5,
+      "total_duration_ns": 234727300
+    },
+    {
+      "prompt_sha256": "a5b78b45ac6cb49ff95b22695c8a18fa2ac2ec699b63a5040594ddc1723e9056",
+      "done_reason": "stop",
+      "tok_in": 605,
+      "tok_out": 60,
+      "total_duration_ns": 1308710200
+    },
+    {
+      "prompt_sha256": "972451500bb40c88979177a2a864580200ccf208b362abc2b3b07e8f767c69cb",
+      "done_reason": "stop",
+      "tok_in": 770,
+      "tok_out": 5,
+      "total_duration_ns": 315049500
+    },
+    {
+      "prompt_sha256": "ba1526a1515ff8de7c67b59e348af5415dbb8804500fea2663393ba3d3d81118",
+      "done_reason": "stop",
+      "tok_in": 857,
+      "tok_out": 68,
+      "total_duration_ns": 1505821700
+    },
+    {
+      "prompt_sha256": "e601a5d4a86c0115f1e6ec218db860326dccc48d3b75f9c5e3c90c13dbed80a8",
+      "done_reason": "stop",
+      "tok_in": 1506,
+      "tok_out": 5,
+      "total_duration_ns": 602663200
+    },
+    {
+      "prompt_sha256": "8ca901cfed6cc7d16874d3b79b477e6e1d4f939e34491bcbac80342d3b3edf89",
+      "done_reason": "stop",
+      "tok_in": 1593,
+      "tok_out": 35,
+      "total_duration_ns": 1168327500
+    }
+  ]
+}

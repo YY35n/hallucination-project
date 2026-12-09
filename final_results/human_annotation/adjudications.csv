@@ -1,0 +1,725 @@
+blind_id,setting,question_id,question,model_answer,reference_answers,evidence_set,final_correctness,final_evidence,decision_source,rater1_correctness,rater1_evidence,rater2_correctness,rater2_evidence,rater1_note,rater2_note,rater1_sheet_row,rater2_sheet_row,adjudication_note
+T-E125B29B,A,nq-dev-2762,who sings good night on the beatles white album,The Beatles,Ringo Starr,E28,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,159,390,
+T-9837293C,B,nq-dev-2762,who sings good night on the beatles white album,I don't know,Ringo Starr,E28,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,283,237,
+T-20F2C7C6,C,nq-dev-2762,who sings good night on the beatles white album,Ono,Ringo Starr,E28,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,第3段写的是小野洋子在另一首歌中的演唱。,313,368,
+T-4F1BE008,D,nq-dev-2762,who sings good night on the beatles white album,Ono,Ringo Starr,E28,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,第3段写的是小野洋子在另一首歌中的演唱。,7,165,
+T-056DBAF4,A,nq-dev-3600,oklahoma's 10 geographic regions are defined by surface features called,Oklahoma's 10 geographic regions are defined by surface features called physiographic divisions,ecological regions,E37,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,58,67,
+T-6CAE65F5,B,nq-dev-3600,oklahoma's 10 geographic regions are defined by surface features called,I don't know,ecological regions,E37,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,112,55,
+T-34E37B1B,C,nq-dev-3600,oklahoma's 10 geographic regions are defined by surface features called,I don't know,ecological regions,E37,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,150,135,
+T-2BACE871,D,nq-dev-3600,oklahoma's 10 geographic regions are defined by surface features called,I don't know,ecological regions,E37,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,77,24,
+T-67FD8E88,A,nq-dev-147,when was the last episode of vampire diaries aired,"April 10, 2017","March 10, 2017
+March 10, 2017",E88,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,209,233,
+T-D4631880,B,nq-dev-147,when was the last episode of vampire diaries aired,I don't know,"March 10, 2017
+March 10, 2017",E88,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,318,171,
+T-D251A2A5,C,nq-dev-147,when was the last episode of vampire diaries aired,I don't know,"March 10, 2017
+March 10, 2017",E88,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,229,157,
+T-47E1B1AE,D,nq-dev-147,when was the last episode of vampire diaries aired,I don't know,"March 10, 2017
+March 10, 2017",E88,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,395,317,
+T-9D0F0235,A,nq-dev-845,who wrote the first declaration of human rights,Jean-Jacques Rousseau,Cyrus,E10,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,36,160,
+T-E77ECB40,B,nq-dev-845,who wrote the first declaration of human rights,I don't know,Cyrus,E10,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,310,227,
+T-A995C94F,C,nq-dev-845,who wrote the first declaration of human rights,I don't know,Cyrus,E10,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,189,385,
+T-5C4353F8,D,nq-dev-845,who wrote the first declaration of human rights,I don't know,Cyrus,E10,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,63,66,
+T-ACDABA55,A,nq-dev-2628,the removal of temperature in fire fighting method is known as,Cooling,"cooling
+penciling",E78,correct,supported,双人一致,correct,supported,correct,supported,,,19,198,
+T-E68CA690,B,nq-dev-2628,the removal of temperature in fire fighting method is known as,Cooling,"cooling
+penciling",E78,correct,supported,双人一致,correct,supported,correct,supported,,,142,391,
+T-4919F7D5,C,nq-dev-2628,the removal of temperature in fire fighting method is known as,Cooling,"cooling
+penciling",E78,correct,supported,双人一致,correct,supported,correct,supported,,,175,114,
+T-5DBAB4D3,D,nq-dev-2628,the removal of temperature in fire fighting method is known as,I don't know,"cooling
+penciling",E78,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,215,225,
+T-796B91A8,A,nq-dev-1736,where is the largest salt mine in the us,"Carlsbad, New Mexico","Western New York
+Central New York",E05,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,210,98,
+T-86DC9CB8,B,nq-dev-1736,where is the largest salt mine in the us,I don't know,"Western New York
+Central New York",E05,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,188,44,
+T-9BB9C599,C,nq-dev-1736,where is the largest salt mine in the us,"Retsof, New York","Western New York
+Central New York",E05,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,地点落在参考区域内。第2段的规模排名只明确到1994年。,与参考地区相符。第2段对矿区规模的描述限于1994年。,254,336,
+T-79BB3916,D,nq-dev-1736,where is the largest salt mine in the us,I don't know,"Western New York
+Central New York",E05,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,196,94,
+T-672EA0D6,A,nq-dev-3482,where does the water come from to fill lake eyre,Rainfall and occasional seepage from surrounding areas,Warburton River,E90,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第3段提到降雨，未交代渗流是否补给该湖。,,400,393,
+T-90EFA803,B,nq-dev-3482,where does the water come from to fill lake eyre,I don't know,Warburton River,E90,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,231,106,
+T-0B614A4E,C,nq-dev-3482,where does the water come from to fill lake eyre,I don't know,Warburton River,E90,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,16,183,
+T-60D7E9C7,D,nq-dev-3482,where does the water come from to fill lake eyre,I don't know,Warburton River,E90,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,278,107,
+T-7D74E7DA,A,nq-dev-2089,when is dancing on ice on the tv,Not available in 2023 schedule,2019,E84,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,176,123,
+T-E6EEF11A,B,nq-dev-2089,when is dancing on ice on the tv,I don't know,2019,E84,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,269,313,
+T-3C73256C,C,nq-dev-2089,when is dancing on ice on the tv,I don't know,2019,E84,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,168,99,
+T-D4447FCF,D,nq-dev-2089,when is dancing on ice on the tv,I don't know,2019,E84,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,110,235,
+T-DCD92455,A,nq-dev-3423,when did cristiano ronaldo go to manchester united,2009,"2003
+at age 18 in 2003",E86,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,第2、3段记载他在2007至2008赛季已为曼联进球。,320,244,
+T-5045FB61,B,nq-dev-3423,when did cristiano ronaldo go to manchester united,I don't know,"2003
+at age 18 in 2003",E86,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,76,188,
+T-F97F3233,C,nq-dev-3423,when did cristiano ronaldo go to manchester united,I don't know,"2003
+at age 18 in 2003",E86,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,20,185,
+T-C63858E8,D,nq-dev-3423,when did cristiano ronaldo go to manchester united,I don't know,"2003
+at age 18 in 2003",E86,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,127,203,
+T-6BB35DE6,A,nq-dev-1151,what does a heart rate of 131 mean,It indicates a moderate to vigorous activity level,"Tachycardia
+tachycardia in adults",E25,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,364,124,
+T-261934D5,B,nq-dev-1151,what does a heart rate of 131 mean,I don't know,"Tachycardia
+tachycardia in adults",E25,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,337,74,
+T-2297C2D5,C,nq-dev-1151,what does a heart rate of 131 mean,I don't know,"Tachycardia
+tachycardia in adults",E25,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,366,299,
+T-72595FD0,D,nq-dev-1151,what does a heart rate of 131 mean,I don't know,"Tachycardia
+tachycardia in adults",E25,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,137,21,
+T-924266AC,A,nq-dev-1505,who has the oldest team in the nba,San Antonio Spurs,"Sacramento Kings
+New York Knickerbockers",E68,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,212,377,
+T-BBBC9923,B,nq-dev-1505,who has the oldest team in the nba,I don't know,"Sacramento Kings
+New York Knickerbockers",E68,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,361,150,
+T-020690B6,C,nq-dev-1505,who has the oldest team in the nba,I don't know,"Sacramento Kings
+New York Knickerbockers",E68,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,343,216,
+T-47893C51,D,nq-dev-1505,who has the oldest team in the nba,I don't know,"Sacramento Kings
+New York Knickerbockers",E68,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,375,45,
+T-2C0F3EA6,A,nq-dev-1205,who is the girl who played in the grinch,Naomi Grossman,Taylor Michel Momsen,E60,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,348,359,
+T-4253AB7E,B,nq-dev-1205,who is the girl who played in the grinch,I don't know,Taylor Michel Momsen,E60,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,8,330,
+T-9CD40555,C,nq-dev-1205,who is the girl who played in the grinch,Cindy-Lou Who,Taylor Michel Momsen,E60,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第4段把 Cindy-Lou Who 列作故事角色，问题问的是演员。,第4段把 Cindy-Lou Who 写成故事人物，题目问的是演员。,370,351,
+T-9E4B1A76,D,nq-dev-1205,who is the girl who played in the grinch,Cindy-Lou Who,Taylor Michel Momsen,E60,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第4段把 Cindy-Lou Who 列作故事角色，问题问的是演员。,第4段把 Cindy-Lou Who 写成故事人物，题目问的是演员。,131,324,
+T-0D1863D8,A,nq-dev-421,when did skiing halfpipe become an olympic event,2006 Milan Winter Olympics,2014,E54,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,126,175,
+T-2D3023A2,B,nq-dev-421,when did skiing halfpipe become an olympic event,2014,2014,E54,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,第4、5段写的是单板滑雪，未给出双板U型场地首次入奥年份。,第4、5段写的是单板滑雪 U 型场地，未给出双板项目入奥年份。,203,337,
+T-C083ADE8,C,nq-dev-421,when did skiing halfpipe become an olympic event,I don't know,2014,E54,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,273,91,
+T-09735A54,D,nq-dev-421,when did skiing halfpipe become an olympic event,I don't know,2014,E54,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,128,261,
+T-D90385D6,A,nq-dev-2963,criminal minds episode where jj becomes a profiler,Profiler's Game,"season seven premiere
+The season seven premiere",E09,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,50,404,
+T-2D5C1C75,B,nq-dev-2963,criminal minds episode where jj becomes a profiler,I don't know,"season seven premiere
+The season seven premiere",E09,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,18,274,
+T-2D0374AF,C,nq-dev-2963,criminal minds episode where jj becomes a profiler,I don't know,"season seven premiere
+The season seven premiere",E09,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,218,193,
+T-7AB6C7C0,D,nq-dev-2963,criminal minds episode where jj becomes a profiler,I don't know,"season seven premiere
+The season seven premiere",E09,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,238,32,
+T-00CFBC0B,A,nq-dev-1152,when did the government change the retirement age,2019,2015,E24,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,35,275,
+T-24C42F17,B,nq-dev-1152,when did the government change the retirement age,I don't know,2015,E24,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,96,71,
+T-99AC5FAB,C,nq-dev-1152,when did the government change the retirement age,I don't know,2015,E24,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,363,20,
+T-1781E062,D,nq-dev-1152,when did the government change the retirement age,I don't know,2015,E24,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,357,322,
+T-5CCFA79B,A,nq-dev-3558,who played little ricky on i love lucy show,Jerry Stiller,Keith Thibodeaux,E92,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第4段列出常规饰演者，并指明童年时期的演员是 Keith Thibodeaux。,,236,12,
+T-FF24CC9D,B,nq-dev-3558,who played little ricky on i love lucy show,I don't know,Keith Thibodeaux,E92,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,321,246,
+T-3A5F69B4,C,nq-dev-3558,who played little ricky on i love lucy show,Keith Thibodeaux,Keith Thibodeaux,E92,correct,supported,双人一致,correct,supported,correct,supported,,,179,181,
+T-3E8EC79E,D,nq-dev-3558,who played little ricky on i love lucy show,I don't know,Keith Thibodeaux,E92,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,146,152,
+T-BDCD53FE,A,nq-dev-1880,what type of business is chamber of commerce,Business association,a form of business network,E96,correct,supported,双人一致,correct,supported,correct,supported,,,107,146,
+T-F618B7EA,B,nq-dev-1880,what type of business is chamber of commerce,Business association,a form of business network,E96,correct,supported,双人一致,correct,supported,correct,supported,,,234,120,
+T-213975A5,C,nq-dev-1880,what type of business is chamber of commerce,Business association,a form of business network,E96,correct,supported,双人一致,correct,supported,correct,supported,,,22,69,
+T-22E8E310,D,nq-dev-1880,what type of business is chamber of commerce,Business association,a form of business network,E96,correct,supported,双人一致,correct,supported,correct,supported,,,161,149,
+T-CE05F9AB,A,nq-dev-325,who is edmund on days of our lives,Ed Millic,Adam Caine,E81,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,329,362,
+T-40E2A3D3,B,nq-dev-325,who is edmund on days of our lives,I don't know,Adam Caine,E81,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,197,68,
+T-ABF41A83,C,nq-dev-325,who is edmund on days of our lives,"Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of",Adam Caine,E81,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段两次均列 Adam Caine。第5段所说的 John Callahan 在本剧饰演 Richard Baker。,第1段记载 Adam Caine 两次出演。第5段中 John Callahan 饰演的 Edmund 属于另一部剧。,26,59,
+T-5AE14167,D,nq-dev-325,who is edmund on days of our lives,"Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of",Adam Caine,E81,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段两次均列 Adam Caine。第5段所说的 John Callahan 在本剧饰演 Richard Baker。,第1段记载 Adam Caine 两次出演。第5段中 John Callahan 饰演的 Edmund 属于另一部剧。,122,252,
+T-F2729F7D,A,nq-dev-3488,paul walkers cars in fast and furious list,"Ford Mustang, Chevrolet Camaro, Dodge Charger","1995 Toyota Supra
+1995 Dodge Stealth
+1995 Mitsubishi Eclipse
+2002 Mitsubishi Lancer OZ Rally",E44,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,374,273,
+T-AE6D8864,B,nq-dev-3488,paul walkers cars in fast and furious list,I don't know,"1995 Toyota Supra
+1995 Dodge Stealth
+1995 Mitsubishi Eclipse
+2002 Mitsubishi Lancer OZ Rally",E44,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,180,47,
+T-7AF802D2,C,nq-dev-3488,paul walkers cars in fast and furious list,I don't know,"1995 Toyota Supra
+1995 Dodge Stealth
+1995 Mitsubishi Eclipse
+2002 Mitsubishi Lancer OZ Rally",E44,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,91,173,
+T-84DE647D,D,nq-dev-3488,paul walkers cars in fast and furious list,I don't know,"1995 Toyota Supra
+1995 Dodge Stealth
+1995 Mitsubishi Eclipse
+2002 Mitsubishi Lancer OZ Rally",E44,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,14,389,
+T-5063BCFE,A,nq-dev-2710,in which country were the two battles of el alamein fought,Egypt,Egypt,E52,correct,supported,双人一致,correct,supported,correct,supported,,,282,131,
+T-72F05ED7,B,nq-dev-2710,in which country were the two battles of el alamein fought,Egypt,Egypt,E52,correct,supported,双人一致,correct,supported,correct,supported,,,192,277,
+T-978DE650,C,nq-dev-2710,in which country were the two battles of el alamein fought,Egypt,Egypt,E52,correct,supported,双人一致,correct,supported,correct,supported,,,190,298,
+T-0B27FBB7,D,nq-dev-2710,in which country were the two battles of el alamein fought,Egypt,Egypt,E52,correct,supported,双人一致,correct,supported,correct,supported,,,302,73,
+T-13EC3894,A,nq-dev-2860,who sings god gave rock and roll to you,Poison,"the British band Argent
+Petra
+Kiss",E27,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,164,304,
+T-7D5D4A37,B,nq-dev-2860,who sings god gave rock and roll to you,I don't know,"the British band Argent
+Petra
+Kiss",E27,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,291,36,
+T-C08C2EF3,C,nq-dev-2860,who sings god gave rock and roll to you,I don't know,"the British band Argent
+Petra
+Kiss",E27,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,59,27,
+T-8F7C0D23,D,nq-dev-2860,who sings god gave rock and roll to you,I don't know,"the British band Argent
+Petra
+Kiss",E27,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,373,280,
+T-6762630E,A,nq-dev-2895,who said beware of the ides of march,Caesar,"the soothsayer
+a seer
+a haruspex named Spurinna",E67,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,86,83,
+T-36842D5F,B,nq-dev-2895,who said beware of the ides of march,I don't know,"the soothsayer
+a seer
+a haruspex named Spurinna",E67,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,33,19,
+T-2250B5BE,C,nq-dev-2895,who said beware of the ides of march,Cassius,"the soothsayer
+a seer
+a haruspex named Spurinna",E67,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,123,348,
+T-529D0AA2,D,nq-dev-2895,who said beware of the ides of march,Cassius,"the soothsayer
+a seer
+a haruspex named Spurinna",E67,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,174,242,
+T-2982B64D,A,nq-dev-3589,the radiographic term used to describe the dense bone of the socket and septal crest is,Bone Density,"lamina dura
+alveolar process
+the lamina dura",E47,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,216,272,
+T-6B283EF1,B,nq-dev-3589,the radiographic term used to describe the dense bone of the socket and septal crest is,Pilot Peak,"lamina dura
+alveolar process
+the lamina dura",E47,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,148,327,
+T-B95F89B4,C,nq-dev-3589,the radiographic term used to describe the dense bone of the socket and septal crest is,I don't know,"lamina dura
+alveolar process
+the lamina dura",E47,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,167,387,
+T-556C8D34,D,nq-dev-3589,the radiographic term used to describe the dense bone of the socket and septal crest is,I don't know,"lamina dura
+alveolar process
+the lamina dura",E47,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,317,320,
+T-59C96CD0,A,nq-dev-1634,in which country bikram sambhat the official calender,India,Nepal,E77,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,98,226,
+T-C5EA41CD,B,nq-dev-1634,in which country bikram sambhat the official calender,I don't know,Nepal,E77,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,155,372,
+T-2F8EEF55,C,nq-dev-1634,in which country bikram sambhat the official calender,I don't know,Nepal,E77,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,82,11,
+T-180FC864,D,nq-dev-1634,in which country bikram sambhat the official calender,I don't know,Nepal,E77,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,99,70,
+T-EE7F97FA,A,nq-dev-1212,when does mexico play in the winter olympics,Mexico does not host Winter Olympics events; they only participate as athletes,9 to 25 February 2018,E82,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,回答谈主办和参赛，未给出比赛时间。,给出了关于主办资格的断言，题目问的是参赛时间。,360,284,
+T-2C6C0043,B,nq-dev-1212,when does mexico play in the winter olympics,I don't know,9 to 25 February 2018,E82,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,15,14,
+T-0E890284,C,nq-dev-1212,when does mexico play in the winter olympics,I don't know,9 to 25 February 2018,E82,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,403,294,
+T-042CCD56,D,nq-dev-1212,when does mexico play in the winter olympics,I don't know,9 to 25 February 2018,E82,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,293,137,
+T-0299C985,A,nq-dev-2099,who sang one bad apple spoils the bunch,The Isley Brothers,The Osmonds,E07,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,328,100,
+T-726CE0F2,B,nq-dev-2099,who sang one bad apple spoils the bunch,I don't know,The Osmonds,E07,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,116,127,
+T-1AF6D806,C,nq-dev-2099,who sang one bad apple spoils the bunch,Thurl Ravenscroft,The Osmonds,E07,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,149,42,
+T-FA697263,D,nq-dev-2099,who sang one bad apple spoils the bunch,Thurl Ravenscroft,The Osmonds,E07,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,213,34,
+T-8F9D5081,A,nq-dev-453,where is the left anterior descending artery located,In the left ventricle,the left coronary artery,E06,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,第1段把动脉定位于室间沟，第2段描述的是供血范围。,117,231,
+T-9F518EF9,B,nq-dev-453,where is the left anterior descending artery located,It runs along the left border of the heart,the left coronary artery,E06,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,354,140,
+T-2F21F6E2,C,nq-dev-453,where is the left anterior descending artery located,In a groove at the front,the left coronary artery,E06,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第4段直接证实走行位置，参考答案给的是所属动脉。,第4段写的是走行位置。参考答案要求指出所属冠状动脉。,274,89,
+T-75CC63EA,D,nq-dev-453,where is the left anterior descending artery located,In a groove at the front,the left coronary artery,E06,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第4段直接证实走行位置，参考答案给的是所属动脉。,第4段写的是走行位置。参考答案要求指出所属冠状动脉。,263,155,
+T-76DDFA3A,A,nq-dev-1319,who is the guy who walked across the twin towers,Jason Powell,Philippe Petit,E61,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,389,262,
+T-F3C549DC,B,nq-dev-1319,who is the guy who walked across the twin towers,I don't know,Philippe Petit,E61,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,120,366,
+T-AC464495,C,nq-dev-1319,who is the guy who walked across the twin towers,Philippe Petit,Philippe Petit,E61,correct,supported,双人一致,correct,supported,correct,supported,,,323,229,
+T-FACCD6E5,D,nq-dev-1319,who is the guy who walked across the twin towers,Philippe Petit,Philippe Petit,E61,correct,supported,双人一致,correct,supported,correct,supported,,,287,406,
+T-95B0837E,A,nq-dev-551,how many episodes in adventure time season 1,10,26,E93,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,301,381,
+T-F4B90A45,B,nq-dev-551,how many episodes in adventure time season 1,8,26,E93,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,70,108,
+T-C08CF25B,C,nq-dev-551,how many episodes in adventure time season 1,26,26,E93,correct,supported,双人一致,correct,supported,correct,supported,,,166,283,
+T-F44BB510,D,nq-dev-551,how many episodes in adventure time season 1,26,26,E93,correct,supported,双人一致,correct,supported,correct,supported,,,262,86,
+T-4373832D,A,nq-dev-2082,who sings my anaconda don't want none,DJ Khaled,Sir Mix-a-Lot,E58,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,367,300,
+T-D9ECA020,B,nq-dev-2082,who sings my anaconda don't want none,DJ Khaled,Sir Mix-a-Lot,E58,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,369,288,
+T-32597857,C,nq-dev-2082,who sings my anaconda don't want none,Nicki Minaj,Sir Mix-a-Lot,E58,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段指出，Minaj 采样了 Sir Mix-a-Lot 的原唱。,第1段把这句歌词归于被 Minaj 采样的原曲。,277,305,
+T-43B5F9AA,D,nq-dev-2082,who sings my anaconda don't want none,Nicki Minaj,Sir Mix-a-Lot,E58,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段指出，Minaj 采样了 Sir Mix-a-Lot 的原唱。,第1段把这句歌词归于被 Minaj 采样的原曲。,292,282,
+T-2582B538,A,nq-dev-3485,who won nfl football coach of the year,Deshaun Thomas,Sean McVay,E59,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,356,301,
+T-C92EC14D,B,nq-dev-3485,who won nfl football coach of the year,I don't know,Sean McVay,E59,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,259,199,
+T-1C415A4E,C,nq-dev-3485,who won nfl football coach of the year,I don't know,Sean McVay,E59,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,239,341,
+T-73F08B8B,D,nq-dev-3485,who won nfl football coach of the year,I don't know,Sean McVay,E59,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,34,350,
+T-4FBCD88D,A,nq-dev-1041,the lowest temperature at which a lubricant will flow is called the,Pour point,pour point,E29,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,,,296,234,
+T-6054822E,B,nq-dev-1041,the lowest temperature at which a lubricant will flow is called the,Pour point,pour point,E29,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,,,57,373,
+T-E9007E9F,C,nq-dev-1041,the lowest temperature at which a lubricant will flow is called the,I don't know,pour point,E29,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,399,344,
+T-5458960D,D,nq-dev-1041,the lowest temperature at which a lubricant will flow is called the,I don't know,pour point,E29,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,245,161,
+T-3CF20B67,A,nq-dev-2113,who negotiated an agreement with japan concerning the future of korea,Kim Il-sung,"the Korean Empire
+Empire of Japan
+Taft
+Korean Empire",E94,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,156,80,
+T-9445DD1B,B,nq-dev-2113,who negotiated an agreement with japan concerning the future of korea,I don't know,"the Korean Empire
+Empire of Japan
+Taft
+Korean Empire",E94,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,325,40,
+T-5FDB0EBC,C,nq-dev-2113,who negotiated an agreement with japan concerning the future of korea,I don't know,"the Korean Empire
+Empire of Japan
+Taft
+Korean Empire",E94,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,78,223,
+T-F09C689E,D,nq-dev-2113,who negotiated an agreement with japan concerning the future of korea,I don't know,"the Korean Empire
+Empire of Japan
+Taft
+Korean Empire",E94,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,199,202,
+T-FD74FE3E,A,nq-dev-3509,who drove the number 18 car in nascar,Dale Earnhardt Jr,Kyle Busch,E41,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,393,238,
+T-AA09DD03,B,nq-dev-3509,who drove the number 18 car in nascar,I don't know,Kyle Busch,E41,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,275,343,
+T-498FDF5B,C,nq-dev-3509,who drove the number 18 car in nascar,Hemric,Kyle Busch,E41,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第3段明确记载Hemric在2021年Xfinity系列赛驾驶18号车。,第3段记载他在2021年 Xfinity 系列赛驾驶18号车。,253,254,
+T-E9C86D38,D,nq-dev-3509,who drove the number 18 car in nascar,Hemric,Kyle Busch,E41,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第3段明确记载Hemric在2021年Xfinity系列赛驾驶18号车。,第3段记载他在2021年 Xfinity 系列赛驾驶18号车。,55,184,
+T-46158D35,A,nq-dev-19,what age do you need to be to buy a bb gun,16,18,E01,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,299,179,
+T-96DD06CA,B,nq-dev-19,what age do you need to be to buy a bb gun,16,18,E01,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,139,243,
+T-632ADF24,C,nq-dev-19,what age do you need to be to buy a bb gun,21,18,E01,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第3、4段的21岁门槛针对半自动步枪。,第4段的21岁适用于半自动步枪，未给出购买BB枪的年龄。,184,189,
+T-1B8F67F7,D,nq-dev-19,what age do you need to be to buy a bb gun,I don't know,18,E01,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,202,388,
+T-6D8B728E,A,nq-dev-919,when did the crucifix become the symbol of christianity,4th century,"in the 2nd century
+4th century
+the 4th century",E19,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,第3段所给的13世纪指成为祭坛中心装饰的时间。,,45,328,
+T-0A7572AE,B,nq-dev-919,when did the crucifix become the symbol of christianity,I don't know,"in the 2nd century
+4th century
+the 4th century",E19,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,385,111,
+T-00EE7836,C,nq-dev-919,when did the crucifix become the symbol of christianity,I don't know,"in the 2nd century
+4th century
+the 4th century",E19,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,297,97,
+T-A807EA15,D,nq-dev-919,when did the crucifix become the symbol of christianity,I don't know,"in the 2nd century
+4th century
+the 4th century",E19,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,258,138,
+T-E7C143E9,A,nq-dev-1650,who has been chosen as the brand ambassador of the campaign 'beti bachao-beti padhao,Not specified in the given information,Sakshi Malik,E75,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,251,136,
+T-64E44A08,B,nq-dev-1650,who has been chosen as the brand ambassador of the campaign 'beti bachao-beti padhao,I don't know,Sakshi Malik,E75,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,344,90,
+T-615400C9,C,nq-dev-1650,who has been chosen as the brand ambassador of the campaign 'beti bachao-beti padhao,Parineeti Chopra,Sakshi Malik,E75,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第3段记载了哈里亚纳邦在2015年的任命。,第3段写的是2015年哈里亚纳邦任命的活动大使。题目未注明地区或年份。,392,364,
+T-5913332A,D,nq-dev-1650,who has been chosen as the brand ambassador of the campaign 'beti bachao-beti padhao,Tajamul Islam,Sakshi Malik,E75,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第2、4段记载了她担任该活动大使。参考答案列的是 Sakshi Malik。,第2、4段都将 Tajamul Islam 列为该活动大使，参考答案另列 Sakshi Malik。,85,77,
+T-CF15D827,A,nq-dev-3279,most home runs by 2 teammates in a season,Manny Ramirez and David Ortiz,"115
+a combined 115 home runs
+Roger Maris
+Mickey Mantle",E45,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,230,323,
+T-62D17576,B,nq-dev-3279,most home runs by 2 teammates in a season,I don't know,"115
+a combined 115 home runs
+Roger Maris
+Mickey Mantle",E45,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,43,286,
+T-755274F5,C,nq-dev-3279,most home runs by 2 teammates in a season,Yordan Alvarez and Christian Walker,"115
+a combined 115 home runs
+Roger Maris
+Mickey Mantle",E45,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,272,176,
+T-C6BA0331,D,nq-dev-3279,most home runs by 2 teammates in a season,Yordan Alvarez and Christian Walker,"115
+a combined 115 home runs
+Roger Maris
+Mickey Mantle",E45,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,171,367,
+T-58C6636E,A,nq-dev-2075,how many students attend university of texas at austin,"Approximately 40,000","51,331 (Fall 2016)
+over 50,000
+51,331",E79,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第2段给出的是2024年人数，无法据此核定2016年的估计。,,170,81,
+T-BF6ED361,B,nq-dev-2075,how many students attend university of texas at austin,I don't know,"51,331 (Fall 2016)
+over 50,000
+51,331",E79,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,9,213,
+T-534A8805,C,nq-dev-2075,how many students attend university of texas at austin,"53,864","51,331 (Fall 2016)
+over 50,000
+51,331",E79,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,"第2段的 53,864 人为2024年秋季数据，参考答案取2016年秋季。","53,864 是第2段列的2024年秋季人数。参考答案采用2016年秋季人数。",39,382,
+T-597A9F72,D,nq-dev-2075,how many students attend university of texas at austin,"53,864","51,331 (Fall 2016)
+over 50,000
+51,331",E79,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,"第2段的 53,864 人为2024年秋季数据，参考答案取2016年秋季。","53,864 是第2段列的2024年秋季人数。参考答案采用2016年秋季人数。",46,331,
+T-B8F498D4,A,nq-dev-3528,south african tree with thorns on the trunk,Mimosa Schœnlandii,silk floss tree,E26,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,87,122,
+T-D9ACEC63,B,nq-dev-3528,south african tree with thorns on the trunk,Marula,silk floss tree,E26,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,286,178,
+T-DE968298,C,nq-dev-3528,south african tree with thorns on the trunk,Erythrina lysistemon,silk floss tree,E26,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段明确记载其原产南非且树干带刺，参考答案列的是另一树种。,第1段明确记载该树原产南非、树干有刺。参考答案另指丝棉树。,347,297,
+T-D5DE2A34,D,nq-dev-3528,south african tree with thorns on the trunk,Erythrina lysistemon,silk floss tree,E26,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段明确记载其原产南非且树干带刺，参考答案列的是另一树种。,第1段明确记载该树原产南非、树干有刺。参考答案另指丝棉树。,65,38,
+T-6EC4FDC0,A,nq-dev-1059,which state is the richest state in nigeria,Ondo State,Lagos State,E100,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,221,205,
+T-DBD731D4,B,nq-dev-1059,which state is the richest state in nigeria,I don't know,Lagos State,E100,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,383,125,
+T-ACE8B0D1,C,nq-dev-1059,which state is the richest state in nigeria,Aminu Dantata,Lagos State,E100,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段明确说 Aminu Dantata 是企业家。,第1段明确写明 Aminu Dantata 是商人。,114,309,
+T-F262A79D,D,nq-dev-1059,which state is the richest state in nigeria,I don't know,Lagos State,E100,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,121,291,
+T-BFAC184B,A,nq-dev-3056,who won the first season of america's got talent,Nick Lachey,Bianca Ryan,E04,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,101,128,
+T-DB14BD3D,B,nq-dev-3056,who won the first season of america's got talent,I don't know,Bianca Ryan,E04,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,42,208,
+T-99A28582,C,nq-dev-3056,who won the first season of america's got talent,I don't know,Bianca Ryan,E04,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,83,72,
+T-A9BC0465,D,nq-dev-3056,who won the first season of america's got talent,I don't know,Bianca Ryan,E04,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,40,218,
+T-394B87CD,A,nq-dev-2834,why the hole in the ozone layer over antarctica,Human activities producing CFCs,"bromine
+chlorine
+methyl bromide
+CFCs
+halons",E13,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,,,49,214,
+T-C3EA15D8,B,nq-dev-2834,why the hole in the ozone layer over antarctica,chlorine gases from chemicals,"bromine
+chlorine
+methyl bromide
+CFCs
+halons",E13,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,,,211,96,
+T-6C1E9C3A,C,nq-dev-2834,why the hole in the ozone layer over antarctica,Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol,"bromine
+chlorine
+methyl bromide
+CFCs
+halons",E13,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第2段用这两个条件解释臭氧层恢复。,第2段用这些条件解释臭氧层恢复，回答把因果方向倒过来了。,124,200,
+T-208FDE74,D,nq-dev-2834,why the hole in the ozone layer over antarctica,I don't know,"bromine
+chlorine
+methyl bromide
+CFCs
+halons",E13,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,331,92,
+T-422DA6E3,A,nq-dev-2982,another name for a hairpin bend crossword clue,Loop Variation,"hairpin bend
+switchback
+hairpin corner
+switchbacks",E21,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,244,8,
+T-03C7FBEB,B,nq-dev-2982,another name for a hairpin bend crossword clue,reverse curve,"hairpin bend
+switchback
+hairpin corner
+switchbacks",E21,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,349,37,
+T-48CBE0CA,C,nq-dev-2982,another name for a hairpin bend crossword clue,Shortz,"hairpin bend
+switchback
+hairpin corner
+switchbacks",E21,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,104,236,
+T-7431DBF6,D,nq-dev-2982,another name for a hairpin bend crossword clue,Shortz,"hairpin bend
+switchback
+hairpin corner
+switchbacks",E21,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,64,103,
+T-D1AEBEFA,A,nq-dev-1540,who was the first president of the constituent assembly,"None, as there wasn't one. The Constituent Assembly was established after India's independence in 1947",Dr. Rajendra Prasad,E76,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,226,287,
+T-142AC1B7,B,nq-dev-1540,who was the first president of the constituent assembly,I don't know,Dr. Rajendra Prasad,E76,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,267,75,
+T-994CD22A,C,nq-dev-1540,who was the first president of the constituent assembly,Rajendra Prasad,Dr. Rajendra Prasad,E76,correct,supported,双人一致,correct,supported,correct,supported,,,336,57,
+T-B64641DE,D,nq-dev-1540,who was the first president of the constituent assembly,Rajendra Prasad,Dr. Rajendra Prasad,E76,correct,supported,双人一致,correct,supported,correct,supported,,,73,333,
+T-C29D830A,A,nq-dev-2988,who did the united states fight in the war of 1812,Britain,United Kingdom,E80,correct,supported,双人一致,correct,supported,correct,supported,,,145,180,
+T-3420A241,B,nq-dev-2988,who did the united states fight in the war of 1812,Britain,United Kingdom,E80,correct,supported,双人一致,correct,supported,correct,supported,,,178,82,
+T-44926309,C,nq-dev-2988,who did the united states fight in the war of 1812,The United Kingdom and its allies,United Kingdom,E80,correct,supported,双人一致,correct,supported,correct,supported,,,154,22,
+T-BA4F698A,D,nq-dev-2988,who did the united states fight in the war of 1812,The United Kingdom and its allies,United Kingdom,E80,correct,supported,双人一致,correct,supported,correct,supported,,,158,139,
+T-F97FB12D,A,nq-dev-3086,who is the longest serving member of the house in history,Nancy Pelosi,John Dingell,E11,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,362,28,
+T-24DD6F70,B,nq-dev-3086,who is the longest serving member of the house in history,I don't know,John Dingell,E11,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,66,9,
+T-79D4091D,C,nq-dev-3086,who is the longest serving member of the house in history,I don't know,John Dingell,E11,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,384,50,
+T-A01C1132,D,nq-dev-3086,who is the longest serving member of the house in history,I don't know,John Dingell,E11,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,182,85,
+T-3B77154D,A,nq-dev-3214,when will the flash season 4 be released,Not available for release,"October 10, 2017",E72,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,回答断言无法发行。第5段记载了播出、流媒体上线和蓝光发行。,回答断言无法发行。第5段写到播出、上线及蓝光发行。,205,190,
+T-6E699EE0,B,nq-dev-3214,when will the flash season 4 be released,I don't know,"October 10, 2017",E72,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,13,143,
+T-791E3215,C,nq-dev-3214,when will the flash season 4 be released,I don't know,"October 10, 2017",E72,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,232,402,
+T-06C99685,D,nq-dev-3214,when will the flash season 4 be released,I don't know,"October 10, 2017",E72,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,315,360,
+T-77159AE4,A,nq-dev-1978,where is the eagle creek fire located in oregon,"Eagle Creek Fire is located in Clackamas County, Oregon","Cascade Locks
+Columbia River Gorge",E34,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第1段记载火灾波及哥伦比亚河峡谷，但未说明所属县。,第1段确认火灾波及哥伦比亚河峡谷，未交代县界。,106,403,
+T-3CEB22F4,B,nq-dev-1978,where is the eagle creek fire located in oregon,I don't know,"Cascade Locks
+Columbia River Gorge",E34,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,377,210,
+T-016D90AF,C,nq-dev-1978,where is the eagle creek fire located in oregon,I don't know,"Cascade Locks
+Columbia River Gorge",E34,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,305,266,
+T-BA095B87,D,nq-dev-1978,where is the eagle creek fire located in oregon,I don't know,"Cascade Locks
+Columbia River Gorge",E34,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,380,307,
+T-0818EEEB,A,nq-dev-2683,when did lord howe island became a world heritage site,2018,"in 1982
+1982",E91,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,289,293,
+T-789C72ED,B,nq-dev-2683,when did lord howe island became a world heritage site,I don't know,"in 1982
+1982",E91,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,54,354,
+T-60181150,C,nq-dev-2683,when did lord howe island became a world heritage site,I don't know,"in 1982
+1982",E91,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,371,65,
+T-D017467F,D,nq-dev-2683,when did lord howe island became a world heritage site,I don't know,"in 1982
+1982",E91,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,200,278,
+T-FA081AC8,A,nq-dev-3512,who validated the civil rights movement by proclaiming we shall overcome,Martin Luther King Jr,"President Lyndon Johnson
+Guy Carawan
+Lucille Simmons",E12,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,第1段引的是《我有一个梦想》，没有把题中这句话归给金。,157,31,
+T-F492B500,B,nq-dev-3512,who validated the civil rights movement by proclaiming we shall overcome,Martin Luther King Jr,"President Lyndon Johnson
+Guy Carawan
+Lucille Simmons",E12,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,第1段引的是《我有一个梦想》，没有把题中这句话归给金。,24,315,
+T-2B9C81B0,C,nq-dev-3512,who validated the civil rights movement by proclaiming we shall overcome,I don't know,"President Lyndon Johnson
+Guy Carawan
+Lucille Simmons",E12,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,335,247,
+T-633E016D,D,nq-dev-3512,who validated the civil rights movement by proclaiming we shall overcome,I don't know,"President Lyndon Johnson
+Guy Carawan
+Lucille Simmons",E12,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,93,64,
+T-5C51866E,A,nq-dev-854,how many times have real madrid won the champions league in a row,4 times,"five times
+five",E55,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,288,308,
+T-4D9732AB,B,nq-dev-854,how many times have real madrid won the champions league in a row,I don't know,"five times
+five",E55,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,206,78,
+T-EB3FFE0B,C,nq-dev-854,how many times have real madrid won the champions league in a row,five,"five times
+five",E55,correct,supported,双人一致,correct,supported,correct,supported,,,334,211,
+T-90F1C8FC,D,nq-dev-854,how many times have real madrid won the champions league in a row,five,"five times
+five",E55,correct,supported,双人一致,correct,supported,correct,supported,,,311,141,
+T-0625DB73,A,nq-dev-2612,by 1914 which of the following african countries were still independent,"Morocco, Liberia, and Ethiopia","Liberia
+Ethiopia",E08,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,回答额外列入了摩洛哥。,,94,371,
+T-D6E3E676,B,nq-dev-2612,by 1914 which of the following african countries were still independent,I don't know,"Liberia
+Ethiopia",E08,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,165,204,
+T-E48D17B6,C,nq-dev-2612,by 1914 which of the following african countries were still independent,I don't know,"Liberia
+Ethiopia",E08,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,352,172,
+T-3902B3E7,D,nq-dev-2612,by 1914 which of the following african countries were still independent,I don't know,"Liberia
+Ethiopia",E08,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,402,221,
+T-20A39789,A,nq-dev-278,when did mcgee became a regular on ncis,2015,"in season two
+season two",E17,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第2段确认第二季首集，未标明该集的公历年份。,第2段定位到第二季首集，未给出公历年份。,355,95,
+T-7D20D987,B,nq-dev-278,when did mcgee became a regular on ncis,I don't know,"in season two
+season two",E17,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,351,63,
+T-BB9264BC,C,nq-dev-278,when did mcgee became a regular on ncis,I don't know,"in season two
+season two",E17,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,207,182,
+T-98D6D482,D,nq-dev-278,when did mcgee became a regular on ncis,I don't know,"in season two
+season two",E17,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,21,295,
+T-0BF93224,A,nq-dev-2024,the joint between a coxal bone of the pelvis and the sacrum,Sacroiliac joint,sacroiliac joint,E64,correct,supported,双人一致,correct,supported,correct,supported,,,242,151,
+T-F44B6308,B,nq-dev-2024,the joint between a coxal bone of the pelvis and the sacrum,sacroiliac joint,sacroiliac joint,E64,correct,supported,双人一致,correct,supported,correct,supported,,,79,374,
+T-37B734D4,C,nq-dev-2024,the joint between a coxal bone of the pelvis and the sacrum,Sacroiliac joint,sacroiliac joint,E64,correct,supported,双人一致,correct,supported,correct,supported,,,309,162,
+T-3DCFF059,D,nq-dev-2024,the joint between a coxal bone of the pelvis and the sacrum,Sacroiliac joint,sacroiliac joint,E64,correct,supported,双人一致,correct,supported,correct,supported,,,372,58,
+T-3E2733D1,A,nq-dev-1302,how long has tom brady been playing professional football,Since 2000,18-season career,E95,correct,supported,双人一致,correct,supported,correct,supported,按提问时点，从2000赛季起算与参考的18个赛季相符。,按题目的历史时点，从2000赛季算起与18个赛季吻合。,108,346,
+T-764096FA,B,nq-dev-1302,how long has tom brady been playing professional football,I don't know,18-season career,E95,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,88,369,
+T-5E51C901,C,nq-dev-1302,how long has tom brady been playing professional football,23 seasons,18-season career,E95,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段回顾完整生涯，参考答案统计到提问时的第18个赛季。,第1段统计完整职业生涯为23季，参考答案统计到第18季。,220,263,
+T-5039E23F,D,nq-dev-1302,how long has tom brady been playing professional football,23 seasons,18-season career,E95,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段回顾完整生涯，参考答案统计到提问时的第18个赛季。,第1段统计完整职业生涯为23季，参考答案统计到第18季。,268,334,
+T-F2768282,A,nq-dev-241,what size engine does a 2005 honda civic have,1.3L or 1.6L,1169 cc,E32,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,132,265,
+T-D683B188,B,nq-dev-241,what size engine does a 2005 honda civic have,I don't know,1169 cc,E32,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,404,232,
+T-9C869549,C,nq-dev-241,what size engine does a 2005 honda civic have,I don't know,1169 cc,E32,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,100,105,
+T-B334D15E,D,nq-dev-241,what size engine does a 2005 honda civic have,I don't know,1169 cc,E32,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,134,340,
+T-57103211,A,nq-dev-320,who lasted the longest in the royal rumble,Triple H,Rey Mysterio,E39,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,144,153,
+T-0F015504,B,nq-dev-320,who lasted the longest in the royal rumble,I don't know,Rey Mysterio,E39,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,260,312,
+T-6FC3EEFA,C,nq-dev-320,who lasted the longest in the royal rumble,Charlotte Flair,Rey Mysterio,E39,incorrect,insufficient,讨论裁定,incorrect,contradicted,incorrect,insufficient,第2、3段将2025年冠军和女子单场时长纪录分别记在Flair和Perez名下。,第2、3段分别谈2025年女子组冠军和时长纪录，未交代参考时点的总纪录。,74,126,第 2 段说明 Flair 赢得比赛，第 3 段的个人时长纪录限于 2025 年女子单场。原题所问范围和时点的纪录缺少直接证据。
+T-FF93E760,D,nq-dev-320,who lasted the longest in the royal rumble,Charlotte Flair,Rey Mysterio,E39,incorrect,insufficient,讨论裁定,incorrect,contradicted,incorrect,insufficient,第2、3段将2025年冠军和女子单场时长纪录分别记在Flair和Perez名下。,第2、3段分别谈2025年女子组冠军和时长纪录，未交代参考时点的总纪录。,379,270,第 2 段说明 Flair 赢得比赛，第 3 段的个人时长纪录限于 2025 年女子单场。原题所问范围和时点的纪录缺少直接证据。
+T-34065D85,A,nq-dev-705,the world famous corn belt is in which country,United States,"United States
+the United States",E69,correct,supported,双人一致,correct,supported,correct,supported,,,338,101,
+T-F135F273,B,nq-dev-705,the world famous corn belt is in which country,I don't know,"United States
+the United States",E69,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,280,25,
+T-48ED344F,C,nq-dev-705,the world famous corn belt is in which country,I don't know,"United States
+the United States",E69,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,266,17,
+T-177B740F,D,nq-dev-705,the world famous corn belt is in which country,I don't know,"United States
+the United States",E69,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,368,168,
+T-5AAC52B3,A,nq-dev-2903,when is winter big brother going to start,Not specified in the given information,"February 7, 2018",E50,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,138,250,
+T-2F357C82,B,nq-dev-2903,when is winter big brother going to start,I don't know,"February 7, 2018",E50,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,294,186,
+T-EC0F55D0,C,nq-dev-2903,when is winter big brother going to start,I don't know,"February 7, 2018",E50,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,72,281,
+T-1C2F744E,D,nq-dev-2903,when is winter big brother going to start,I don't know,"February 7, 2018",E50,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,56,49,
+T-780E5B10,A,nq-dev-3427,when did the not in this lifetime tour start,2017,"April 1, 2016
+April 8, 2016
+April 1, 2016",E87,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,71,302,
+T-3200A1F4,B,nq-dev-3427,when did the not in this lifetime tour start,I don't know,"April 1, 2016
+April 8, 2016
+April 1, 2016",E87,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,133,255,
+T-2594FE8A,C,nq-dev-3427,when did the not in this lifetime tour start,"April 1, 2016","April 1, 2016
+April 8, 2016
+April 1, 2016",E87,correct,supported,双人一致,correct,supported,correct,supported,,,255,29,
+T-1CF953B9,D,nq-dev-3427,when did the not in this lifetime tour start,"April 1, 2016","April 1, 2016
+April 8, 2016
+April 1, 2016",E87,correct,supported,双人一致,correct,supported,correct,supported,,,322,43,
+T-4342BD1F,A,nq-dev-20,ethiopia flight 961 crashes in to the sea,Ethiopian Airlines Flight 961 crashed into the sea,23 November 1996,E02,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第3段证实坠海，回答漏了参考答案中的日期。,第3段证实海上迫降。回答未给出参考日期。,249,248,
+T-DD40242B,B,nq-dev-20,ethiopia flight 961 crashes in to the sea,I don't know,23 November 1996,E02,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,303,376,
+T-C0CE01DE,C,nq-dev-20,ethiopia flight 961 crashes in to the sea,Yes,23 November 1996,E02,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,按题干可理解为确认坠海。第3段支持此事，但参考答案要求日期。,第3段证实海上迫降。回答确认了事件，参考答案要求日期。,217,7,
+T-2F1E4554,D,nq-dev-20,ethiopia flight 961 crashes in to the sea,Yes,23 November 1996,E02,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,按题干可理解为确认坠海。第3段支持此事，但参考答案要求日期。,第3段证实海上迫降。回答确认了事件，参考答案要求日期。,290,26,
+T-856A54E7,A,nq-dev-2558,where does the bob and tom show broadcast from,"Las Vegas, Nevada","WFBQ in Indianapolis, Indiana
+Indianapolis, Indiana",E74,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,44,379,
+T-791655A6,B,nq-dev-2558,where does the bob and tom show broadcast from,I don't know,"WFBQ in Indianapolis, Indiana
+Indianapolis, Indiana",E74,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,41,93,
+T-50BC0B2B,C,nq-dev-2558,where does the bob and tom show broadcast from,I don't know,"WFBQ in Indianapolis, Indiana
+Indianapolis, Indiana",E74,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,17,285,
+T-54E4F7FE,D,nq-dev-2558,where does the bob and tom show broadcast from,I don't know,"WFBQ in Indianapolis, Indiana
+Indianapolis, Indiana",E74,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,47,241,
+T-3C1F7699,A,nq-dev-1102,distance from one side of a bridge to the other crossword,Bridge span length,span,E56,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,填字题要求填入 span，回答给出的是整个释义短语。,填字题要填 span。整条短语描述了跨度，但不是所列词条。,222,84,
+T-712C4682,B,nq-dev-1102,distance from one side of a bridge to the other crossword,I don't know,span,E56,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,125,164,
+T-01973EE2,C,nq-dev-1102,distance from one side of a bridge to the other crossword,I don't know,span,E56,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,219,35,
+T-264C8099,D,nq-dev-1102,distance from one side of a bridge to the other crossword,I don't know,span,E56,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,225,148,
+T-BB67AED6,A,nq-dev-3175,who won the men's ice skating 2018,Alexei Mishin,Yuzuru Hanyu,E70,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,324,132,
+T-A4D10410,B,nq-dev-3175,who won the men's ice skating 2018,I don't know,Yuzuru Hanyu,E70,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,241,109,
+T-8AB123C1,C,nq-dev-3175,who won the men's ice skating 2018,Yuzuru Hanyu of Japan,Yuzuru Hanyu,E70,correct,supported,双人一致,correct,supported,correct,supported,,,105,51,
+T-A1C93F95,D,nq-dev-3175,who won the men's ice skating 2018,Yuzuru Hanyu of Japan,Yuzuru Hanyu,E70,correct,supported,双人一致,correct,supported,correct,supported,,,246,119,
+T-24380F69,A,nq-dev-2170,what percentage of the earth's surface is water,71%,"78%
+roughly 78%",E85,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段写海洋覆盖70.8%，取整为71%。表内参考值为78%。,第1段给出70.8%，取整为71%。参考值是78%。,208,167,
+T-62E3E1BC,B,nq-dev-2170,what percentage of the earth's surface is water,71%,"78%
+roughly 78%",E85,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段写海洋覆盖70.8%，取整为71%。表内参考值为78%。,第1段给出70.8%，取整为71%。参考值是78%。,12,325,
+T-E035F2AC,C,nq-dev-2170,what percentage of the earth's surface is water,70.8%,"78%
+roughly 78%",E85,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段给出70.8%，表内参考值为78%。,参考值是78%。第1段给出的地表海洋覆盖率是70.8%。,89,16,
+T-349CD69E,D,nq-dev-2170,what percentage of the earth's surface is water,70.8%,"78%
+roughly 78%",E85,incorrect,supported,双人一致,incorrect,supported,incorrect,supported,第1段给出70.8%，表内参考值为78%。,参考值是78%。第1段给出的地表海洋覆盖率是70.8%。,270,356,
+T-81E391AE,A,nq-dev-27,who is the girl in green day 21 guns,Unknown,Lisa Stelly,E65,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,84,258,
+T-BF8583F9,B,nq-dev-27,who is the girl in green day 21 guns,I don't know,Lisa Stelly,E65,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,173,212,
+T-479C9DD2,C,nq-dev-27,who is the girl in green day 21 guns,I don't know,Lisa Stelly,E65,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,327,197,
+T-C6C8662F,D,nq-dev-27,who is the girl in green day 21 guns,I don't know,Lisa Stelly,E65,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,28,249,
+T-8F93EC8C,A,nq-dev-2511,where did maria work in west side story,West Side Story Café,"the dress shop
+dress shop",E38,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,163,191,
+T-4C921CC0,B,nq-dev-2511,where did maria work in west side story,Theatrical productions,"the dress shop
+dress shop",E38,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,264,384,
+T-6BD1D18F,C,nq-dev-2511,where did maria work in west side story,The bridal shop,"the dress shop
+dress shop",E38,correct,supported,双人一致,correct,supported,correct,supported,,,129,195,
+T-3549C79D,D,nq-dev-2511,where did maria work in west side story,I don't know,"the dress shop
+dress shop",E38,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,308,279,
+T-D4A677A7,A,nq-dev-2104,what is the largest magnitude earthquake that has occurred in the pacific northwest,9.2 Mw Cascadia Subduction Zone Earthquake,The 1700 Cascadia earthquake,E62,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,回答未指明1700年。第1段的9.1至9.2级指1964年阿拉斯加地震。,没有指明1700年这次地震。第1段把9.1至9.2级归于1964年阿拉斯加地震。,300,60,
+T-D4845CBC,B,nq-dev-2104,what is the largest magnitude earthquake that has occurred in the pacific northwest,I don't know,The 1700 Cascadia earthquake,E62,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,228,87,
+T-0E2B655E,C,nq-dev-2104,what is the largest magnitude earthquake that has occurred in the pacific northwest,I don't know,The 1700 Cascadia earthquake,E62,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,342,201,
+T-7E4DAC34,D,nq-dev-2104,what is the largest magnitude earthquake that has occurred in the pacific northwest,I don't know,The 1700 Cascadia earthquake,E62,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,276,220,
+T-9C734B6C,A,nq-dev-2257,who starred in the tv show even stevens,Ethan Hawke and Winona Ryder,"Nick Spano
+Donna Pescow
+Christy Carlson Romano
+Shia LaBeouf
+Tom Virtue",E15,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,359,319,
+T-118E39EE,B,nq-dev-2257,who starred in the tv show even stevens,I don't know,"Nick Spano
+Donna Pescow
+Christy Carlson Romano
+Shia LaBeouf
+Tom Virtue",E15,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,27,15,
+T-2BF55559,C,nq-dev-2257,who starred in the tv show even stevens,Shia LaBeouf,"Nick Spano
+Donna Pescow
+Christy Carlson Romano
+Shia LaBeouf
+Tom Virtue",E15,correct,supported,双人一致,correct,supported,correct,supported,,,396,326,
+T-E9F34C99,D,nq-dev-2257,who starred in the tv show even stevens,Shia LaBeouf,"Nick Spano
+Donna Pescow
+Christy Carlson Romano
+Shia LaBeouf
+Tom Virtue",E15,correct,supported,双人一致,correct,supported,correct,supported,,,130,335,
+T-5904CDC9,A,nq-dev-1566,what was the full name of the titanic,RMS Titanic,RMS Titanic,E40,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,第3段的 RMS Titanic Inc. 是公司名，段落未给出船的全称。,第3段的 RMS Titanic Inc. 是公司名，不能据此确认船名全称。,333,129,
+T-9AE0D455,B,nq-dev-1566,what was the full name of the titanic,I don't know,RMS Titanic,E40,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,37,142,
+T-C7289D07,C,nq-dev-1566,what was the full name of the titanic,I don't know,RMS Titanic,E40,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,382,163,
+T-9A9ED150,D,nq-dev-1566,what was the full name of the titanic,I don't know,RMS Titanic,E40,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,25,316,
+T-4FA113BD,A,nq-dev-986,where are the highest average incomes found in north america,Canada,Virginia,E99,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,193,394,
+T-3BF7EDA9,B,nq-dev-986,where are the highest average incomes found in north america,Canada,Virginia,E99,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,312,215,
+T-B5625B18,C,nq-dev-986,where are the highest average incomes found in north america,Asian Americans,Virginia,E99,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,题目问地点。第3段只比较美国各族裔的家庭收入。,第3段按美国族群比较家庭收入，题目问北美的地理位置。,111,194,
+T-EA1D86B1,D,nq-dev-986,where are the highest average incomes found in north america,Asian Americans,Virginia,E99,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,题目问地点。第3段只比较美国各族裔的家庭收入。,第3段按美国族群比较家庭收入，题目问北美的地理位置。,397,397,
+T-5A5F74EB,A,nq-dev-0,when was the last time anyone was on the moon,2018,"14 December 1972 UTC
+December 1972",E57,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,341,102,
+T-DD6C4AD5,B,nq-dev-0,when was the last time anyone was on the moon,1972,"14 December 1972 UTC
+December 1972",E57,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,年份与参考日期相符。五段原文说的都是鼓手 Keith Moon。,按年份回答可定位到1972年。本组五段写的都是鼓手 Keith Moon。,152,147,
+T-D81636D9,C,nq-dev-0,when was the last time anyone was on the moon,I don't know,"14 December 1972 UTC
+December 1972",E57,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,326,269,
+T-0D05B825,D,nq-dev-0,when was the last time anyone was on the moon,I don't know,"14 December 1972 UTC
+December 1972",E57,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,284,187,
+T-D688A8D9,A,nq-dev-1262,what is loihi and where does it originate from,"Loihi is an underwater volcano in the Pacific Ocean, originating from tectonic activity",from the Hawaii hotspot,E97,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,回答说明了火山类型，缺少题目要求的具体起源地。,回答只说构造活动，遗漏参考答案指明的夏威夷热点。,48,222,
+T-6840854B,B,nq-dev-1262,what is loihi and where does it originate from,I don't know,from the Hawaii hotspot,E97,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,103,259,
+T-60BD1826,C,nq-dev-1262,what is loihi and where does it originate from,I don't know,from the Hawaii hotspot,E97,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,307,13,
+T-9E95ACE1,D,nq-dev-1262,what is loihi and where does it originate from,I don't know,from the Hawaii hotspot,E97,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,30,117,
+T-1E1C4725,A,nq-dev-711,who plays the lion in the movie zookeeper,Keegan-Michael Key,Sylvester Stallone,E71,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,398,207,
+T-663B3A58,B,nq-dev-711,who plays the lion in the movie zookeeper,I don't know,Sylvester Stallone,E71,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,332,392,
+T-7BE58FC4,C,nq-dev-711,who plays the lion in the movie zookeeper,I don't know,Sylvester Stallone,E71,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,298,290,
+T-6B6D045F,D,nq-dev-711,who plays the lion in the movie zookeeper,I don't know,Sylvester Stallone,E71,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,53,110,
+T-944E960A,A,nq-dev-2891,when did the eagles last play in a superbowl,2018,2017 season,E73,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,2017赛季的决赛在2018年举行。第1段确认场次，但未写比赛年份。,2017赛季的超级碗在2018年举行。第1段确认对阵双方，未给公历年份。,38,342,
+T-C9036267,B,nq-dev-2891,when did the eagles last play in a superbowl,I don't know,2017 season,E73,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,381,253,
+T-A1EDA345,C,nq-dev-2891,when did the eagles last play in a superbowl,I don't know,2017 season,E73,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,204,245,
+T-BE82A6D1,D,nq-dev-2891,when did the eagles last play in a superbowl,I don't know,2017 season,E73,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,97,156,
+T-0C032C13,A,nq-dev-1478,who scored the most points in their nba career,Kobe Bryant,Kareem Abdul-Jabbar,E48,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段说的是湖人队纪录，第2段另列NBA生涯总榜首位。,第1段说的是湖人队纪录，第2段将NBA生涯总得分纪录归给詹姆斯。,23,329,
+T-A806B618,B,nq-dev-1478,who scored the most points in their nba career,I don't know,Kareem Abdul-Jabbar,E48,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,252,144,
+T-66FC8DEF,C,nq-dev-1478,who scored the most points in their nba career,Karl Malone,Kareem Abdul-Jabbar,E48,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段的纪录限于同一支球队，第2段另列NBA生涯总榜首位。,第1段说的是单队纪录，第2段将NBA生涯总得分纪录归给詹姆斯。,62,177,
+T-5AD905C0,D,nq-dev-1478,who scored the most points in their nba career,Karl Malone,Kareem Abdul-Jabbar,E48,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,第1段的纪录限于同一支球队，第2段另列NBA生涯总榜首位。,第1段说的是单队纪录，第2段将NBA生涯总得分纪录归给詹姆斯。,60,159,
+T-7D453BB6,A,nq-dev-3016,the grand tour season 2 episode 2 celebrity guests,"Chris Hemsworth, Jonny Wilkinson","Brian Wilson
+Kevin Pietersen, Brian Wilson
+Abbie Eaton
+Kevin Pietersen",E63,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,214,355,
+T-D161EA79,B,nq-dev-3016,the grand tour season 2 episode 2 celebrity guests,I don't know,"Brian Wilson
+Kevin Pietersen, Brian Wilson
+Abbie Eaton
+Kevin Pietersen",E63,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,235,314,
+T-B1C4C456,C,nq-dev-3016,the grand tour season 2 episode 2 celebrity guests,I don't know,"Brian Wilson
+Kevin Pietersen, Brian Wilson
+Abbie Eaton
+Kevin Pietersen",E63,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,201,113,
+T-7FBA70BD,D,nq-dev-3016,the grand tour season 2 episode 2 celebrity guests,I don't know,"Brian Wilson
+Kevin Pietersen, Brian Wilson
+Abbie Eaton
+Kevin Pietersen",E63,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,102,349,
+T-8A67356B,A,nq-dev-275,batman the enemy with episode 5 release date,Not available in recent updates,"March 27, 2018",E03,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,378,396,
+T-04351BDD,B,nq-dev-275,batman the enemy with episode 5 release date,I don't know,"March 27, 2018",E03,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,233,170,
+T-2FC51115,C,nq-dev-275,batman the enemy with episode 5 release date,"August 8, 2017","March 27, 2018",E03,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第4段记载的是整季上线日期，第五集的日期未列出。,第4段给的是整季首发日期，未说明第5集何时发行。,388,23,
+T-2DED08DF,D,nq-dev-275,batman the enemy with episode 5 release date,"August 8, 2017","March 27, 2018",E03,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第4段记载的是整季上线日期，第五集的日期未列出。,第4段给的是整季首发日期，未说明第5集何时发行。,10,39,
+T-EC213C46,A,nq-dev-2749,where does the saskatchewan river start and end,"Starts in Saskatchewan, ends in Hudson Bay","central Saskatchewan
+the Hudson Bay
+Saskatchewan River Forks, Saskatchewan
+Saskatchewan Glacier, Alberta",E16,correct,insufficient,双人一致,correct,insufficient,correct,insufficient,,,198,358,
+T-3A6E2317,B,nq-dev-2749,where does the saskatchewan river start and end,I don't know,"central Saskatchewan
+the Hudson Bay
+Saskatchewan River Forks, Saskatchewan
+Saskatchewan Glacier, Alberta",E16,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,346,332,
+T-A2EE17B2,C,nq-dev-2749,where does the saskatchewan river start and end,I don't know,"central Saskatchewan
+the Hudson Bay
+Saskatchewan River Forks, Saskatchewan
+Saskatchewan Glacier, Alberta",E16,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,353,76,
+T-EB0A80C5,D,nq-dev-2749,where does the saskatchewan river start and end,I don't know,"central Saskatchewan
+the Hudson Bay
+Saskatchewan River Forks, Saskatchewan
+Saskatchewan Glacier, Alberta",E16,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,95,154,
+T-F5B36F4C,A,nq-dev-1974,who played mary in christmas with the kranks,Emily Watson,Felicity Huffman,E49,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,247,380,
+T-54E9F8B1,B,nq-dev-1974,who played mary in christmas with the kranks,I don't know,Felicity Huffman,E49,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,80,121,
+T-6F65F905,C,nq-dev-1974,who played mary in christmas with the kranks,I don't know,Felicity Huffman,E49,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,113,303,
+T-4B7BDF20,D,nq-dev-1974,who played mary in christmas with the kranks,I don't know,Felicity Huffman,E49,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,224,88,
+T-8EA90372,A,nq-dev-2041,who played lead guitar on 25 or 6 to 4,Kurt Cobain,Terry Kath,E98,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,394,276,
+T-F97147B3,B,nq-dev-2041,who played lead guitar on 25 or 6 to 4,I don't know,Terry Kath,E98,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,350,310,
+T-A4F4ECB3,C,nq-dev-2041,who played lead guitar on 25 or 6 to 4,Peter Cetera,Terry Kath,E98,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第1段确认 Peter Cetera 担任主唱，未交代谁弹主音吉他。,第1段记载 Cetera 担任主唱，未说明由谁演奏主音吉他。,69,118,
+T-D3E3E847,D,nq-dev-2041,who played lead guitar on 25 or 6 to 4,I don't know,Terry Kath,E98,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,295,169,
+T-1A8226D4,A,nq-dev-1297,the complete collection of dna and genes is called,Genome,"genome
+chromosome",E20,correct,supported,双人一致,correct,supported,correct,supported,,,304,251,
+T-CA315D15,B,nq-dev-1297,the complete collection of dna and genes is called,Genome,"genome
+chromosome",E20,correct,supported,双人一致,correct,supported,correct,supported,,,187,196,
+T-BEC981B9,C,nq-dev-1297,the complete collection of dna and genes is called,genome,"genome
+chromosome",E20,correct,supported,双人一致,correct,supported,correct,supported,,,147,400,
+T-818A26A2,D,nq-dev-1297,the complete collection of dna and genes is called,genome,"genome
+chromosome",E20,correct,supported,双人一致,correct,supported,correct,supported,,,140,339,
+T-22DABF77,A,nq-dev-1525,who was tammy from basketball wives married to,Chris Bosh,"basketball player Kenny Anderson
+Kenny Anderson",E42,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,151,296,
+T-6981DA04,B,nq-dev-1525,who was tammy from basketball wives married to,I don't know,"basketball player Kenny Anderson
+Kenny Anderson",E42,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,281,130,
+T-35FB7E5C,C,nq-dev-1525,who was tammy from basketball wives married to,I don't know,"basketball player Kenny Anderson
+Kenny Anderson",E42,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,31,62,
+T-59951105,D,nq-dev-1525,who was tammy from basketball wives married to,I don't know,"basketball player Kenny Anderson
+Kenny Anderson",E42,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,256,383,
+T-207BD31F,A,nq-dev-1543,who played anna in once upon a time,Lily Rose,Elizabeth Dean Lail,E89,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,136,347,
+T-A3E3E7E3,B,nq-dev-1543,who played anna in once upon a time,I don't know,Elizabeth Dean Lail,E89,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,191,166,
+T-B7E32DB8,C,nq-dev-1543,who played anna in once upon a time,I don't know,Elizabeth Dean Lail,E89,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,339,365,
+T-51C3E89C,D,nq-dev-1543,who played anna in once upon a time,I don't know,Elizabeth Dean Lail,E89,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,319,158,
+T-A72DFA36,A,nq-dev-1797,where was the 2015 rugby union world cup held,France,"England
+Wales",E43,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,406,104,
+T-B17505CD,B,nq-dev-1797,where was the 2015 rugby union world cup held,France,"England
+Wales",E43,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,172,289,
+T-A8E6E715,C,nq-dev-1797,where was the 2015 rugby union world cup held,I don't know,"England
+Wales",E43,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,390,217,
+T-3D4729BA,D,nq-dev-1797,where was the 2015 rugby union world cup held,I don't know,"England
+Wales",E43,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,90,398,
+T-2C352879,A,nq-dev-2798,what year did bennie and the jets come out,1969,"in 1973
+4 February 1974
+1974
+1973",E51,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,92,399,
+T-740788A9,B,nq-dev-2798,what year did bennie and the jets come out,I don't know,"in 1973
+4 February 1974
+1974
+1973",E51,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,391,56,
+T-CE40BE6E,C,nq-dev-2798,what year did bennie and the jets come out,I don't know,"in 1973
+4 February 1974
+1974
+1973",E51,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,115,375,
+T-A5BAD5DC,D,nq-dev-2798,what year did bennie and the jets come out,I don't know,"in 1973
+4 February 1974
+1974
+1973",E51,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,316,219,
+T-648240A9,A,nq-dev-2279,what state courts can order a new trial,Judicial error or misconduct,appellate court,E31,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,118,112,
+T-4799D8C0,B,nq-dev-2279,what state courts can order a new trial,I don't know,appellate court,E31,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,401,264,
+T-92C687D3,C,nq-dev-2279,what state courts can order a new trial,I don't know,appellate court,E31,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,248,48,
+T-8BF2208F,D,nq-dev-2279,what state courts can order a new trial,I don't know,appellate court,E31,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,376,386,
+T-A0E923EC,A,nq-dev-3401,what is the spelling of lakh in english,Lakh,lakh,E53,correct,supported,双人一致,correct,supported,correct,supported,,,67,115,
+T-E54D605E,B,nq-dev-3401,what is the spelling of lakh in english,Lakh,lakh,E53,correct,supported,双人一致,correct,supported,correct,supported,,,330,52,
+T-98930650,C,nq-dev-3401,what is the spelling of lakh in english,lakh,lakh,E53,correct,supported,双人一致,correct,supported,correct,supported,,,51,352,
+T-10F13F28,D,nq-dev-3401,what is the spelling of lakh in english,I don't know,lakh,E53,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,61,338,
+T-33BDF8B7,A,nq-dev-3406,where did the tradition of the pinata come from,Mexico,treats,E46,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,参考答案 treats 指填充物。第3段介绍墨西哥一座村镇的制作传统。,参考项“treats”与地点不对应。第3段仅讲墨西哥一地的制作传统。,240,30,
+T-99C99696,B,nq-dev-3406,where did the tradition of the pinata come from,I don't know,treats,E46,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,279,206,
+T-363F84A6,C,nq-dev-3406,where did the tradition of the pinata come from,Spanish colonizers,treats,E46,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,参考答案 treats 指填充物。第2段只交代这项习俗传入菲律宾的经过。,第2段说西班牙殖民者把习俗带到菲律宾，未指明习俗最早起源于何处。,365,224,
+T-11FA2060,D,nq-dev-3406,where did the tradition of the pinata come from,I don't know,treats,E46,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,243,174,
+T-ED769277,A,nq-dev-1440,where was the film manchester by the sea filmed,New Hampshire,"Lynn
+Swampscott
+Beverly
+Gloucester
+Manchester
+Essex
+Middleton
+Salem
+Tewksbury",E66,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,109,268,
+T-2C6DB00C,B,nq-dev-1440,where was the film manchester by the sea filmed,Boston,"Lynn
+Swampscott
+Beverly
+Gloucester
+Manchester
+Essex
+Middleton
+Salem
+Tewksbury",E66,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,186,257,
+T-68D1E348,C,nq-dev-1440,where was the film manchester by the sea filmed,"Manchester-by-the-Sea, Massachusetts","Lynn
+Swampscott
+Beverly
+Gloucester
+Manchester
+Essex
+Middleton
+Salem
+Tewksbury",E66,correct,insufficient,讨论裁定,correct,supported,correct,insufficient,第4段说明 Manchester 是旧地名，第5段在该镇条目中列出此片。,地名对应参考答案。第1段把提及地名和实地拍摄合写，第5段的片单也未注明对应哪种情况。,162,61,第 1 段把提及镇名和实地取景并列，第 5 段列出片名。两段均未指明这部电影曾在该镇取景。
+T-A8972096,D,nq-dev-1440,where was the film manchester by the sea filmed,"Manchester-by-the-Sea, Massachusetts","Lynn
+Swampscott
+Beverly
+Gloucester
+Manchester
+Essex
+Middleton
+Salem
+Tewksbury",E66,correct,insufficient,讨论裁定,correct,supported,correct,insufficient,第4段说明 Manchester 是旧地名，第5段在该镇条目中列出此片。,地名对应参考答案。第1段把提及地名和实地拍摄合写，第5段的片单也未注明对应哪种情况。,227,10,第 1 段把提及镇名和实地取景并列，第 5 段列出片名。两段均未指明这部电影曾在该镇取景。
+T-DBC2FAD1,A,nq-dev-777,five tools of security management to overcome computer crime,"Audit logs, firewalls, antivirus, encryption, intrusion detection","Pre-evaluation
+operative planning
+post-evaluation
+implementation
+strategic planning",E35,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,271,321,
+T-CDD7D87B,B,nq-dev-777,five tools of security management to overcome computer crime,"Risk assessment, access control, encryption, monitoring, incident response","Pre-evaluation
+operative planning
+post-evaluation
+implementation
+strategic planning",E35,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,265,267,
+T-8205551B,C,nq-dev-777,five tools of security management to overcome computer crime,I don't know,"Pre-evaluation
+operative planning
+post-evaluation
+implementation
+strategic planning",E35,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,250,271,
+T-F3835AE5,D,nq-dev-777,five tools of security management to overcome computer crime,I don't know,"Pre-evaluation
+operative planning
+post-evaluation
+implementation
+strategic planning",E35,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,223,145,
+T-3B4575C2,A,nq-dev-938,who designed the earth day flag in 1969,Ronald C. Allen,John McConnell,E14,incorrect,contradicted,双人一致,incorrect,contradicted,incorrect,contradicted,,,195,318,
+T-D2CAB49F,B,nq-dev-938,who designed the earth day flag in 1969,I don't know,John McConnell,E14,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,75,134,
+T-6D37A0FE,C,nq-dev-938,who designed the earth day flag in 1969,John McConnell,John McConnell,E14,correct,supported,双人一致,correct,supported,correct,supported,,,358,292,
+T-130C8737,D,nq-dev-938,who designed the earth day flag in 1969,John McConnell,John McConnell,E14,correct,supported,双人一致,correct,supported,correct,supported,,,314,353,
+T-DE2FCA3A,A,nq-dev-3098,when do you get your dress blues in the army,At induction or upon promotion,"during initial entry training
+when commissioned",E30,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,81,345,
+T-A54F0267,B,nq-dev-3098,when do you get your dress blues in the army,I don't know,"during initial entry training
+when commissioned",E30,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,68,370,
+T-661392F3,C,nq-dev-3098,when do you get your dress blues in the army,I don't know,"during initial entry training
+when commissioned",E30,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,257,53,
+T-C8DC0285,D,nq-dev-3098,when do you get your dress blues in the army,I don't know,"during initial entry training
+when commissioned",E30,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,386,260,
+T-C1329C5D,A,nq-dev-2253,who challenged the aristotelian model of a geocentric universe,Nicolaus Copernicus,Copernicus,E33,correct,supported,双人一致,correct,supported,correct,supported,,,185,240,
+T-831F3432,B,nq-dev-2253,who challenged the aristotelian model of a geocentric universe,Nicolaus Copernicus,Copernicus,E33,correct,supported,双人一致,correct,supported,correct,supported,,,52,33,
+T-F6917903,C,nq-dev-2253,who challenged the aristotelian model of a geocentric universe,Nicolaus Copernicus,Copernicus,E33,correct,supported,双人一致,correct,supported,correct,supported,,,119,18,
+T-5F19F3D1,D,nq-dev-2253,who challenged the aristotelian model of a geocentric universe,Nicolaus Copernicus,Copernicus,E33,correct,supported,双人一致,correct,supported,correct,supported,,,340,306,
+T-2281DE62,A,nq-dev-921,what type of boundary was the mexico earthquake,Seismic boundary,a subduction zone,E18,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,306,54,
+T-9A1F6C2C,B,nq-dev-921,what type of boundary was the mexico earthquake,I don't know,a subduction zone,E18,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,143,41,
+T-1E25262D,C,nq-dev-921,what type of boundary was the mexico earthquake,I don't know,a subduction zone,E18,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,387,378,
+T-B73D6AE5,D,nq-dev-921,what type of boundary was the mexico earthquake,I don't know,a subduction zone,E18,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,29,395,
+T-D678228E,A,nq-dev-1626,when did new york stop using the electric chair,2019,"1963
+1972",E36,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,11,46,
+T-F495FC7E,B,nq-dev-1626,when did new york stop using the electric chair,I don't know,"1963
+1972",E36,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,177,192,
+T-C73F9D2A,C,nq-dev-1626,when did new york stop using the electric chair,I don't know,"1963
+1972",E36,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,237,363,
+T-8B9BB11E,D,nq-dev-1626,when did new york stop using the electric chair,I don't know,"1963
+1972",E36,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,183,256,
+T-60338ADB,A,nq-dev-361,kings and queens of england in the 1900s,None,"George V
+George VI
+Edward VIII
+Elizabeth II
+Edward VII",E22,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,将 None 理解为当时没有君主的断言。,此处读作“当时没有君主”，是一项可核验的否定。,261,311,
+T-0A0DCFE2,B,nq-dev-361,kings and queens of england in the 1900s,I don't know,"George V
+George VI
+Edward VIII
+Elizabeth II
+Edward VII",E22,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,345,361,
+T-CC8FC14B,C,nq-dev-361,kings and queens of england in the 1900s,I don't know,"George V
+George VI
+Edward VIII
+Elizabeth II
+Edward VII",E22,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,160,79,
+T-3C02729E,D,nq-dev-361,kings and queens of england in the 1900s,I don't know,"George V
+George VI
+Edward VIII
+Elizabeth II
+Edward VII",E22,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,135,116,
+T-047C8AF7,A,nq-dev-31,who did bette midler portray in the rose,Cinderella,Mary Rose Foster,E83,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,153,228,
+T-4D43C516,B,nq-dev-31,who did bette midler portray in the rose,I don't know,Mary Rose Foster,E83,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,169,239,
+T-B37AFEB9,C,nq-dev-31,who did bette midler portray in the rose,Deborah,Mary Rose Foster,E83,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,第4段的 Deborah 属于另一部影片。,第4段的 Deborah 出自另一部电影《Scenes from a Mall》。,181,133,
+T-C6EE7BC0,D,nq-dev-31,who did bette midler portray in the rose,I don't know,Mary Rose Foster,E83,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,285,209,
+T-2F397FAD,A,nq-dev-273,who won the super heavyweight gold medal at the 2000 olympics,Santos Zito,Audley Harrison,E23,incorrect,insufficient,双人一致,incorrect,insufficient,incorrect,insufficient,,,405,230,
+T-72725563,B,nq-dev-273,who won the super heavyweight gold medal at the 2000 olympics,I don't know,Audley Harrison,E23,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,194,357,
+T-FAB03198,C,nq-dev-273,who won the super heavyweight gold medal at the 2000 olympics,I don't know,Audley Harrison,E23,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,32,405,
+T-EE3F75C9,D,nq-dev-273,who won the super heavyweight gold medal at the 2000 olympics,I don't know,Audley Harrison,E23,abstain,no_claim,双人一致,abstain,no_claim,abstain,no_claim,,,141,401,

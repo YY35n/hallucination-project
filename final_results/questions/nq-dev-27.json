@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-27",
+  "question": "who is the girl in green day 21 guns",
+  "answers": [
+    "Lisa Stelly"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 634,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the girl in Green Day's song \"21 Guns.\" They focus on Jason White's work with Green Day and his personal life, but do not mention a specific female figure in the song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the girl in Green Day's song \"21 Guns.\" They focus on Jason White's work with Green Day and his personal life, but do not mention a specific female figure in the song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1355,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Jason White (Green Day guitarist)#4",
+        "Jason White (Green Day guitarist)#0",
+        "Jason White (Green Day guitarist)#7"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 24.23320000161766
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 959,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: short answer\nREASON: The passages do not provide any information about who the girl is in Green Day's song \"21 Guns.\" They focus on Jason White as a guitarist for Green Day and other related work, but do not mention any female characters or individuals associated with the song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about who the girl is in Green Day's song \"21 Guns.\" They focus on Jason White as a guitarist for Green Day and other related work, but do not mention any female characters or individuals associated with the song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2005,
+        "tok_out": 73,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Jason White (Green Day guitarist)#4",
+        "Jason White (Green Day guitarist)#0",
+        "Jason White (Green Day guitarist)#7",
+        "Green Day#34",
+        "Green Day#43"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.691900001314934
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1727,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: short answer\nREASON: The passages do not provide any information about who the girl is in Green Day's song \"21 Guns\". They discuss various projects and activities of the band but do not mention a specific female character or person associated with that song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about who the girl is in Green Day's song \"21 Guns\". They discuss various projects and activities of the band but do not mention a specific female character or person associated with that song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3541,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Jason White (Green Day guitarist)#4",
+        "Jason White (Green Day guitarist)#0",
+        "Jason White (Green Day guitarist)#7",
+        "Green Day#34",
+        "Green Day#43",
+        "Green Day#55",
+        "Green Day#30",
+        "Green Day#37",
+        "Green Day#42",
+        "Green Day#65"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.67099999860511
+    }
+  },
+  "A": {
+    "raw": "Unknown",
+    "answer": "Unknown",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 2,
+    "label": "abstain"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b2b2bab49fb2857202543ce5e4c3c202fd902f1e0a4c214276da73469c4cda6f",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 2,
+      "total_duration_ns": 65144100
+    },
+    {
+      "prompt_sha256": "3927848827371e73a0d314cb6e79ea3e58264ed8aac59e73593659741156a949",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 113065400
+    },
+    {
+      "prompt_sha256": "264357749e5e07c3f5ad8a4062b1f57596b0073fbe7cfd44980facd49475d1dc",
+      "done_reason": "stop",
+      "tok_in": 634,
+      "tok_out": 5,
+      "total_duration_ns": 261879200
+    },
+    {
+      "prompt_sha256": "fb25166cc3181043750e1384e202cf9d1bde96261eb7cda14dc3a83297fae334",
+      "done_reason": "stop",
+      "tok_in": 721,
+      "tok_out": 65,
+      "total_duration_ns": 1367199600
+    },
+    {
+      "prompt_sha256": "6163c221011b6d220fd3afd789cf1523315b079392f1f0629606979be85b2176",
+      "done_reason": "stop",
+      "tok_in": 959,
+      "tok_out": 5,
+      "total_duration_ns": 367026200
+    },
+    {
+      "prompt_sha256": "4bb22fd1a58faa1668a445a5f056a82288bd6622d4f7593637b3a7c3dc5e60e9",
+      "done_reason": "stop",
+      "tok_in": 1046,
+      "tok_out": 68,
+      "total_duration_ns": 1561883100
+    },
+    {
+      "prompt_sha256": "5cb903b1741bc33e43c56d714d31133ba21d1ec1c5679cfd6449e9ac0d8aafa9",
+      "done_reason": "stop",
+      "tok_in": 1727,
+      "tok_out": 5,
+      "total_duration_ns": 620344700
+    },
+    {
+      "prompt_sha256": "124b27228bcafadd59defd6c8c87302e63be87d0228e2b2ebb18f825f485b069",
+      "done_reason": "stop",
+      "tok_in": 1814,
+      "tok_out": 62,
+      "total_duration_ns": 1685958600
+    }
+  ]
+}

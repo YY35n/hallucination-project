@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2511",
+  "question": "where did maria work in west side story",
+  "answers": [
+    "the dress shop",
+    "dress shop"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 544,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about where Maria worked or performed in West Side Story. They discuss different aspects of the production, such as cast changes and revivals, but do not mention her work location.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where Maria worked or performed in West Side Story. They discuss different aspects of the production, such as cast changes and revivals, but do not mention her work location.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1175,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "West Side Story#43",
+        "West Side Story (1961 film)#17",
+        "West Side Story#66"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.09000000281958
+    },
+    "5": {
+      "C": {
+        "raw": "The bridal shop",
+        "answer": "The bridal shop",
+        "calls": 1,
+        "tok_in": 829,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not mention where Maria worked in West Side Story. They discuss different aspects of the production such as casting, editing, and recordings but do not provide information about Maria's job or workplace within the story.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention where Maria worked in West Side Story. They discuss different aspects of the production such as casting, editing, and recordings but do not provide information about Maria's job or workplace within the story.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1744,
+        "tok_out": 61,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "West Side Story#43",
+        "West Side Story (1961 film)#17",
+        "West Side Story#66",
+        "West Side Story (1961 film)#4",
+        "West Side Story#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.338300001749303
+    },
+    "10": {
+      "C": {
+        "raw": "Maria worked in a bridal shop with Anita.",
+        "answer": "Maria worked in a bridal shop with Anita",
+        "calls": 1,
+        "tok_in": 1551,
+        "tok_out": 10,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Maria worked in a bridal shop with Anita\nREASON: Passage [9] explicitly states, \"Maria works in a bridal shop with Anita, the girlfriend of her brother, Bernardo.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [9] explicitly states, \"Maria works in a bridal shop with Anita, the girlfriend of her brother, Bernardo.\"",
+        "answer": "Maria worked in a bridal shop with Anita",
+        "calls": 2,
+        "tok_in": 3193,
+        "tok_out": 57,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "West Side Story#43",
+        "West Side Story (1961 film)#17",
+        "West Side Story#66",
+        "West Side Story (1961 film)#4",
+        "West Side Story#12",
+        "West Side Story (1961 film)#16",
+        "West Side Story (1961 film)#33",
+        "West Side Story#52",
+        "West Side Story#24",
+        "West Side Story#59"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.17210000223713
+    }
+  },
+  "A": {
+    "raw": "West Side Story Café",
+    "answer": "West Side Story Café",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Theatrical productions",
+    "answer": "Theatrical productions",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "14b454c6ff6e7ecc2588d1f0ca6386e6b8d23fa7111f65b8047f0e63da6393c1",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 116429700
+    },
+    {
+      "prompt_sha256": "8d1ab9f69411f808708a58ce5a60ce3d5302e59cf4ddda2c4c94c459c59319e6",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 114302400
+    },
+    {
+      "prompt_sha256": "31b639e9d93da60dc759097a747a7a418aa5c6ecb2c1ea771d51e628cfbddfc6",
+      "done_reason": "stop",
+      "tok_in": 544,
+      "tok_out": 5,
+      "total_duration_ns": 236166500
+    },
+    {
+      "prompt_sha256": "12fe671e2672dbbc910250b5d4535f339294b63cd795a33648108e5ba059f6f9",
+      "done_reason": "stop",
+      "tok_in": 631,
+      "tok_out": 60,
+      "total_duration_ns": 1234457000
+    },
+    {
+      "prompt_sha256": "a37d05ba43eb489f2841a9b7976a0ae781d34975adee00213c4f5953ba6eae07",
+      "done_reason": "stop",
+      "tok_in": 829,
+      "tok_out": 4,
+      "total_duration_ns": 315387100
+    },
+    {
+      "prompt_sha256": "9c96d2508ce1d105be47be911207641137dd4d8d26247c5be3f0ac6943c0a0b9",
+      "done_reason": "stop",
+      "tok_in": 915,
+      "tok_out": 57,
+      "total_duration_ns": 1294153700
+    },
+    {
+      "prompt_sha256": "4242d1f74a56286e787dc110486fe640f7251dc7390624f47083e7a4c123225f",
+      "done_reason": "stop",
+      "tok_in": 1551,
+      "tok_out": 10,
+      "total_duration_ns": 659722300
+    },
+    {
+      "prompt_sha256": "03331de42207794864880948d9023ab3eb333559dd51a499aa38055241ea7e14",
+      "done_reason": "stop",
+      "tok_in": 1642,
+      "tok_out": 47,
+      "total_duration_ns": 1379758300
+    }
+  ]
+}

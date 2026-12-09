@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1650",
+  "question": "who has been chosen as the brand ambassador of the campaign 'beti bachao-beti padhao",
+  "answers": [
+    "Sakshi Malik"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Parineeti Chopra",
+        "answer": "Parineeti Chopra",
+        "calls": 1,
+        "tok_in": 607,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Parineeti Chopra\nREASON: Passage [3] states that Parineeti Chopra was appointed as the brand ambassador for the 'Beti Bachao-Beti Padhao' campaign by the Haryana government in 2015.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states that Parineeti Chopra was appointed as the brand ambassador for the 'Beti Bachao-Beti Padhao' campaign by the Haryana government in 2015.",
+        "answer": "Parineeti Chopra",
+        "calls": 2,
+        "tok_in": 1302,
+        "tok_out": 67,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Madhuri Dixit#53",
+        "Tajamul Islam#10",
+        "Parineeti Chopra#28"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 47.55749999822001
+    },
+    "5": {
+      "C": {
+        "raw": "Parineeti Chopra",
+        "answer": "Parineeti Chopra",
+        "calls": 1,
+        "tok_in": 895,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Tajamul Islam\nREASON: Passage [2] states that Tajamul Islam was chosen by the Government of India for the Beti Bachao, Beti Padhao campaign.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] states that Tajamul Islam was chosen by the Government of India for the Beti Bachao, Beti Padhao campaign.",
+        "answer": "Tajamul Islam",
+        "calls": 2,
+        "tok_in": 1878,
+        "tok_out": 55,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Madhuri Dixit#53",
+        "Tajamul Islam#10",
+        "Parineeti Chopra#28",
+        "Tajamul Islam#0",
+        "Royal Rumble match#14"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 50.621400001546135
+    },
+    "10": {
+      "C": {
+        "raw": "Parineeti Chopra",
+        "answer": "Parineeti Chopra",
+        "calls": 1,
+        "tok_in": 1538,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Parineeti Chopra\nREASON: Passage [3] states that \"Chopra was appointed as the brand ambassador for the 'Beti Bachao-Beti Padhao' campaign to promote the cause of girl child by the Haryana government in 2015.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states that \"Chopra was appointed as the brand ambassador for the 'Beti Bachao-Beti Padhao' campaign to promote the cause of girl child by the Haryana government in 2015.\"",
+        "answer": "Parineeti Chopra",
+        "calls": 2,
+        "tok_in": 3164,
+        "tok_out": 73,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Madhuri Dixit#53",
+        "Tajamul Islam#10",
+        "Parineeti Chopra#28",
+        "Tajamul Islam#0",
+        "Royal Rumble match#14",
+        "Michelle Williams (actress)#56",
+        "Royal Rumble match#12",
+        "Batman: The Enemy Within#18",
+        "Madhuri Dixit#54",
+        "Elephant (album)#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 40.88419999970938
+    }
+  },
+  "A": {
+    "raw": "Not specified in the given information",
+    "answer": "Not specified in the given information",
+    "calls": 1,
+    "tok_in": 71,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 88,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b008d2fd3f27c62028f4ef378d92c2e7e62435c289f04b5d705929c9e95dfcc6",
+      "done_reason": "stop",
+      "tok_in": 71,
+      "tok_out": 7,
+      "total_duration_ns": 109020600
+    },
+    {
+      "prompt_sha256": "41a903a1045fe5bc4bad7ae3249e169ed9aa520701213323d9f41c63b33a650a",
+      "done_reason": "stop",
+      "tok_in": 88,
+      "tok_out": 5,
+      "total_duration_ns": 88286900
+    },
+    {
+      "prompt_sha256": "54241eb0d7f28b6ed68c0a1f1fb77ffe223dea9077e35c1357505c4a39d10f1c",
+      "done_reason": "stop",
+      "tok_in": 607,
+      "tok_out": 6,
+      "total_duration_ns": 259313800
+    },
+    {
+      "prompt_sha256": "4ee62b19a7c250fb809c68a8f20a1c727646e7d1e5a14af7b72b8d580afa113d",
+      "done_reason": "stop",
+      "tok_in": 695,
+      "tok_out": 61,
+      "total_duration_ns": 962518200
+    },
+    {
+      "prompt_sha256": "9b9cdf1353a0f8d26c58a3fbe64582805839d054339521e5e48da545bdd2b773",
+      "done_reason": "stop",
+      "tok_in": 895,
+      "tok_out": 6,
+      "total_duration_ns": 327209400
+    },
+    {
+      "prompt_sha256": "c70832c9a761ed893cf21e959a99b4fdee596066caa5b95f7dc542a123679c97",
+      "done_reason": "stop",
+      "tok_in": 983,
+      "tok_out": 49,
+      "total_duration_ns": 881402100
+    },
+    {
+      "prompt_sha256": "3dce6c85beacd074765381faf660bbbc0222b1c4934b32b5281602503ac3ac3f",
+      "done_reason": "stop",
+      "tok_in": 1538,
+      "tok_out": 6,
+      "total_duration_ns": 540872800
+    },
+    {
+      "prompt_sha256": "e3036d29469ab89b39f59247397e907555d59641703b4f2a8fcca25b5d3d8ba9",
+      "done_reason": "stop",
+      "tok_in": 1626,
+      "tok_out": 67,
+      "total_duration_ns": 1395631800
+    }
+  ]
+}

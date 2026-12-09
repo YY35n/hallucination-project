@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-273",
+  "question": "who won the super heavyweight gold medal at the 2000 olympics",
+  "answers": [
+    "Audley Harrison"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 524,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Tyrell Biggs\nREASON: Passage [1] explicitly states that Lennox Lewis lost to Tyrell Biggs in the quarter-finals of the 1984 Summer Olympics, where he won a gold medal. This directly contradicts the draft answer which claims \"I don't know.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that Lennox Lewis lost to Tyrell Biggs in the quarter-finals of the 1984 Summer Olympics, where he won a gold medal. This directly contradicts the draft answer which claims \"I don't know.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1135,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lennox Lewis#5",
+        "Lennox Lewis#38",
+        "Australia at the Winter Olympics#83"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.62990000096033
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 809,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Lennox Lewis\nREASON: The passages mention that Lennox Lewis won a gold medal in the super-heavyweight category at the 1984 Summer Olympics, not the 2000 Olympics. Passage [1] specifically states he represented Canada in the super-heavyweight division at the 1984 Summer Olympics in Los Angeles.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Lennox Lewis won a gold medal in the super-heavyweight category at the 1984 Summer Olympics, not the 2000 Olympics. Passage [1] specifically states he represented Canada in the super-heavyweight division at the 1984 Summer Olympics in Los Angeles.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1705,
+        "tok_out": 86,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lennox Lewis#5",
+        "Lennox Lewis#38",
+        "Australia at the Winter Olympics#83",
+        "Winter Olympic Games#48",
+        "Lennox Lewis#6"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.302700000902405
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1561,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Lennox Lewis\nREASON: Passage [6] states that Lennox Lewis won the super-heavyweight gold medal in 1988 at the Olympics, which was likely referring to the 2000 Summer Olympics as he had already competed and won a gold medal in 1984.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [6] states that Lennox Lewis won the super-heavyweight gold medal in 1988 at the Olympics, which was likely referring to the 2000 Summer Olympics as he had already competed and won a gold medal in 1984.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3209,
+        "tok_out": 78,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lennox Lewis#5",
+        "Lennox Lewis#38",
+        "Australia at the Winter Olympics#83",
+        "Winter Olympic Games#48",
+        "Lennox Lewis#6",
+        "Lennox Lewis#0",
+        "Grand Slam (figure skating)#22",
+        "Lennox Lewis#7",
+        "Brazil at the Olympics#1",
+        "Australia at the Winter Olympics#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 32.91719999833731
+    }
+  },
+  "A": {
+    "raw": "Santos Zito",
+    "answer": "Santos Zito",
+    "calls": 1,
+    "tok_in": 67,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 84,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "11a56cd2616192d23d2ebdd74c813132e477d9250d15add3c2e67255f28fdc38",
+      "done_reason": "stop",
+      "tok_in": 67,
+      "tok_out": 6,
+      "total_duration_ns": 141407600
+    },
+    {
+      "prompt_sha256": "aba4a503acc897306437d9390ecc4066f331dda09e52c4c87058efecb8d5f24e",
+      "done_reason": "stop",
+      "tok_in": 84,
+      "tok_out": 5,
+      "total_duration_ns": 117896000
+    },
+    {
+      "prompt_sha256": "2bd9f2c6e5ce3c918d3ab502cdc15daaf73ecf260fc311b4570c9964b5edb093",
+      "done_reason": "stop",
+      "tok_in": 524,
+      "tok_out": 5,
+      "total_duration_ns": 227758800
+    },
+    {
+      "prompt_sha256": "c9e76cf0445a95d6df5fbf890515453bfbfffd35a79c89ae3ce8154f3df52aaa",
+      "done_reason": "stop",
+      "tok_in": 611,
+      "tok_out": 70,
+      "total_duration_ns": 1399284800
+    },
+    {
+      "prompt_sha256": "b7e45c817d51ee2784d28f0d9ede0462c8831a6d1e6d8b1311e68203e10da92e",
+      "done_reason": "stop",
+      "tok_in": 809,
+      "tok_out": 5,
+      "total_duration_ns": 311407900
+    },
+    {
+      "prompt_sha256": "0dd61e12232f737abe845b155843f8803e48be98c51257c648c5d70c454d3c3b",
+      "done_reason": "stop",
+      "tok_in": 896,
+      "tok_out": 81,
+      "total_duration_ns": 1714056400
+    },
+    {
+      "prompt_sha256": "0e6a6a393e588c0384a850f030121a6609480dba44bd16345e857d600fb940fd",
+      "done_reason": "stop",
+      "tok_in": 1561,
+      "tok_out": 5,
+      "total_duration_ns": 568273400
+    },
+    {
+      "prompt_sha256": "ab0d04cb486533a3a7dd1cbacba6c0870f1b735e75f0983cb4da9bdd5184d001",
+      "done_reason": "stop",
+      "tok_in": 1648,
+      "tok_out": 73,
+      "total_duration_ns": 1811119800
+    }
+  ]
+}

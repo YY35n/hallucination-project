@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2253",
+  "question": "who challenged the aristotelian model of a geocentric universe",
+  "answers": [
+    "Copernicus"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Nicolaus Copernicus",
+        "answer": "Nicolaus Copernicus",
+        "calls": 1,
+        "tok_in": 522,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicolaus Copernicus\nREASON: Passage [1] states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\" This directly supports the draft answer that Nicolaus Copernicus was the one who challenged the Aristotelian (geocentric) model.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\" This directly supports the draft answer that Nicolaus Copernicus was the one who challenged the Aristotelian (geocentric) model.",
+        "answer": "Nicolaus Copernicus",
+        "calls": 2,
+        "tok_in": 1132,
+        "tok_out": 95,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Copernican heliocentrism#0",
+        "Geocentrism#0",
+        "Universe#69"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.216199999296805
+    },
+    "5": {
+      "C": {
+        "raw": "Nicolaus Copernicus",
+        "answer": "Nicolaus Copernicus",
+        "calls": 1,
+        "tok_in": 797,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicolaus Copernicus\nREASON: Passage [1] explicitly states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\"",
+        "answer": "Nicolaus Copernicus",
+        "calls": 2,
+        "tok_in": 1682,
+        "tok_out": 68,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Copernican heliocentrism#0",
+        "Geocentrism#0",
+        "Universe#69",
+        "Geocentrism#13",
+        "Geocentrism#5"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.517999998148298
+    },
+    "10": {
+      "C": {
+        "raw": "Nicolaus Copernicus",
+        "answer": "Nicolaus Copernicus",
+        "calls": 1,
+        "tok_in": 1477,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicolaus Copernicus\nREASON: Passage [1] explicitly states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Copernican heliocentrism challenged the geocentric model of Ptolemy that had prevailed for centuries, which had placed Earth at the center of the Universe.\"",
+        "answer": "Nicolaus Copernicus",
+        "calls": 2,
+        "tok_in": 3042,
+        "tok_out": 68,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Copernican heliocentrism#0",
+        "Geocentrism#0",
+        "Universe#69",
+        "Geocentrism#13",
+        "Geocentrism#5",
+        "Universe#67",
+        "Universe#7",
+        "Universe#6",
+        "Universe#0",
+        "Geocentrism#62"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 25.461200002609985
+    }
+  },
+  "A": {
+    "raw": "Nicolaus Copernicus",
+    "answer": "Nicolaus Copernicus",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 7,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Nicolaus Copernicus",
+    "answer": "Nicolaus Copernicus",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 7,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "8ee4f5bbf1c96217dc04621d5032f7208354c021796e9f4140c03b83f60c34d4",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 7,
+      "total_duration_ns": 154429400
+    },
+    {
+      "prompt_sha256": "669593e736c6185e6678246d5756fc150c99e663308e80b9b55405c2d0043b8b",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 7,
+      "total_duration_ns": 149911600
+    },
+    {
+      "prompt_sha256": "0f22ef1f192b4caf84c021c768d08546d71464410b7450d13d7bf85ab58658fd",
+      "done_reason": "stop",
+      "tok_in": 522,
+      "tok_out": 7,
+      "total_duration_ns": 268693500
+    },
+    {
+      "prompt_sha256": "2b605ea4722a2ce236b915f67c6ea5dd7d9bce0321426250dc1da6911ca4e8a1",
+      "done_reason": "stop",
+      "tok_in": 610,
+      "tok_out": 88,
+      "total_duration_ns": 1713059600
+    },
+    {
+      "prompt_sha256": "a0bcc5cdc0f5a3eea229daa353f18a81660801d2c19e68447e81dd3685ec101a",
+      "done_reason": "stop",
+      "tok_in": 797,
+      "tok_out": 7,
+      "total_duration_ns": 355157200
+    },
+    {
+      "prompt_sha256": "054bfe04200c3dc59a50775c74f6cc3791f1750c7b4807fcc435d55af947be7f",
+      "done_reason": "stop",
+      "tok_in": 885,
+      "tok_out": 61,
+      "total_duration_ns": 1321571200
+    },
+    {
+      "prompt_sha256": "194bc0bb3ec79dcbdef61b51c3d772a6578d2a0f7735ad12612792b20a525155",
+      "done_reason": "stop",
+      "tok_in": 1477,
+      "tok_out": 7,
+      "total_duration_ns": 569252800
+    },
+    {
+      "prompt_sha256": "b1dd5ee09197fb72686141f715026620052578fbaf4634af8bb48f215f3f468b",
+      "done_reason": "stop",
+      "tok_in": 1565,
+      "tok_out": 61,
+      "total_duration_ns": 1577894100
+    }
+  ]
+}

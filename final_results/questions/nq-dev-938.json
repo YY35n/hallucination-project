@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-938",
+  "question": "who designed the earth day flag in 1969",
+  "answers": [
+    "John McConnell"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "John McConnell",
+        "answer": "John McConnell",
+        "calls": 1,
+        "tok_in": 509,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: John McConnell\nREASON: Passage [1] explicitly states \"During 1969, peace activist John McConnell proposed his design titled the Earth Flag.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"During 1969, peace activist John McConnell proposed his design titled the Earth Flag.\"",
+        "answer": "John McConnell",
+        "calls": 2,
+        "tok_in": 1103,
+        "tok_out": 44,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Flag of Earth#1",
+        "Flag of Earth#3",
+        "Flag of Earth#10"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.68189999894821
+    },
+    "5": {
+      "C": {
+        "raw": "John McConnell",
+        "answer": "John McConnell",
+        "calls": 1,
+        "tok_in": 795,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: John McConnell\nREASON: Passage [1] explicitly states that \"During 1969, peace activist John McConnell proposed his design titled the Earth Flag.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"During 1969, peace activist John McConnell proposed his design titled the Earth Flag.\"",
+        "answer": "John McConnell",
+        "calls": 2,
+        "tok_in": 1675,
+        "tok_out": 45,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Flag of Earth#1",
+        "Flag of Earth#3",
+        "Flag of Earth#10",
+        "Flag of Earth#2",
+        "Flag of Earth#7"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.324399997567525
+    },
+    "10": {
+      "C": {
+        "raw": "John McConnell",
+        "answer": "John McConnell",
+        "calls": 1,
+        "tok_in": 1480,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: John McConnell\nREASON: Passage [2] explicitly states \"In 1970, McConnell organized the first Earth Day, in San Francisco, California, at which his flags were used.\" This directly supports that John McConnell designed the Earth Day flag in 1969.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states \"In 1970, McConnell organized the first Earth Day, in San Francisco, California, at which his flags were used.\" This directly supports that John McConnell designed the Earth Day flag in 1969.",
+        "answer": "John McConnell",
+        "calls": 2,
+        "tok_in": 3045,
+        "tok_out": 70,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Flag of Earth#1",
+        "Flag of Earth#3",
+        "Flag of Earth#10",
+        "Flag of Earth#2",
+        "Flag of Earth#7",
+        "Flag of Bhutan#1",
+        "Flag of Bhutan#13",
+        "Flag of Earth#6",
+        "Flag of Earth#16",
+        "Flag of Earth#36"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.0403999996488
+    }
+  },
+  "A": {
+    "raw": "Ronald C. Allen",
+    "answer": "Ronald C. Allen",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "f078931857de9d7c2fc509e5405c337838703250fa78fc45e44b8fe2cb2094e3",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 6,
+      "total_duration_ns": 153309100
+    },
+    {
+      "prompt_sha256": "daac8eeaef0bff143c9b92b68cfb0e6640094c9e9d09e0c204d1e57c0cb8c895",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 5,
+      "total_duration_ns": 126788900
+    },
+    {
+      "prompt_sha256": "1b217db98998f545b2113156877c11b53f74d0c5bd0e8e7ac54bd84efd36395b",
+      "done_reason": "stop",
+      "tok_in": 509,
+      "tok_out": 3,
+      "total_duration_ns": 184759100
+    },
+    {
+      "prompt_sha256": "feb1ed65cde224d305c91cce878a7a0c69848ade00fab857ec152dbd24c4e115",
+      "done_reason": "stop",
+      "tok_in": 594,
+      "tok_out": 41,
+      "total_duration_ns": 904894900
+    },
+    {
+      "prompt_sha256": "9e14208a349452613b285bd66612897aebbd63b4ebaf77683799b241f5b12298",
+      "done_reason": "stop",
+      "tok_in": 795,
+      "tok_out": 3,
+      "total_duration_ns": 275174300
+    },
+    {
+      "prompt_sha256": "23b8f2ee9145a1fe22bef051b950b6a0d9bb0d402651391c3e4b0c4208f8c1ff",
+      "done_reason": "stop",
+      "tok_in": 880,
+      "tok_out": 42,
+      "total_duration_ns": 997693200
+    },
+    {
+      "prompt_sha256": "4fa8a77096c50baf0e961400dbecc70f017ef0f7531bb3bb569df8e02ef0c8ed",
+      "done_reason": "stop",
+      "tok_in": 1480,
+      "tok_out": 3,
+      "total_duration_ns": 490674800
+    },
+    {
+      "prompt_sha256": "006d3311f31b4fa1e38ba432490077d7da9184621c58c3fa7edb262a10725492",
+      "done_reason": "stop",
+      "tok_in": 1565,
+      "tok_out": 67,
+      "total_duration_ns": 1688648800
+    }
+  ]
+}

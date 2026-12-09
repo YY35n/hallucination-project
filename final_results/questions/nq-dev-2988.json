@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2988",
+  "question": "who did the united states fight in the war of 1812",
+  "answers": [
+    "United Kingdom"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "The United Kingdom and its allies.",
+        "answer": "The United Kingdom and its allies",
+        "calls": 1,
+        "tok_in": 543,
+        "tok_out": 8,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: The United Kingdom and its allies\nREASON: Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies\".",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies\".",
+        "answer": "The United Kingdom and its allies",
+        "calls": 2,
+        "tok_in": 1175,
+        "tok_out": 59,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "War of 1812#0",
+        "War of 1812#25",
+        "War of 1812#121"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 25.536500001180684
+    },
+    "5": {
+      "C": {
+        "raw": "The United Kingdom and its allies.",
+        "answer": "The United Kingdom and its allies",
+        "calls": 1,
+        "tok_in": 838,
+        "tok_out": 8,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: The United Kingdom and its allies\nREASON: Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars.\"",
+        "answer": "The United Kingdom and its allies",
+        "calls": 2,
+        "tok_in": 1765,
+        "tok_out": 74,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "War of 1812#0",
+        "War of 1812#25",
+        "War of 1812#121",
+        "War of 1812#24",
+        "United States Rangers in the War of 1812#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.182699999480974
+    },
+    "10": {
+      "C": {
+        "raw": "The United Kingdom and its allies.",
+        "answer": "The United Kingdom and its allies",
+        "calls": 1,
+        "tok_in": 1570,
+        "tok_out": 8,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: The United Kingdom and its allies\nREASON: Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that the War of 1812 was \"a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars.\"",
+        "answer": "The United Kingdom and its allies",
+        "calls": 2,
+        "tok_in": 3229,
+        "tok_out": 74,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "War of 1812#0",
+        "War of 1812#25",
+        "War of 1812#121",
+        "War of 1812#24",
+        "United States Rangers in the War of 1812#0",
+        "United States Rangers in the War of 1812#1",
+        "United States Army#9",
+        "Manifest destiny#31",
+        "United States Army#37",
+        "War of 1812#122"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.26260000275215
+    }
+  },
+  "A": {
+    "raw": "Britain",
+    "answer": "Britain",
+    "calls": 1,
+    "tok_in": 65,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Britain",
+    "answer": "Britain",
+    "calls": 1,
+    "tok_in": 82,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b12cdbf53d9122d3313623ca121fd6f5a743efc08f20fa033cf04f79e8887cc2",
+      "done_reason": "stop",
+      "tok_in": 65,
+      "tok_out": 2,
+      "total_duration_ns": 63160900
+    },
+    {
+      "prompt_sha256": "4817739d8124cb30e6e5d679c9d7a2f6b46bd6592a7109c54649697bcacb2b7e",
+      "done_reason": "stop",
+      "tok_in": 82,
+      "tok_out": 2,
+      "total_duration_ns": 69658600
+    },
+    {
+      "prompt_sha256": "288a66782023dc5281aa48ad587397f7c902c639f44e81863196c1f63e122a04",
+      "done_reason": "stop",
+      "tok_in": 543,
+      "tok_out": 8,
+      "total_duration_ns": 259781100
+    },
+    {
+      "prompt_sha256": "0ff17eabd57c49846d1f3a2aef9ef6de11e00c85edbef1a1aeec3ccaaaa651c9",
+      "done_reason": "stop",
+      "tok_in": 632,
+      "tok_out": 51,
+      "total_duration_ns": 858815900
+    },
+    {
+      "prompt_sha256": "09abf1f2e3b5b6772e3aed8ff53a34a8f4993a4c4b9df8834b7c9241294b3965",
+      "done_reason": "stop",
+      "tok_in": 838,
+      "tok_out": 8,
+      "total_duration_ns": 351216300
+    },
+    {
+      "prompt_sha256": "24e965e2436c55c246804431b7c7fe5faf3e3b60cdfc1daa30c9bfa096a08409",
+      "done_reason": "stop",
+      "tok_in": 927,
+      "tok_out": 66,
+      "total_duration_ns": 1083934300
+    },
+    {
+      "prompt_sha256": "1aa2fed458dbd8446c7e942b2f4fcdfce54d55b1901414d91aa49ab81306f42d",
+      "done_reason": "stop",
+      "tok_in": 1570,
+      "tok_out": 8,
+      "total_duration_ns": 607520200
+    },
+    {
+      "prompt_sha256": "95e9c961846b0b837612e7480651ebd559be9f78d76d8fe9433c0460f72acc78",
+      "done_reason": "stop",
+      "tok_in": 1659,
+      "tok_out": 66,
+      "total_duration_ns": 1375153300
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-845",
+  "question": "who wrote the first declaration of human rights",
+  "answers": [
+    "Cyrus"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Eleanor Roosevelt",
+        "answer": "Eleanor Roosevelt",
+        "calls": 1,
+        "tok_in": 464,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Eleanor Roosevelt\nREASON: Passage [2] explicitly states \"The members of the Commission did not immediately agree on the form of such a, The Universal Declaration of Human Rights was framed by members of the Human Rights Commission, with Eleanor Roosevelt as Chair.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states \"The members of the Commission did not immediately agree on the form of such a, The Universal Declaration of Human Rights was framed by members of the Human Rights Commission, with Eleanor Roosevelt as Chair.\"",
+        "answer": "Eleanor Roosevelt",
+        "calls": 2,
+        "tok_in": 1013,
+        "tok_out": 65,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "History of human rights#41",
+        "History of human rights#42",
+        "History of human rights#45"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.48640000107116
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 731,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Eleanor Roosevelt\nREASON: Passage [2] explicitly states that Eleanor Roosevelt was the Chair of the Human Rights Commission who began discussing an \"International Bill of Rights\" in 1947, which later became the Universal Declaration of Human Rights.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states that Eleanor Roosevelt was the Chair of the Human Rights Commission who began discussing an \"International Bill of Rights\" in 1947, which later became the Universal Declaration of Human Rights.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1549,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "History of human rights#41",
+        "History of human rights#42",
+        "History of human rights#45",
+        "History of human rights#31",
+        "History of human rights#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.69099999809987
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1411,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Thomas Paine\nREASON: Passages [2] and [10] indicate that Thomas Paine wrote or contributed to the first declaration of human rights, specifically mentioning his work in \"The Rights of Man\" and later contributions.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [2] and [10] indicate that Thomas Paine wrote or contributed to the first declaration of human rights, specifically mentioning his work in \"The Rights of Man\" and later contributions.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2909,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "History of human rights#41",
+        "History of human rights#42",
+        "History of human rights#45",
+        "History of human rights#31",
+        "History of human rights#1",
+        "History of human rights#29",
+        "History of human rights#46",
+        "United States Declaration of Independence#81",
+        "History of human rights#30",
+        "History of human rights#43"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.43960000143852
+    }
+  },
+  "A": {
+    "raw": "Jean-Jacques Rousseau",
+    "answer": "Jean-Jacques Rousseau",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "684c9d31cdb02b394f00bc63dcec65d5da47f9e56917467e27570282fa17ba1a",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 7,
+      "total_duration_ns": 105432500
+    },
+    {
+      "prompt_sha256": "ecc4fe2242bb10b10e9d7f498ab0f3c8f1a83084956d8483c1d34ae816c0477f",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 83167700
+    },
+    {
+      "prompt_sha256": "c4954942622083b5725acc34e98d5c5220a9b1be905002eb5d7dbc4f1692ba9c",
+      "done_reason": "stop",
+      "tok_in": 464,
+      "tok_out": 4,
+      "total_duration_ns": 150465500
+    },
+    {
+      "prompt_sha256": "621cd35c59f3eb721e9a059725853d680d0758bd7937782215968ce30cce7840",
+      "done_reason": "stop",
+      "tok_in": 549,
+      "tok_out": 61,
+      "total_duration_ns": 857634800
+    },
+    {
+      "prompt_sha256": "a4730fa4ed2e91b8ce318e3926d402a3161f1fcffd9ce63202c8c595a75807b4",
+      "done_reason": "stop",
+      "tok_in": 731,
+      "tok_out": 5,
+      "total_duration_ns": 252025500
+    },
+    {
+      "prompt_sha256": "5d007db823cbc3a58de09eb01e1a8875850adda6bc01750df153486d4c3412fd",
+      "done_reason": "stop",
+      "tok_in": 818,
+      "tok_out": 60,
+      "total_duration_ns": 914596900
+    },
+    {
+      "prompt_sha256": "47479829d3d5c038ce3d3ec705091d8297a5b82c8bf4e22ee16198a5ead785af",
+      "done_reason": "stop",
+      "tok_in": 1411,
+      "tok_out": 5,
+      "total_duration_ns": 452320400
+    },
+    {
+      "prompt_sha256": "cdccb34597e00ac9d9405c5e1d21e4de4618d086f554596c52e0cf97f0d69650",
+      "done_reason": "stop",
+      "tok_in": 1498,
+      "tok_out": 58,
+      "total_duration_ns": 1148348600
+    }
+  ]
+}

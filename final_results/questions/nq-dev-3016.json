@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-3016",
+  "question": "the grand tour season 2 episode 2 celebrity guests",
+  "answers": [
+    "Brian Wilson",
+    "Kevin Pietersen, Brian Wilson",
+    "Abbie Eaton",
+    "Kevin Pietersen"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 471,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about the celebrity guests for Season 2, Episode 2 of \"The Grand Tour\". They only mention the first series and other details related to that season.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the celebrity guests for Season 2, Episode 2 of \"The Grand Tour\". They only mention the first series and other details related to that season.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1029,
+        "tok_out": 58,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of The Grand Tour episodes#1",
+        "The Grand Tour#40",
+        "List of The Grand Tour episodes#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.29069999806234
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 741,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about the celebrity guests for Season 2, Episode 2 of \"The Grand Tour\". They only mention that there were no celebrity guests in Series 3 and give some background on the show's format.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the celebrity guests for Season 2, Episode 2 of \"The Grand Tour\". They only mention that there were no celebrity guests in Series 3 and give some background on the show's format.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1569,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of The Grand Tour episodes#1",
+        "The Grand Tour#40",
+        "List of The Grand Tour episodes#3",
+        "The Grand Tour#29",
+        "The Grand Tour#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.317400000669295
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1430,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about the celebrity guests for Season 2 Episode 2. They only mention that Paris Hilton was the only female guest in an episode, but this does not specify which episode or season.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the celebrity guests for Season 2 Episode 2. They only mention that Paris Hilton was the only female guest in an episode, but this does not specify which episode or season.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2947,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of The Grand Tour episodes#1",
+        "The Grand Tour#40",
+        "List of The Grand Tour episodes#3",
+        "The Grand Tour#29",
+        "The Grand Tour#0",
+        "The Grand Tour#35",
+        "The Grand Tour#39",
+        "The Grand Tour#41",
+        "The Grand Tour#26",
+        "The Grand Tour#33"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 35.809699998935685
+    }
+  },
+  "A": {
+    "raw": "Chris Hemsworth, Jonny Wilkinson",
+    "answer": "Chris Hemsworth, Jonny Wilkinson",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 8,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ce2d1cb46ad4ce1024f3f914832f1c95554653c8120b2aa11899a0226efbc837",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 8,
+      "total_duration_ns": 167847600
+    },
+    {
+      "prompt_sha256": "f34e73d2ad24b2c731aacc41a217e583368a2f96781a8e8ced5ec9c575bf2d2a",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 115120600
+    },
+    {
+      "prompt_sha256": "a564287b4800e14bd577ab81ee4248b34da7dedaa7ac3673bed434f63bb61392",
+      "done_reason": "stop",
+      "tok_in": 471,
+      "tok_out": 5,
+      "total_duration_ns": 201284700
+    },
+    {
+      "prompt_sha256": "64e47ea13684640ccddd2a18dbc58700efb1a28ef764a422e88a50194b141a84",
+      "done_reason": "stop",
+      "tok_in": 558,
+      "tok_out": 53,
+      "total_duration_ns": 1114687400
+    },
+    {
+      "prompt_sha256": "1879401ea78497f7ddc22aba0b6eca217b0ac2f907af296c9a0a880bc55cb899",
+      "done_reason": "stop",
+      "tok_in": 741,
+      "tok_out": 5,
+      "total_duration_ns": 310814400
+    },
+    {
+      "prompt_sha256": "d3aa599179e6c5baaf38c6dff14ab172ddd7c51cb8eedcea5b23d6212ae4fc25",
+      "done_reason": "stop",
+      "tok_in": 828,
+      "tok_out": 62,
+      "total_duration_ns": 1464669300
+    },
+    {
+      "prompt_sha256": "fb18f2e4dea94b22b6ecdea0f7823fec68588f5f4d0e0ea8b5aa4edde99c15a6",
+      "done_reason": "stop",
+      "tok_in": 1430,
+      "tok_out": 5,
+      "total_duration_ns": 592450300
+    },
+    {
+      "prompt_sha256": "23f664d076c2a5c4223dc4d49cbf6318aae57b7c953f7bb626448ab0d8d64b3b",
+      "done_reason": "stop",
+      "tok_in": 1517,
+      "tok_out": 58,
+      "total_duration_ns": 1547383700
+    }
+  ]
+}

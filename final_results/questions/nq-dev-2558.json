@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2558",
+  "question": "where does the bob and tom show broadcast from",
+  "answers": [
+    "WFBQ in Indianapolis, Indiana",
+    "Indianapolis, Indiana"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 537,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about where the Bob and Tom show broadcasts from. They mainly discuss other aspects of the shows, such as cast members, media releases, and production details.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the Bob and Tom show broadcasts from. They mainly discuss other aspects of the shows, such as cast members, media releases, and production details.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1161,
+        "tok_out": 61,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Bob Newhart Show#21",
+        "Tom Green#38",
+        "Tom Green#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.055899997416418
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 831,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about where the show broadcasts from, only details about its cast and media releases.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the show broadcasts from, only details about its cast and media releases.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1749,
+        "tok_out": 46,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Bob Newhart Show#21",
+        "Tom Green#38",
+        "Tom Green#20",
+        "The Bob Newhart Show#18",
+        "The Bob Newhart Show#17"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.921299999434268
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1588,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nThe Bob Newhart Show and Tom Green's House Tonight do not specify a broadcast location.\nREASON: The passages provided do not mention where the shows are broadcast from. Passage [1] discusses home media releases of The Bob Newhart Show, while passage [2] talks about Tom Green's House Tonight but does not provide information on its broadcast location.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provided do not mention where the shows are broadcast from. Passage [1] discusses home media releases of The Bob Newhart Show, while passage [2] talks about Tom Green's House Tonight but does not provide information on its broadcast location.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3263,
+        "tok_out": 87,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Bob Newhart Show#21",
+        "Tom Green#38",
+        "Tom Green#20",
+        "The Bob Newhart Show#18",
+        "The Bob Newhart Show#17",
+        "The Bob Newhart Show#0",
+        "Tom Green#39",
+        "Tom Green#33",
+        "The Bob Newhart Show#16",
+        "The Bob Newhart Show#6"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.30710000084946
+    }
+  },
+  "A": {
+    "raw": "Las Vegas, Nevada",
+    "answer": "Las Vegas, Nevada",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "cabab6c9d7bc00b952444dd043aef9aed1163ddfe31c921edab50577348529e6",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 117087400
+    },
+    {
+      "prompt_sha256": "912d8b7adc4f628e9bf8f0bd9156e8dafcd4689030eeb2f93deab2bb474e2c58",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 111035100
+    },
+    {
+      "prompt_sha256": "434e56f7552dee0575a5331b11c369453d82ceeccb28e0b6de408a8667211c76",
+      "done_reason": "stop",
+      "tok_in": 537,
+      "tok_out": 5,
+      "total_duration_ns": 231552200
+    },
+    {
+      "prompt_sha256": "df2d8c5e04402e9a9320aa5c001fbf35f5aaf7d65b7629faf4516c385f957ac1",
+      "done_reason": "stop",
+      "tok_in": 624,
+      "tok_out": 56,
+      "total_duration_ns": 1195555900
+    },
+    {
+      "prompt_sha256": "4f630a928edec4e4d0abfff92fc86d0a9ea8994fcd9690325f81ca2e92961ca5",
+      "done_reason": "stop",
+      "tok_in": 831,
+      "tok_out": 5,
+      "total_duration_ns": 329991800
+    },
+    {
+      "prompt_sha256": "f1c634dace192253d7d7789b3aed713c3c79568a8654ad032c2d3b188cafe02a",
+      "done_reason": "stop",
+      "tok_in": 918,
+      "tok_out": 41,
+      "total_duration_ns": 1009776900
+    },
+    {
+      "prompt_sha256": "7ab5444b4f2fa208a31a753211db3cee50b3ecf32bbcdaa5d8aae701fbe9a277",
+      "done_reason": "stop",
+      "tok_in": 1588,
+      "tok_out": 5,
+      "total_duration_ns": 568628500
+    },
+    {
+      "prompt_sha256": "d879527f50d0174ace20708ddc0824f85425f990b048ebf23c4a082d54f99cf1",
+      "done_reason": "stop",
+      "tok_in": 1675,
+      "tok_out": 82,
+      "total_duration_ns": 2044923700
+    }
+  ]
+}

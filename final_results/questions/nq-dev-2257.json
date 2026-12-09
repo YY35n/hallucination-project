@@ -1,0 +1,180 @@
+{
+  "qid": "nq-dev-2257",
+  "question": "who starred in the tv show even stevens",
+  "answers": [
+    "Nick Spano",
+    "Donna Pescow",
+    "Christy Carlson Romano",
+    "Shia LaBeouf",
+    "Tom Virtue"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Shia LaBeouf",
+        "answer": "Shia LaBeouf",
+        "calls": 1,
+        "tok_in": 533,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Shia LaBeouf\nREASON: Passage [2] states that \"Louis Anthony Stevens (Shia LaBeouf)\" is a main character in the show, indicating he starred in Even Stevens.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] states that \"Louis Anthony Stevens (Shia LaBeouf)\" is a main character in the show, indicating he starred in Even Stevens.",
+        "answer": "Shia LaBeouf",
+        "calls": 2,
+        "tok_in": 1154,
+        "tok_out": 58,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Even Stevens#15",
+        "Even Stevens#1",
+        "Even Stevens#21"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.838299999420997
+    },
+    "5": {
+      "C": {
+        "raw": "Shia LaBeouf",
+        "answer": "Shia LaBeouf",
+        "calls": 1,
+        "tok_in": 808,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Shia LaBeouf\nREASON: Passage [2] mentions that Shia LaBeouf stars as Louis Anthony Stevens in the show.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] mentions that Shia LaBeouf stars as Louis Anthony Stevens in the show.",
+        "answer": "Shia LaBeouf",
+        "calls": 2,
+        "tok_in": 1704,
+        "tok_out": 45,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Even Stevens#15",
+        "Even Stevens#1",
+        "Even Stevens#21",
+        "Even Stevens#16",
+        "Even Stevens#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.91970000078436
+    },
+    "10": {
+      "C": {
+        "raw": "Shia LaBeouf, Christy Carlson Romano",
+        "answer": "Shia LaBeouf, Christy Carlson Romano",
+        "calls": 1,
+        "tok_in": 1569,
+        "tok_out": 13,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Shia LaBeouf, Christy Carlson Romano\nREASON: Passage [2] mentions Shia LaBeouf as Louis Anthony Stevens and Christy Carlson Romano as Ren's science teacher.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] mentions Shia LaBeouf as Louis Anthony Stevens and Christy Carlson Romano as Ren's science teacher.",
+        "answer": "Shia LaBeouf, Christy Carlson Romano",
+        "calls": 2,
+        "tok_in": 3232,
+        "tok_out": 63,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Even Stevens#15",
+        "Even Stevens#1",
+        "Even Stevens#21",
+        "Even Stevens#16",
+        "Even Stevens#0",
+        "The Even Stevens Movie#2",
+        "Even Stevens#5",
+        "Even Stevens#26",
+        "Even Stevens#25",
+        "Even Stevens#20"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.106600001687184
+    }
+  },
+  "A": {
+    "raw": "Ethan Hawke and Winona Ryder",
+    "answer": "Ethan Hawke and Winona Ryder",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 9,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e8b3862af816b2ebac922dfe23174835e75aa21c6064b2b51e3d0598d000c3d8",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 9,
+      "total_duration_ns": 194693400
+    },
+    {
+      "prompt_sha256": "73d33ab7e07afe6a991b1b29a60168259850067f7f4d063248a84979cba869a8",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 114123300
+    },
+    {
+      "prompt_sha256": "f745f47a16ab3da4695681a6efc0c41621c2569d24e6374073e742eb24c3462d",
+      "done_reason": "stop",
+      "tok_in": 533,
+      "tok_out": 7,
+      "total_duration_ns": 263669700
+    },
+    {
+      "prompt_sha256": "70c8bc4457f277f30e88c386bc4dc091f7cf6e3e6214cfd1fbd2273934c401cc",
+      "done_reason": "stop",
+      "tok_in": 621,
+      "tok_out": 51,
+      "total_duration_ns": 1064688300
+    },
+    {
+      "prompt_sha256": "5de5b5dd1e3d30fb6778c806bd3bc7b73bcaf21fedaa5566f91a203a9b65daa9",
+      "done_reason": "stop",
+      "tok_in": 808,
+      "tok_out": 7,
+      "total_duration_ns": 354858100
+    },
+    {
+      "prompt_sha256": "9ba03678528d7c2ffc1e251bdaf14a85a46fa45d7b55e064aecc1640d88b0ee1",
+      "done_reason": "stop",
+      "tok_in": 896,
+      "tok_out": 38,
+      "total_duration_ns": 929333900
+    },
+    {
+      "prompt_sha256": "ca9d6be716566f2fa2c50ec86434ae7abb2a56a8115d7580ab34f64f537d9f30",
+      "done_reason": "stop",
+      "tok_in": 1569,
+      "tok_out": 13,
+      "total_duration_ns": 745955500
+    },
+    {
+      "prompt_sha256": "47bb809a717507b9cc41ae581cbf09f6dee8d135177d7da59b8d100f8d0a1763",
+      "done_reason": "stop",
+      "tok_in": 1663,
+      "tok_out": 50,
+      "total_duration_ns": 1450206200
+    }
+  ]
+}

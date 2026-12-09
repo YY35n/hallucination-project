@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1540",
+  "question": "who was the first president of the constituent assembly",
+  "answers": [
+    "Dr. Rajendra Prasad"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Rajendra Prasad",
+        "answer": "Rajendra Prasad",
+        "calls": 1,
+        "tok_in": 606,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Rajendra Prasad\nREASON: Passage [2] explicitly states \"13 December 1946: An President Appointed – ⁣Rajendra Prasad, vice-chairman Harendra Coomar Mookerjee and constitutional legal adviser B. N. Rau\" which indicates that Rajendra Prasad was the first president of the Constituent Assembly.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states \"13 December 1946: An President Appointed – ⁣Rajendra Prasad, vice-chairman Harendra Coomar Mookerjee and constitutional legal adviser B. N. Rau\" which indicates that Rajendra Prasad was the first president of the Constituent Assembly.",
+        "answer": "Rajendra Prasad",
+        "calls": 2,
+        "tok_in": 1299,
+        "tok_out": 93,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Constituent Assembly of India#18",
+        "Constituent Assembly of India#15",
+        "Constituent assembly#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.24550000290037
+    },
+    "5": {
+      "C": {
+        "raw": "Rajendra Prasad",
+        "answer": "Rajendra Prasad",
+        "calls": 1,
+        "tok_in": 933,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Rajendra Prasad\nREASON: Passage [2] states \"13 December 1946: An President Appointed – ⁣Rajendra Prasad, vice-chairman Harendra Coomar Mookerjee and constitutional legal adviser B. N. Rau\" which clearly indicates that Rajendra Prasad was the first president of the Constituent Assembly.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] states \"13 December 1946: An President Appointed – ⁣Rajendra Prasad, vice-chairman Harendra Coomar Mookerjee and constitutional legal adviser B. N. Rau\" which clearly indicates that Rajendra Prasad was the first president of the Constituent Assembly.",
+        "answer": "Rajendra Prasad",
+        "calls": 2,
+        "tok_in": 1953,
+        "tok_out": 93,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Constituent Assembly of India#18",
+        "Constituent Assembly of India#15",
+        "Constituent assembly#1",
+        "Constituent Assembly of India#12",
+        "Constituent assembly#6"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.578399998659734
+    },
+    "10": {
+      "C": {
+        "raw": "Rajendra Prasad",
+        "answer": "Rajendra Prasad",
+        "calls": 1,
+        "tok_in": 1689,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Rajendra Prasad\nREASON: Passage [8] explicitly states \"Rajendra Prasad was elected as the president and Harendra Coomar Mookerjee, a Christian from Bengal and former vice-chancellor of Calcutta University, was vice-president.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [8] explicitly states \"Rajendra Prasad was elected as the president and Harendra Coomar Mookerjee, a Christian from Bengal and former vice-chancellor of Calcutta University, was vice-president.\"",
+        "answer": "Rajendra Prasad",
+        "calls": 2,
+        "tok_in": 3465,
+        "tok_out": 70,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Constituent Assembly of India#18",
+        "Constituent Assembly of India#15",
+        "Constituent assembly#1",
+        "Constituent Assembly of India#12",
+        "Constituent assembly#6",
+        "Constituent assembly#13",
+        "Constituent Assembly of India#7",
+        "Constituent Assembly of India#13",
+        "1949 Israeli Constituent Assembly election#4",
+        "Constituent Assembly of India#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.69319999968866
+    }
+  },
+  "A": {
+    "raw": "None, as there wasn't one. The Constituent Assembly was established after India's independence in 1947.",
+    "answer": "None, as there wasn't one. The Constituent Assembly was established after India's independence in 1947",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 26,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "a2ed6a5dc8375bfc8d8abc643b96c8a9660ca816cca1736982005a822819ab14",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 26,
+      "total_duration_ns": 321273800
+    },
+    {
+      "prompt_sha256": "76f3622bb6101fbbc5ce4e594cf8fe4935ca67e27adab9cfe2753bb199185e4f",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 83428800
+    },
+    {
+      "prompt_sha256": "467e8d465fd270310c29a2fff180f05583f08fd96bc600226a22ac95199fc1ef",
+      "done_reason": "stop",
+      "tok_in": 606,
+      "tok_out": 6,
+      "total_duration_ns": 238430800
+    },
+    {
+      "prompt_sha256": "b9d7f7fb280ea09d5f2329c9c444df1ad5862db46be2530a7a1c878c533e7e3c",
+      "done_reason": "stop",
+      "tok_in": 693,
+      "tok_out": 87,
+      "total_duration_ns": 1246689000
+    },
+    {
+      "prompt_sha256": "e6ffed123e2953940c4771f911c46f4b46be127886c046b1b947a7ab580c7eaa",
+      "done_reason": "stop",
+      "tok_in": 933,
+      "tok_out": 6,
+      "total_duration_ns": 349133800
+    },
+    {
+      "prompt_sha256": "791e0b976b43dcfe6c1679fce962d87d2f9fe4b9c8e4eadd17f231a80db8eb86",
+      "done_reason": "stop",
+      "tok_in": 1020,
+      "tok_out": 87,
+      "total_duration_ns": 1372259700
+    },
+    {
+      "prompt_sha256": "88d560ca3372e72431be0b3c5dee1de6c8e4c2a1f865afd3d3655f92f662b806",
+      "done_reason": "stop",
+      "tok_in": 1689,
+      "tok_out": 6,
+      "total_duration_ns": 621600800
+    },
+    {
+      "prompt_sha256": "b27d98e070d46b917f681ff5ddc55a831054072ec237870254156f9fd04465b1",
+      "done_reason": "stop",
+      "tok_in": 1776,
+      "tok_out": 64,
+      "total_duration_ns": 1373605300
+    }
+  ]
+}

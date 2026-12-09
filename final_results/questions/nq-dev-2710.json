@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2710",
+  "question": "in which country were the two battles of el alamein fought",
+  "answers": [
+    "Egypt"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Egypt",
+        "answer": "Egypt",
+        "calls": 1,
+        "tok_in": 519,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Egypt\nREASON: The passages mention that two important World War II battles were fought in the area of El Alamein, and they also provide information about the First Battle of El Alamein which took place in Egypt.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages mention that two important World War II battles were fought in the area of El Alamein, and they also provide information about the First Battle of El Alamein which took place in Egypt.",
+        "answer": "Egypt",
+        "calls": 2,
+        "tok_in": 1122,
+        "tok_out": 57,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "El Alamein#1",
+        "El Alamein#3",
+        "First Battle of El Alamein#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 25.608600000850856
+    },
+    "5": {
+      "C": {
+        "raw": "Egypt",
+        "answer": "Egypt",
+        "calls": 1,
+        "tok_in": 813,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Egypt\nREASON: The passages consistently mention that the battles of El Alamein took place in Egypt, as seen in passage [1] which states \"El Alamein has a hot desert climate\" and references World War II battles fought there.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages consistently mention that the battles of El Alamein took place in Egypt, as seen in passage [1] which states \"El Alamein has a hot desert climate\" and references World War II battles fought there.",
+        "answer": "Egypt",
+        "calls": 2,
+        "tok_in": 1710,
+        "tok_out": 62,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "El Alamein#1",
+        "El Alamein#3",
+        "First Battle of El Alamein#0",
+        "First Battle of El Alamein#64",
+        "First Battle of El Alamein#6"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.04559999963385
+    },
+    "10": {
+      "C": {
+        "raw": "Egypt",
+        "answer": "Egypt",
+        "calls": 1,
+        "tok_in": 1575,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Egypt\nREASON: Passages [3], [4], and [6] explicitly mention that the First Battle of El Alamein took place in Egypt, which is supported by passage [9] stating \"El Alamein is an Egyptian city.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [3], [4], and [6] explicitly mention that the First Battle of El Alamein took place in Egypt, which is supported by passage [9] stating \"El Alamein is an Egyptian city.\"",
+        "answer": "Egypt",
+        "calls": 2,
+        "tok_in": 3234,
+        "tok_out": 63,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "El Alamein#1",
+        "El Alamein#3",
+        "First Battle of El Alamein#0",
+        "First Battle of El Alamein#64",
+        "First Battle of El Alamein#6",
+        "Second Battle of El Alamein#0",
+        "Second Battle of El Alamein#14",
+        "Second Battle of El Alamein#90",
+        "El Alamein#0",
+        "First Battle of El Alamein#17"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.207999999518506
+    }
+  },
+  "A": {
+    "raw": "Egypt",
+    "answer": "Egypt",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 2,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Egypt",
+    "answer": "Egypt",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 2,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ac0d6567c023065b12d2a1878195dc1c76167ec43b6057e24ad8bb965c1432f5",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 2,
+      "total_duration_ns": 54498500
+    },
+    {
+      "prompt_sha256": "792fad7ea38c93ac56768306156ebb162373c8672d3cee9f7078d15520faf787",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 2,
+      "total_duration_ns": 51854300
+    },
+    {
+      "prompt_sha256": "2d70847d306983abe4a84d5e719f39131e0dd3e7c1786d72283b1e855d3eadf7",
+      "done_reason": "stop",
+      "tok_in": 519,
+      "tok_out": 2,
+      "total_duration_ns": 160692400
+    },
+    {
+      "prompt_sha256": "a235f427e0a32d1a34ee45087d38766ff207a2b2bc81d95c105535f42ea63202",
+      "done_reason": "stop",
+      "tok_in": 603,
+      "tok_out": 55,
+      "total_duration_ns": 812168600
+    },
+    {
+      "prompt_sha256": "a37c6ac7b8fd34d024b6f035d1ff91adf6d6ed2a4ed721b8ee512ff12d061c10",
+      "done_reason": "stop",
+      "tok_in": 813,
+      "tok_out": 2,
+      "total_duration_ns": 251282300
+    },
+    {
+      "prompt_sha256": "5d7b451c99b5d71ac1c850b421eaa1c5b4c7c09b0450af59d13822eb44e58db3",
+      "done_reason": "stop",
+      "tok_in": 897,
+      "tok_out": 60,
+      "total_duration_ns": 962340000
+    },
+    {
+      "prompt_sha256": "f24e1e3fbafe8cd8ec83401ebba5678271d00a43935ba860d7c28ea92b96b50f",
+      "done_reason": "stop",
+      "tok_in": 1575,
+      "tok_out": 2,
+      "total_duration_ns": 499606000
+    },
+    {
+      "prompt_sha256": "56638d1bd84d237540109897fb45595403a2002c62b913f99e23b2e9059c8e68",
+      "done_reason": "stop",
+      "tok_in": 1659,
+      "tok_out": 61,
+      "total_duration_ns": 1280524700
+    }
+  ]
+}

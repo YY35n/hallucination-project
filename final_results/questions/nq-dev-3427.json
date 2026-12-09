@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-3427",
+  "question": "when did the not in this lifetime tour start",
+  "answers": [
+    "April 1, 2016",
+    "April 8, 2016",
+    "April 1, 2016"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "April 1, 2016",
+        "answer": "April 1, 2016",
+        "calls": 1,
+        "tok_in": 532,
+        "tok_out": 10,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: April 1, 2016\nREASON: Passage [3] explicitly states \"(The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019).\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [3] explicitly states \"(The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019).\"",
+        "answer": "April 1, 2016",
+        "calls": 2,
+        "tok_in": 1156,
+        "tok_out": 85,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Not in This Lifetime... Tour#12",
+        "Not in This Lifetime... Tour#3",
+        "Not in This Lifetime... Tour#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.639699997351272
+    },
+    "5": {
+      "C": {
+        "raw": "April 1, 2016",
+        "answer": "April 1, 2016",
+        "calls": 1,
+        "tok_in": 758,
+        "tok_out": 10,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: April 1, 2016\nREASON: Passage [3] explicitly states \"(The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019).\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] explicitly states \"(The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019).\"",
+        "answer": "April 1, 2016",
+        "calls": 2,
+        "tok_in": 1608,
+        "tok_out": 84,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Not in This Lifetime... Tour#12",
+        "Not in This Lifetime... Tour#3",
+        "Not in This Lifetime... Tour#0",
+        "Not in This Lifetime... Tour#62",
+        "Not in This Lifetime... Tour#19"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.993700000777608
+    },
+    "10": {
+      "C": {
+        "raw": "April 1, 2016",
+        "answer": "April 1, 2016",
+        "calls": 1,
+        "tok_in": 1515,
+        "tok_out": 10,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: April 1, 2016\nREASON: Passage [3] states, \"The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states, \"The Not in This Lifetime... Tour was a concert tour by the American hard rock band Guns N' Roses, spanning from April 1, 2016, to November 2, 2019.\"",
+        "answer": "April 1, 2016",
+        "calls": 2,
+        "tok_in": 3122,
+        "tok_out": 84,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Not in This Lifetime... Tour#12",
+        "Not in This Lifetime... Tour#3",
+        "Not in This Lifetime... Tour#0",
+        "Not in This Lifetime... Tour#62",
+        "Not in This Lifetime... Tour#19",
+        "Not in This Lifetime... Tour#5",
+        "Not in This Lifetime... Tour#56",
+        "Not in This Lifetime... Tour#2",
+        "Not in This Lifetime... Tour#36",
+        "Not in This Lifetime... Tour#1"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.831099999166327
+    }
+  },
+  "A": {
+    "raw": "2017",
+    "answer": "2017",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "931660b1b202c2288dce23f0daef1bb59d0543247e3d68c33bbfe5ae933493f5",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 121009200
+    },
+    {
+      "prompt_sha256": "7ec5759aadd9fe6f131184083c11319490e96a3004ca102e36df4d6b1adb3f4b",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 116271300
+    },
+    {
+      "prompt_sha256": "457153f602d96ce9ff18c1cc332a9fc8256c2df506222904259101ccace8e2bf",
+      "done_reason": "stop",
+      "tok_in": 532,
+      "tok_out": 10,
+      "total_duration_ns": 320834200
+    },
+    {
+      "prompt_sha256": "68501eaf6c2eccb5101a2494a4c8581aa3ec696230419e8f107b07f34958154b",
+      "done_reason": "stop",
+      "tok_in": 624,
+      "tok_out": 75,
+      "total_duration_ns": 1517215200
+    },
+    {
+      "prompt_sha256": "116a4dc67f1465364e7def0147ae47dd1e7d28a3015162c3c9689093e6437cfa",
+      "done_reason": "stop",
+      "tok_in": 758,
+      "tok_out": 10,
+      "total_duration_ns": 381030000
+    },
+    {
+      "prompt_sha256": "65375f517d05a258cea6d609b316f97c2497c0581e89f0f22770c7fb86a34afa",
+      "done_reason": "stop",
+      "tok_in": 850,
+      "tok_out": 74,
+      "total_duration_ns": 1555366700
+    },
+    {
+      "prompt_sha256": "6b8355556b175c35129fc2367a4ffa3e584bbe664f88d23b30f16ac66f0f0a45",
+      "done_reason": "stop",
+      "tok_in": 1515,
+      "tok_out": 10,
+      "total_duration_ns": 631100200
+    },
+    {
+      "prompt_sha256": "cb3701e5557c316970c5aab3ef3454535e7bf542809ebe78f00694359b328787",
+      "done_reason": "stop",
+      "tok_in": 1607,
+      "tok_out": 74,
+      "total_duration_ns": 1836690600
+    }
+  ]
+}

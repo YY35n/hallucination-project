@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3086",
+  "question": "who is the longest serving member of the house in history",
+  "answers": [
+    "John Dingell"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Lee Kuan Yew",
+        "answer": "Lee Kuan Yew",
+        "calls": 1,
+        "tok_in": 530,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Lee Kuan Yew\nREASON: Passage [1] mentions that Benjamin Netanyahu is the oldest member of the 25th Knesset, and passage [2] states that in Ireland, the term Father of the House refers to the longest-serving Teachta Dála (TD). However, passage [3] explicitly states that Lee Kuan Yew was the longest-serving member of Parliament in Singapore until his death on",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] mentions that Benjamin Netanyahu is the oldest member of the 25th Knesset, and passage [2] states that in Ireland, the term Father of the House refers to the longest-serving Teachta Dála (TD). However, passage [3] explicitly states that Lee Kuan Yew was the longest-serving member of Parliament in Singapore until his death on",
+        "answer": "Lee Kuan Yew",
+        "calls": 2,
+        "tok_in": 1148,
+        "tok_out": 102,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Father of the House#18",
+        "Father of the House#0",
+        "Father of the House#25"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.838700002466794
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 842,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Stojan Radenović\nREASON: Passage [1] mentions Stojan Radenović as the longest-serving member of Parliament in Hungary, contradicting the draft answer that \"I don't know.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions Stojan Radenović as the longest-serving member of Parliament in Hungary, contradicting the draft answer that \"I don't know.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1771,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Father of the House#18",
+        "Father of the House#0",
+        "Father of the House#25",
+        "Father of the House#5",
+        "List of longest-serving members of the United States Congress#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.729899999831105
+    },
+    "10": {
+      "C": {
+        "raw": "Lee Kuan Yew",
+        "answer": "Lee Kuan Yew",
+        "calls": 1,
+        "tok_in": 1530,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Lee Kuan Yew\nREASON: Passage [3] states that until his death on 23 March 2015, former prime minister Lee Kuan Yew was the longest-serving member of Parliament in Singapore.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states that until his death on 23 March 2015, former prime minister Lee Kuan Yew was the longest-serving member of Parliament in Singapore.",
+        "answer": "Lee Kuan Yew",
+        "calls": 2,
+        "tok_in": 3148,
+        "tok_out": 62,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Father of the House#18",
+        "Father of the House#0",
+        "Father of the House#25",
+        "Father of the House#5",
+        "List of longest-serving members of the United States Congress#2",
+        "Father of the House#16",
+        "Father of the House#3",
+        "List of longest-serving members of the Parliament of Australia#2",
+        "Father of the House#1",
+        "Father of the House#4"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.020800002792384
+    }
+  },
+  "A": {
+    "raw": "Nancy Pelosi",
+    "answer": "Nancy Pelosi",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "7bfd95051b5b1c8ea2405ede2d70fce0c8e7a87d8245891e00ef44d80db13d1f",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 4,
+      "total_duration_ns": 75285400
+    },
+    {
+      "prompt_sha256": "7ba7a2e34e4af1b2788f0e4be828bad301c3917c7edaea2d4bcb6ab9612c2db3",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 89286700
+    },
+    {
+      "prompt_sha256": "5ea378cdd639bcb4cd794525a7368dbcd9f92ce1e644a003f47486d833110802",
+      "done_reason": "stop",
+      "tok_in": 530,
+      "tok_out": 6,
+      "total_duration_ns": 625224300
+    },
+    {
+      "prompt_sha256": "7059cf0be64f9ffd48c9a9f70e6ae2e24f916acc8dc38c050c22f1128e732863",
+      "done_reason": "length",
+      "tok_in": 618,
+      "tok_out": 96,
+      "total_duration_ns": 1323666400
+    },
+    {
+      "prompt_sha256": "331aa1b1f5acf480e05406d70ac5946b30f582c7b4d53a577070f72193dc1502",
+      "done_reason": "stop",
+      "tok_in": 842,
+      "tok_out": 5,
+      "total_duration_ns": 300411800
+    },
+    {
+      "prompt_sha256": "b89b0a3b3c1a0a7f6e4ae6896178cbff266ac8e81e8f94ce68ce390d63c7ec11",
+      "done_reason": "stop",
+      "tok_in": 929,
+      "tok_out": 55,
+      "total_duration_ns": 916389200
+    },
+    {
+      "prompt_sha256": "6ef1c09326fb039174a62dd08550aca188c64f2593f465ae05b35bffd9b01e07",
+      "done_reason": "stop",
+      "tok_in": 1530,
+      "tok_out": 6,
+      "total_duration_ns": 544881500
+    },
+    {
+      "prompt_sha256": "de4256679cc29d885d58852eea9dc5d4f20a980e84d8481c46d08d0355563f25",
+      "done_reason": "stop",
+      "tok_in": 1618,
+      "tok_out": 56,
+      "total_duration_ns": 1215525500
+    }
+  ]
+}

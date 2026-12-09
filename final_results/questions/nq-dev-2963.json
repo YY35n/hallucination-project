@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2963",
+  "question": "criminal minds episode where jj becomes a profiler",
+  "answers": [
+    "season seven premiere",
+    "The season seven premiere"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 487,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \"The Crossing\"\nREASON: The passages mention that JJ discovered she was pregnant and became a mother in the episode \"The Crossing\", which implies this is where JJ becomes a profiler.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that JJ discovered she was pregnant and became a mother in the episode \"The Crossing\", which implies this is where JJ becomes a profiler.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1061,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Criminal Minds characters#8",
+        "List of Criminal Minds characters#9",
+        "List of Criminal Minds characters#7"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.15280000140774
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 757,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The draft answer \"I don't know\" is correct based on the given passages.\nREASON: None of the provided passages mention a Criminal Minds episode where JJ becomes a profiler. Instead, they discuss various aspects of JJ's character and relationships within the show.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the provided passages mention a Criminal Minds episode where JJ becomes a profiler. Instead, they discuss various aspects of JJ's character and relationships within the show.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1601,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Criminal Minds characters#8",
+        "List of Criminal Minds characters#9",
+        "List of Criminal Minds characters#7",
+        "List of Criminal Minds characters#25",
+        "List of Criminal Minds characters#13"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 49.8459999980696
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1528,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: No information provided about a Criminal Minds episode where JJ becomes a profiler.\nREASON: The passages do not contain any information related to an episode where Jennifer \"JJ\" Jareau (played by A. J. Cook) becomes a profiler.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not contain any information related to an episode where Jennifer \"JJ\" Jareau (played by A. J. Cook) becomes a profiler.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3143,
+        "tok_out": 64,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Criminal Minds characters#8",
+        "List of Criminal Minds characters#9",
+        "List of Criminal Minds characters#7",
+        "List of Criminal Minds characters#25",
+        "List of Criminal Minds characters#13",
+        "Criminal Minds season 1#0",
+        "Criminal Minds season 4#0",
+        "List of Criminal Minds characters#14",
+        "List of Criminal Minds characters#16",
+        "List of Criminal Minds characters#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.762600000656676
+    }
+  },
+  "A": {
+    "raw": "\"Profiler's Game\"",
+    "answer": "Profiler's Game",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "0494f641f3d825df4534f0066608de90bfa91b050c07c5a5c28f196964022fcd",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 6,
+      "total_duration_ns": 104847800
+    },
+    {
+      "prompt_sha256": "2c7f949566d28488224bd0bce4b3baa7a138c046c20ad65c74ad5bffdb728303",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 87609500
+    },
+    {
+      "prompt_sha256": "0a1c458a1b987035351a5a6f42060e6d182e70bcd9de56d62185c37596ac4b0a",
+      "done_reason": "stop",
+      "tok_in": 487,
+      "tok_out": 5,
+      "total_duration_ns": 180238800
+    },
+    {
+      "prompt_sha256": "dc98bb61e806f6c1f66af002b4c874180741989e9398c6953f22d44b06981ddc",
+      "done_reason": "stop",
+      "tok_in": 574,
+      "tok_out": 47,
+      "total_duration_ns": 734655900
+    },
+    {
+      "prompt_sha256": "ef956ff79f43633d80f7683533f89bdc3a0d950dff1cf4133be69320e6fbf468",
+      "done_reason": "stop",
+      "tok_in": 757,
+      "tok_out": 5,
+      "total_duration_ns": 285099700
+    },
+    {
+      "prompt_sha256": "dbbfab0d1310d9583d90d8c56eefb4fc6a0ee96f845284092b6733c51483a522",
+      "done_reason": "stop",
+      "tok_in": 844,
+      "tok_out": 62,
+      "total_duration_ns": 1053068900
+    },
+    {
+      "prompt_sha256": "c50706b9a80780efc433a7d93141214503a0263e8363ae798bd90897bc2dab19",
+      "done_reason": "stop",
+      "tok_in": 1528,
+      "tok_out": 5,
+      "total_duration_ns": 530332300
+    },
+    {
+      "prompt_sha256": "9419f0adf53b9ce9ca8d244f600c2d366c8f88d3e256a9580496755131026d42",
+      "done_reason": "stop",
+      "tok_in": 1615,
+      "tok_out": 59,
+      "total_duration_ns": 1273116400
+    }
+  ]
+}

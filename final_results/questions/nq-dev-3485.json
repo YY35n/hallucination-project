@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3485",
+  "question": "who won nfl football coach of the year",
+  "answers": [
+    "Sean McVay"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 525,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages contradict each other and do not provide specific information about who won the NFL Coach of the Year award. Passage [1] only lists different awards without specifying winners, while passage [2], [3] discuss the history and evolution of the award but do not name any specific winners.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other and do not provide specific information about who won the NFL Coach of the Year award. Passage [1] only lists different awards without specifying winners, while passage [2], [3] discuss the history and evolution of the award but do not name any specific winners.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1137,
+        "tok_out": 81,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of NFL Coach of the Year awards#2",
+        "List of NFL Coach of the Year awards#1",
+        "List of NFL Coach of the Year awards#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.723300000303425
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 744,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages contradict each other and do not provide a specific winner of the NFL Coach of the Year award. Passage [1] only lists different awards without specifying winners, while other passages mention various years and organizations that presented these awards but do not name any particular winners.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other and do not provide a specific winner of the NFL Coach of the Year award. Passage [1] only lists different awards without specifying winners, while other passages mention various years and organizations that presented these awards but do not name any particular winners.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1575,
+        "tok_out": 76,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of NFL Coach of the Year awards#2",
+        "List of NFL Coach of the Year awards#1",
+        "List of NFL Coach of the Year awards#0",
+        "List of NFL Coach of the Year awards#3",
+        "AP NFL Assistant Coach of the Year#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.362800002360018
+    },
+    "10": {
+      "C": {
+        "raw": "Mike Smith (2008, 2010, 2012)",
+        "answer": "Mike Smith (2008, 2010, 2012)",
+        "calls": 1,
+        "tok_in": 1385,
+        "tok_out": 21,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: George Washington\nREASON: Passage [6] states that Mike Smith was named the 2008 AP Coach of the Year and NFL Coach of the Year, which implies he won multiple times. However, the passages do not provide specific years for his wins beyond 2008 mentioned in the draft answer. The drafts' focus on 2008, 2010, and 201",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [6] states that Mike Smith was named the 2008 AP Coach of the Year and NFL Coach of the Year, which implies he won multiple times. However, the passages do not provide specific years for his wins beyond 2008 mentioned in the draft answer. The drafts' focus on 2008, 2010, and 201",
+        "answer": "George Washington",
+        "calls": 2,
+        "tok_in": 2872,
+        "tok_out": 117,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of NFL Coach of the Year awards#2",
+        "List of NFL Coach of the Year awards#1",
+        "List of NFL Coach of the Year awards#0",
+        "List of NFL Coach of the Year awards#3",
+        "AP NFL Assistant Coach of the Year#0",
+        "Mike Smith (American football coach)#0",
+        "Mike Smith (American football coach)#4",
+        "AP NFL Assistant Coach of the Year#2",
+        "Mike Smith (American football coach)#10",
+        "Mike Smith (American football coach)#7"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.691099999065045
+    }
+  },
+  "A": {
+    "raw": "Deshaun Thomas",
+    "answer": "Deshaun Thomas",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "de4f5987079052c23551addaea5b9f914ebbb9af9aedd38b230bab0082007e9a",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 5,
+      "total_duration_ns": 90069600
+    },
+    {
+      "prompt_sha256": "e00b0ee478a7a4e4d526e22087af6481962f2e02958a902df9301fea4010bd56",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 85840500
+    },
+    {
+      "prompt_sha256": "5ac1b65e731258bede26b477a0ca6c4c3a211c94a7f24197ee7692eb52d44889",
+      "done_reason": "stop",
+      "tok_in": 525,
+      "tok_out": 5,
+      "total_duration_ns": 209886000
+    },
+    {
+      "prompt_sha256": "e4d000f2a2f1e43116981cc2a3ca8c76e6873cefb48040e595d55a3d09b762f0",
+      "done_reason": "stop",
+      "tok_in": 612,
+      "tok_out": 76,
+      "total_duration_ns": 1115849200
+    },
+    {
+      "prompt_sha256": "f963a0e90b33d061097cbaec42b180749d2fd7a759a436f1dfc6bfa5a30aaef2",
+      "done_reason": "stop",
+      "tok_in": 744,
+      "tok_out": 5,
+      "total_duration_ns": 288849500
+    },
+    {
+      "prompt_sha256": "b5f3dfe203ed36d2ffdebbeb22db9c73479f64549fb0f20d723b24aa0e581fab",
+      "done_reason": "stop",
+      "tok_in": 831,
+      "tok_out": 71,
+      "total_duration_ns": 1147975400
+    },
+    {
+      "prompt_sha256": "dd4be87c31ac5a3931a05b2530f08569cde0857867a72bc7d68d0af61dfbfd2a",
+      "done_reason": "stop",
+      "tok_in": 1385,
+      "tok_out": 21,
+      "total_duration_ns": 708126200
+    },
+    {
+      "prompt_sha256": "d739e0e403747b3361bab9c5d32b4a2062b52493b097770eae2b91d71dedddf1",
+      "done_reason": "length",
+      "tok_in": 1487,
+      "tok_out": 96,
+      "total_duration_ns": 1739790000
+    }
+  ]
+}

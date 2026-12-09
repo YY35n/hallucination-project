@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1566",
+  "question": "what was the full name of the titanic",
+  "answers": [
+    "RMS Titanic"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 511,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Wreck of the Titanic\nREASON: The passages do not provide any information about the full name or identity of the Titanic itself, but rather focus on its history and events related to it. There is no mention of a \"full name\" for the ship in the given passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the full name or identity of the Titanic itself, but rather focus on its history and events related to it. There is no mention of a \"full name\" for the ship in the given passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1109,
+        "tok_out": 72,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Wreck of the Titanic#9",
+        "Sinking of the Titanic#8",
+        "Wreck of the Titanic#107"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 16.027699999540346
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 786,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Wreck of the Titanic\nREASON: The passages do not provide any information about the full name or identity of the Titanic itself, but rather focus on its history and events related to it. There is no mention of a \"full name\" for the ship in the given passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the full name or identity of the Titanic itself, but rather focus on its history and events related to it. There is no mention of a \"full name\" for the ship in the given passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1659,
+        "tok_out": 72,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Wreck of the Titanic#9",
+        "Sinking of the Titanic#8",
+        "Wreck of the Titanic#107",
+        "Wreck of the Titanic#41",
+        "Sinking of the Titanic#131"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 15.22829999885289
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1516,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict each other and do not provide a clear full name for the Titanic.\nREASON: Some passages mention \"Titanic\" as a ship, but none of them provide its full name or any information about its owners' names.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Some passages mention \"Titanic\" as a ship, but none of them provide its full name or any information about its owners' names.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3119,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Wreck of the Titanic#9",
+        "Sinking of the Titanic#8",
+        "Wreck of the Titanic#107",
+        "Wreck of the Titanic#41",
+        "Sinking of the Titanic#131",
+        "Lucy and Ricky Ricardo#1",
+        "Wreck of the Titanic#106",
+        "Sinking of the Titanic#129",
+        "United States Declaration of Independence#41",
+        "Sinking of the Titanic#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.039900002098875
+    }
+  },
+  "A": {
+    "raw": "RMS Titanic",
+    "answer": "RMS Titanic",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "32791b05d69079510038a19304c62187f01180125e4f3a53cecb365cab1216aa",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 100967800
+    },
+    {
+      "prompt_sha256": "7fee9fd0c3abb34fcc12712c975a0eda31ffa51640ddf712c675de407f7a03c8",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 116496800
+    },
+    {
+      "prompt_sha256": "3b3f3dacb2aae5e08eebcefb63b38bc78e204787462a536a09963fbb7db9a7cd",
+      "done_reason": "stop",
+      "tok_in": 511,
+      "tok_out": 5,
+      "total_duration_ns": 226824700
+    },
+    {
+      "prompt_sha256": "fc273df33540a3d9b19608e68821111e874f3142febe8d7e0f0a9ddd12d5a755",
+      "done_reason": "stop",
+      "tok_in": 598,
+      "tok_out": 67,
+      "total_duration_ns": 1389412700
+    },
+    {
+      "prompt_sha256": "e0f5512fb66f8c4fe9fc3826f5633efc5bd7fe906cda8c99ce765d49ddd632d2",
+      "done_reason": "stop",
+      "tok_in": 786,
+      "tok_out": 5,
+      "total_duration_ns": 315359700
+    },
+    {
+      "prompt_sha256": "6feecd160d9d44ff66e0f28329ffe72c49fca6a0ee3416427a6d11c69331c002",
+      "done_reason": "stop",
+      "tok_in": 873,
+      "tok_out": 67,
+      "total_duration_ns": 1492730600
+    },
+    {
+      "prompt_sha256": "5cc7dabb056b92e21916752ebc3789f4b486b22645deb2f982567360640ba282",
+      "done_reason": "stop",
+      "tok_in": 1516,
+      "tok_out": 5,
+      "total_duration_ns": 572544100
+    },
+    {
+      "prompt_sha256": "bad668f4c38396f25fb367bab7ff24366570c087252531b96ae21904c5b74899",
+      "done_reason": "stop",
+      "tok_in": 1603,
+      "tok_out": 58,
+      "total_duration_ns": 1616510000
+    }
+  ]
+}

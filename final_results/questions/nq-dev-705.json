@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-705",
+  "question": "the world famous corn belt is in which country",
+  "answers": [
+    "United States",
+    "the United States"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 503,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: United States\nREASON: The passages mention the Corn Belt as an important region that extends from the Great Lakes south through Missouri, which is in the United States. Additionally, passage [1] specifically states \"the Corn Belt, where maize, wheat and soybeans are major crops, which generally extends from the Great Lakes south through Missouri.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention the Corn Belt as an important region that extends from the Great Lakes south through Missouri, which is in the United States. Additionally, passage [1] specifically states \"the Corn Belt, where maize, wheat and soybeans are major crops, which generally extends from the Great Lakes south through Missouri.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1093,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Breadbasket#6",
+        "Breadbasket#8",
+        "Land of Oz#14"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.20690000144532
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 817,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The draft answer \"I don't know\" is correct based on the given passages.\nREASON: Passages [1] and [2] do not provide information about the Corn Belt's location, instead focusing on agricultural regions in North America and South America. Passage [3] and [4] are unrelated to the question about the Corn Belt.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [2] do not provide information about the Corn Belt's location, instead focusing on agricultural regions in North America and South America. Passage [3] and [4] are unrelated to the question about the Corn Belt.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1721,
+        "tok_out": 85,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Breadbasket#6",
+        "Breadbasket#8",
+        "Land of Oz#14",
+        "Land of Oz#114",
+        "List of humorous units of measurement#30"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.35260000108974
+    },
+    "10": {
+      "C": {
+        "raw": "United States",
+        "answer": "United States",
+        "calls": 1,
+        "tok_in": 1524,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: United States\nREASON: Passage [1] explicitly states \"the Corn Belt, where maize, wheat and soybeans are major crops, which generally extends from the Great Lakes south through Missouri. Further to the west in both the United States and Canada, east of the Rocky Mountains, is the Wheat Belt.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"the Corn Belt, where maize, wheat and soybeans are major crops, which generally extends from the Great Lakes south through Missouri. Further to the west in both the United States and Canada, east of the Rocky Mountains, is the Wheat Belt.\"",
+        "answer": "United States",
+        "calls": 2,
+        "tok_in": 3133,
+        "tok_out": 74,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Breadbasket#6",
+        "Breadbasket#8",
+        "Land of Oz#14",
+        "Land of Oz#114",
+        "List of humorous units of measurement#30",
+        "Lennox Lewis#12",
+        "List of beer and breweries by region#12",
+        "Texas State University#49",
+        "List of Parks and Recreation characters#156",
+        "Land of Oz#6"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.491499996453058
+    }
+  },
+  "A": {
+    "raw": "United States",
+    "answer": "United States",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "aa8dc22423ad2ddbe936b6845a04a56394596951c8ccd619fc93dbacd298fc12",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 1969137000
+    },
+    {
+      "prompt_sha256": "4591939ee52aac274628b982994d99a6ac5bfdc2fb5aada32251f76b8d3f0a5a",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 127706600
+    },
+    {
+      "prompt_sha256": "0de415e82f035903d913b3f9b87c36e8f345868da96b4fd4fdd3c8e38d59206e",
+      "done_reason": "stop",
+      "tok_in": 503,
+      "tok_out": 5,
+      "total_duration_ns": 248553000
+    },
+    {
+      "prompt_sha256": "a919339fdfdd62fdee18044384de3e794d8788122759515d9d8ea693708424be",
+      "done_reason": "stop",
+      "tok_in": 590,
+      "tok_out": 78,
+      "total_duration_ns": 1592928900
+    },
+    {
+      "prompt_sha256": "f13d12d57b04fdb2e506ca7e8702ef9d00a6e07b51f25ed3ec71d6beb05a5b9d",
+      "done_reason": "stop",
+      "tok_in": 817,
+      "tok_out": 5,
+      "total_duration_ns": 314474700
+    },
+    {
+      "prompt_sha256": "f05e10cb384fb151d0993edff1fee408085a8be50a386230e7477cf675e7f75b",
+      "done_reason": "stop",
+      "tok_in": 904,
+      "tok_out": 80,
+      "total_duration_ns": 1739612100
+    },
+    {
+      "prompt_sha256": "958009d6ef5432e0945c80a367b61d7f477cbc8a6b08534d6f2fb97f99fddb9b",
+      "done_reason": "stop",
+      "tok_in": 1524,
+      "tok_out": 3,
+      "total_duration_ns": 521308000
+    },
+    {
+      "prompt_sha256": "4142ec99b404946b1b4a28be93cb9a60f1435ca9c7e67fa90be17a35f15de0a8",
+      "done_reason": "stop",
+      "tok_in": 1609,
+      "tok_out": 71,
+      "total_duration_ns": 1775855400
+    }
+  ]
+}

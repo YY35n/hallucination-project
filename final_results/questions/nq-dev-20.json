@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-20",
+  "question": "ethiopia flight 961 crashes in to the sea",
+  "answers": [
+    "23 November 1996"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 621,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Ethiopia Airlines Flight 961 crashes into the sea\nREASON: The passages provide information about Ethiopian Airlines Flight 961 crashing in the Indian Ocean, which contradicts the draft answer \"I don't know.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provide information about Ethiopian Airlines Flight 961 crashing in the Indian Ocean, which contradicts the draft answer \"I don't know.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1329,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Ethiopian Airlines Flight 302#0",
+        "Ethiopian Airlines Flight 409#0",
+        "Ethiopian Airlines Flight 961#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.289500000624685
+    },
+    "5": {
+      "C": {
+        "raw": "Yes",
+        "answer": "Yes",
+        "calls": 1,
+        "tok_in": 952,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yes\nREASON: Passage [3] states that Ethiopian Airlines Flight 961 crashed into the Indian Ocean near Grande Comore, Comoros Islands.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states that Ethiopian Airlines Flight 961 crashed into the Indian Ocean near Grande Comore, Comoros Islands.",
+        "answer": "Yes",
+        "calls": 2,
+        "tok_in": 1988,
+        "tok_out": 44,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Ethiopian Airlines Flight 302#0",
+        "Ethiopian Airlines Flight 409#0",
+        "Ethiopian Airlines Flight 961#0",
+        "Ethiopian Airlines Flight 302#2",
+        "Ethiopian Airlines Flight 302#38"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.131099998863647
+    },
+    "10": {
+      "C": {
+        "raw": "Yes",
+        "answer": "Yes",
+        "calls": 1,
+        "tok_in": 1542,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Ethiopia Airlines Flight 961 crashes into the sea\nREASON: Passage [3] explicitly states, \"On 23 November 1996, the aircraft serving the flight, a Boeing 767, was hijacked en route from Addis Ababa to Nairobi by three Ethiopians seeking asylum in Australia. The plane crash-landed in the Indian Ocean near Grande Comore, Comoros Islands",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] explicitly states, \"On 23 November 1996, the aircraft serving the flight, a Boeing 767, was hijacked en route from Addis Ababa to Nairobi by three Ethiopians seeking asylum in Australia. The plane crash-landed in the Indian Ocean near Grande Comore, Comoros Islands",
+        "answer": "Yes",
+        "calls": 2,
+        "tok_in": 3168,
+        "tok_out": 98,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Ethiopian Airlines Flight 302#0",
+        "Ethiopian Airlines Flight 409#0",
+        "Ethiopian Airlines Flight 961#0",
+        "Ethiopian Airlines Flight 302#2",
+        "Ethiopian Airlines Flight 302#38",
+        "Ethiopian Airlines Flight 302#21",
+        "Ethiopian Airlines Flight 302#39",
+        "Ethiopian Airlines Flight 961#17",
+        "Ethiopian Airlines Flight 302#22",
+        "Ethiopian Airlines Flight 961#21"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.352199997840216
+    }
+  },
+  "A": {
+    "raw": "Ethiopian Airlines Flight 961 crashed into the sea.",
+    "answer": "Ethiopian Airlines Flight 961 crashed into the sea",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 15,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9d87a8c93b4babf049ff8c07f545cccf06b2f81e719f0cafac3929620da25907",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 15,
+      "total_duration_ns": 297105700
+    },
+    {
+      "prompt_sha256": "468054c36b5ba1961584c021bcc9d88eef9403d09cf665d2b8b4f42a87da7eeb",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 5,
+      "total_duration_ns": 113110000
+    },
+    {
+      "prompt_sha256": "e39d9dd4c46f9e42f9f0335e0a0a9213abfdd9d0f7dc4d3d1fae2890ff3ed9e7",
+      "done_reason": "stop",
+      "tok_in": 621,
+      "tok_out": 5,
+      "total_duration_ns": 253460900
+    },
+    {
+      "prompt_sha256": "b4d1631c558889e4021ead64dbf2aafa2d3b247282de59b15469c90b1450c152",
+      "done_reason": "stop",
+      "tok_in": 708,
+      "tok_out": 55,
+      "total_duration_ns": 1162040400
+    },
+    {
+      "prompt_sha256": "2d32099c5ca9590a8d22b6c482d4582189ebac1522e085953fed70ae36458ff2",
+      "done_reason": "stop",
+      "tok_in": 952,
+      "tok_out": 2,
+      "total_duration_ns": 318230300
+    },
+    {
+      "prompt_sha256": "759e39bd03c19862d1c1ac2d2940bcbdc923e299b609f90d007e3e03577fc2c3",
+      "done_reason": "stop",
+      "tok_in": 1036,
+      "tok_out": 42,
+      "total_duration_ns": 1035779300
+    },
+    {
+      "prompt_sha256": "42d490a019617316e1de62d5e2e538de2e069116e4418067253a8f296ed90037",
+      "done_reason": "stop",
+      "tok_in": 1542,
+      "tok_out": 2,
+      "total_duration_ns": 494789600
+    },
+    {
+      "prompt_sha256": "bd646872aea1c20d9ac4cdc5f44ce11e7d556d2e553d5dffc0f5b8831057f70d",
+      "done_reason": "length",
+      "tok_in": 1626,
+      "tok_out": 96,
+      "total_duration_ns": 2224124700
+    }
+  ]
+}

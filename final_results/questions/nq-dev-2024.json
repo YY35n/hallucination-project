@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2024",
+  "question": "the joint between a coxal bone of the pelvis and the sacrum",
+  "answers": [
+    "sacroiliac joint"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Sacroiliac joint",
+        "answer": "Sacroiliac joint",
+        "calls": 1,
+        "tok_in": 558,
+        "tok_out": 6,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Sacroiliac joint\nREASON: Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "answer": "Sacroiliac joint",
+        "calls": 2,
+        "tok_in": 1204,
+        "tok_out": 56,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Hip bone#0",
+        "Hip bone#5",
+        "Hip bone#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.912400000786874
+    },
+    "5": {
+      "C": {
+        "raw": "Sacroiliac joint",
+        "answer": "Sacroiliac joint",
+        "calls": 1,
+        "tok_in": 861,
+        "tok_out": 6,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Sacroiliac joint\nREASON: Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "answer": "Sacroiliac joint",
+        "calls": 2,
+        "tok_in": 1810,
+        "tok_out": 55,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Hip bone#0",
+        "Hip bone#5",
+        "Hip bone#2",
+        "Hip bone#6",
+        "Hip bone#12"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 32.166000000870554
+    },
+    "10": {
+      "C": {
+        "raw": "Sacroiliac joint",
+        "answer": "Sacroiliac joint",
+        "calls": 1,
+        "tok_in": 1574,
+        "tok_out": 6,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Sacroiliac joint\nREASON: Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"They are connected to the sacrum, which is part of the axial skeleton, at the sacroiliac joint.\"",
+        "answer": "Sacroiliac joint",
+        "calls": 2,
+        "tok_in": 3236,
+        "tok_out": 56,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Hip bone#0",
+        "Hip bone#5",
+        "Hip bone#2",
+        "Hip bone#6",
+        "Hip bone#12",
+        "Hip bone#18",
+        "Hip bone#13",
+        "Pubis#0",
+        "Coccyx#1",
+        "Hip bone#1"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 28.01089999775286
+    }
+  },
+  "A": {
+    "raw": "Sacroiliac joint",
+    "answer": "Sacroiliac joint",
+    "calls": 1,
+    "tok_in": 66,
+    "tok_out": 6,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "sacroiliac joint",
+    "answer": "sacroiliac joint",
+    "calls": 1,
+    "tok_in": 83,
+    "tok_out": 6,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "322c05c5ab6045f9e24f90a0c73e9d58decf2e83f5702da188bd6bab7c957f56",
+      "done_reason": "stop",
+      "tok_in": 66,
+      "tok_out": 6,
+      "total_duration_ns": 102475000
+    },
+    {
+      "prompt_sha256": "20cd6aa852af20f7a19778812e5f9663909bf132be53ee1c51a7539e150d7b42",
+      "done_reason": "stop",
+      "tok_in": 83,
+      "tok_out": 6,
+      "total_duration_ns": 96746400
+    },
+    {
+      "prompt_sha256": "6ca818fd5f50a79e0cb88b0393f202f116bb1f436105a465aa570cbe92c79f9c",
+      "done_reason": "stop",
+      "tok_in": 558,
+      "tok_out": 6,
+      "total_duration_ns": 232747700
+    },
+    {
+      "prompt_sha256": "0b25ee6f80fdf833cb9e443a8dc4d139cf53c620049ec407c44da50dd7428e76",
+      "done_reason": "stop",
+      "tok_in": 646,
+      "tok_out": 50,
+      "total_duration_ns": 860679900
+    },
+    {
+      "prompt_sha256": "376f5c5a839be4ee1da9ee2a1c82cce1f701d504526e48651b204f498a26bc3d",
+      "done_reason": "stop",
+      "tok_in": 861,
+      "tok_out": 6,
+      "total_duration_ns": 315928000
+    },
+    {
+      "prompt_sha256": "d6e1c72df3d07c87a47f03bfb0a1a670bf6b4e273562bc64b55358eebabd8a80",
+      "done_reason": "stop",
+      "tok_in": 949,
+      "tok_out": 49,
+      "total_duration_ns": 892261700
+    },
+    {
+      "prompt_sha256": "1bcfebdb823dd437bcce77b254be0308b28a03c94f4e22f17784b0c314a0c1d4",
+      "done_reason": "stop",
+      "tok_in": 1574,
+      "tok_out": 6,
+      "total_duration_ns": 590801400
+    },
+    {
+      "prompt_sha256": "92114f025d2e2c044d266685724d53eca3e5cae3439d7faab68b77598cbcb3d6",
+      "done_reason": "stop",
+      "tok_in": 1662,
+      "tok_out": 50,
+      "total_duration_ns": 1144598200
+    }
+  ]
+}

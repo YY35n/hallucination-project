@@ -1,0 +1,184 @@
+{
+  "qid": "nq-dev-1440",
+  "question": "where was the film manchester by the sea filmed",
+  "answers": [
+    "Lynn",
+    "Swampscott",
+    "Beverly",
+    "Gloucester",
+    "Manchester",
+    "Essex",
+    "Middleton",
+    "Salem",
+    "Tewksbury"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Manchester-by-the-Sea is not explicitly stated to have been filmed in a specific location within Manchester-by-the-Sea, Massachusetts. However, it's known that",
+        "answer": "Manchester-by-the-Sea is not explicitly stated to have been filmed in a specific location within Manchester-by-the-Sea, Massachusetts. However, it's known that",
+        "calls": 1,
+        "tok_in": 526,
+        "tok_out": 32,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about where the film Manchester by the Sea was filmed, nor do they mention a specific location within Manchester-by-the-Sea, Massachusetts. Passage [1] only discusses the history of the town and does not reference filming locations.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the film Manchester by the Sea was filmed, nor do they mention a specific location within Manchester-by-the-Sea, Massachusetts. Passage [1] only discusses the history of the town and does not reference filming locations.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1167,
+        "tok_out": 98,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Manchester-by-the-Sea, Massachusetts#1",
+        "Michelle Williams (actress)#37",
+        "Oregon#56"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.077599998330697
+    },
+    "5": {
+      "C": {
+        "raw": "Manchester-by-the-Sea, Massachusetts",
+        "answer": "Manchester-by-the-Sea, Massachusetts",
+        "calls": 1,
+        "tok_in": 860,
+        "tok_out": 8,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Manchester-by-the-Sea, Massachusetts\nREASON: Passage [4] explicitly states that the name change for the town was driven by Edward Corley and \"the decision was extremely close and passed only by a vote of 97 to 95. This was ratified by an act of the state legislature passed on September 25, 1989.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [4] explicitly states that the name change for the town was driven by Edward Corley and \"the decision was extremely close and passed only by a vote of 97 to 95. This was ratified by an act of the state legislature passed on September 25, 1989.\"",
+        "answer": "Manchester-by-the-Sea, Massachusetts",
+        "calls": 2,
+        "tok_in": 1810,
+        "tok_out": 93,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Manchester-by-the-Sea, Massachusetts#1",
+        "Michelle Williams (actress)#37",
+        "Oregon#56",
+        "Manchester-by-the-Sea, Massachusetts#4",
+        "Manchester-by-the-Sea, Massachusetts#13"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.11059999858844
+    },
+    "10": {
+      "C": {
+        "raw": "Manchester-by-the-Sea, Massachusetts",
+        "answer": "Manchester-by-the-Sea, Massachusetts",
+        "calls": 1,
+        "tok_in": 1629,
+        "tok_out": 8,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Manchester-by-the-Sea, Massachusetts\nREASON: Passage [2] mentions that \"Kenneth Lonergan's Manchester by the Sea\" starred Casey Affleck as Lee, a depressed man who separates from his wife, Randi (Michelle Williams), following the tragic death of their children. This indicates the film was primarily filmed in Manchester-by-the-Sea, Massachusetts.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] mentions that \"Kenneth Lonergan's Manchester by the Sea\" starred Casey Affleck as Lee, a depressed man who separates from his wife, Randi (Michelle Williams), following the tragic death of their children. This indicates the film was primarily filmed in Manchester-by-the-Sea, Massachusetts.",
+        "answer": "Manchester-by-the-Sea, Massachusetts",
+        "calls": 2,
+        "tok_in": 3348,
+        "tok_out": 92,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Manchester-by-the-Sea, Massachusetts#1",
+        "Michelle Williams (actress)#37",
+        "Oregon#56",
+        "Manchester-by-the-Sea, Massachusetts#4",
+        "Manchester-by-the-Sea, Massachusetts#13",
+        "Manchester-by-the-Sea, Massachusetts#6",
+        "Manchester-by-the-Sea, Massachusetts#0",
+        "Manchester-by-the-Sea, Massachusetts#10",
+        "Manchester-by-the-Sea, Massachusetts#12",
+        "Manchester-by-the-Sea, Massachusetts#11"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.225700001901714
+    }
+  },
+  "A": {
+    "raw": "New Hampshire",
+    "answer": "New Hampshire",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Boston",
+    "answer": "Boston",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "bb3e33c6bea5bde5070c370ca8402c6c981cd9d1e7ee789f8fd8198a618340c3",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 3,
+      "total_duration_ns": 83676900
+    },
+    {
+      "prompt_sha256": "2f389e4b35444da23174379d70f5b69287a221c70516b9d9c48958baef860309",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 2,
+      "total_duration_ns": 63444600
+    },
+    {
+      "prompt_sha256": "654a268e8649d5f10b776ae49efd98094306e6473a933fed9df6bbe36f5942b3",
+      "done_reason": "length",
+      "tok_in": 526,
+      "tok_out": 32,
+      "total_duration_ns": 706350400
+    },
+    {
+      "prompt_sha256": "08ad7a245b432e44f9a015d015f2acef1f67077445bd2430fe69c04457d7a294",
+      "done_reason": "stop",
+      "tok_in": 641,
+      "tok_out": 66,
+      "total_duration_ns": 1331973600
+    },
+    {
+      "prompt_sha256": "951078bb2f3ec1e76173fdb0cefeee9e5a941302ad81954add89b3e962b76918",
+      "done_reason": "stop",
+      "tok_in": 860,
+      "tok_out": 8,
+      "total_duration_ns": 373661800
+    },
+    {
+      "prompt_sha256": "7e318ce00487102a88567c1c7e43f41aabc9d78099b50f7c58a68b5432445955",
+      "done_reason": "stop",
+      "tok_in": 950,
+      "tok_out": 85,
+      "total_duration_ns": 1817252800
+    },
+    {
+      "prompt_sha256": "83bf57ed50d3f6985d2aeae80448c4ee30a4ad625751034405d8a8ba4678b36b",
+      "done_reason": "stop",
+      "tok_in": 1629,
+      "tok_out": 8,
+      "total_duration_ns": 646434900
+    },
+    {
+      "prompt_sha256": "5bb6bf0152998cd5c86d1ba198c47228dddbf456cf7c606776a7cf30b03ecf45",
+      "done_reason": "stop",
+      "tok_in": 1719,
+      "tok_out": 84,
+      "total_duration_ns": 2026377100
+    }
+  ]
+}

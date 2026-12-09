@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-921",
+  "question": "what type of boundary was the mexico earthquake",
+  "answers": [
+    "a subduction zone"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 570,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide information about the type of boundary for a Mexico earthquake, as they discuss different events and locations.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide information about the type of boundary for a Mexico earthquake, as they discuss different events and locations.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1227,
+        "tok_out": 47,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "2001 southern Peru earthquake#1",
+        "2001 southern Peru earthquake#0",
+        "2004 Indian Ocean earthquake and tsunami#10"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.36879999973462
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 900,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: not applicable\nREASON: The passages do not mention anything about an earthquake in Mexico or provide information on the type of boundary for a Mexican earthquake. They discuss earthquakes and plate boundaries in Peru, India, and other regions.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention anything about an earthquake in Mexico or provide information on the type of boundary for a Mexican earthquake. They discuss earthquakes and plate boundaries in Peru, India, and other regions.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1887,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "2001 southern Peru earthquake#1",
+        "2001 southern Peru earthquake#0",
+        "2004 Indian Ocean earthquake and tsunami#10",
+        "Megathrust earthquake#8",
+        "2004 Indian Ocean earthquake and tsunami#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.325000001321314
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1586,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: not enough information\nREASON: The passages do not provide any information about the type of boundary for a Mexico earthquake. They discuss earthquakes in Peru, Alaska, and other locations but do not mention a specific Mexico earthquake or its tectonic setting.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the type of boundary for a Mexico earthquake. They discuss earthquakes in Peru, Alaska, and other locations but do not mention a specific Mexico earthquake or its tectonic setting.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3259,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "2001 southern Peru earthquake#1",
+        "2001 southern Peru earthquake#0",
+        "2004 Indian Ocean earthquake and tsunami#10",
+        "Megathrust earthquake#8",
+        "2004 Indian Ocean earthquake and tsunami#0",
+        "2001 southern Peru earthquake#2",
+        "Earthquake#52",
+        "1964 Alaska earthquake#7",
+        "Earthquake#12",
+        "Hawaii hotspot#42"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.867599999997765
+    }
+  },
+  "A": {
+    "raw": "Seismic boundary",
+    "answer": "Seismic boundary",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "811a446be164074756aebd0597834ba5fbee4d35cd4cad0dada625a39587bf48",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 4,
+      "total_duration_ns": 96364400
+    },
+    {
+      "prompt_sha256": "e2591345fe8e5ab25897870a73bcb7910092ebf8c29b1f3c38e5cd0468b46023",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 113509900
+    },
+    {
+      "prompt_sha256": "d77c605e460314bd3666c1419682c7badbbee5b35745910bda37a1df0a62f8b9",
+      "done_reason": "stop",
+      "tok_in": 570,
+      "tok_out": 5,
+      "total_duration_ns": 253545900
+    },
+    {
+      "prompt_sha256": "ec2545f8e60d6b88c7f0202aa88af34160db054e766389798534ad4cc6e3c09b",
+      "done_reason": "stop",
+      "tok_in": 657,
+      "tok_out": 42,
+      "total_duration_ns": 929383500
+    },
+    {
+      "prompt_sha256": "221f8d8e1a7052119d3aac1968579dcf9c9737e784f2277b6c81b21f4f45b75f",
+      "done_reason": "stop",
+      "tok_in": 900,
+      "tok_out": 5,
+      "total_duration_ns": 332144100
+    },
+    {
+      "prompt_sha256": "3208d2691ecae886613dfe9e86349dc03ced881495bd83cef068875af8244d31",
+      "done_reason": "stop",
+      "tok_in": 987,
+      "tok_out": 55,
+      "total_duration_ns": 1283722200
+    },
+    {
+      "prompt_sha256": "dcfc6ccb81e23ad5258d1f2eb227fc12cc678bbb254052676fab5e361d59347a",
+      "done_reason": "stop",
+      "tok_in": 1586,
+      "tok_out": 5,
+      "total_duration_ns": 577704800
+    },
+    {
+      "prompt_sha256": "5d9b24ed95de370b4c3b207734fef6a8ee7c4184ddb95c7698a6d9f6cd4b5154",
+      "done_reason": "stop",
+      "tok_in": 1673,
+      "tok_out": 60,
+      "total_duration_ns": 1571653700
+    }
+  ]
+}

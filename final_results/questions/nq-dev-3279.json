@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-3279",
+  "question": "most home runs by 2 teammates in a season",
+  "answers": [
+    "115",
+    "a combined 115 home runs",
+    "Roger Maris",
+    "Mickey Mantle"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Yordan Alvarez & Christian Walker",
+        "answer": "Yordan Alvarez & Christian Walker",
+        "calls": 1,
+        "tok_in": 685,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yordan Alvarez & Christian Walker\nREASON: Passage [3] mentions that Yordan Alvarez led the major leagues in home runs with 42, and Christian Walker had a strong season as well.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] mentions that Yordan Alvarez led the major leagues in home runs with 42, and Christian Walker had a strong season as well.",
+        "answer": "Yordan Alvarez & Christian Walker",
+        "calls": 2,
+        "tok_in": 1459,
+        "tok_out": 57,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "2026 Houston Astros season#52",
+        "Randy Arozarena#15",
+        "2026 Houston Astros season#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.224400000908645
+    },
+    "5": {
+      "C": {
+        "raw": "Yordan Alvarez and Christian Walker",
+        "answer": "Yordan Alvarez and Christian Walker",
+        "calls": 1,
+        "tok_in": 991,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yordan Alvarez and Christian Walker\nREASON: Passage [3] mentions that Yordan Alvarez led the major leagues in home runs (42) and runs batted (106), while Christian Walker had a strong season with a six-game hitting streak, indicating they were among the top hitters.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] mentions that Yordan Alvarez led the major leagues in home runs (42) and runs batted (106), while Christian Walker had a strong season with a six-game hitting streak, indicating they were among the top hitters.",
+        "answer": "Yordan Alvarez and Christian Walker",
+        "calls": 2,
+        "tok_in": 2071,
+        "tok_out": 77,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "2026 Houston Astros season#52",
+        "Randy Arozarena#15",
+        "2026 Houston Astros season#3",
+        "Randy Arozarena#8",
+        "2026 Houston Astros season#30"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.055199999769684
+    },
+    "10": {
+      "C": {
+        "raw": "Yordan Alvarez & Christian Walker",
+        "answer": "Yordan Alvarez & Christian Walker",
+        "calls": 1,
+        "tok_in": 1827,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yordan Alvarez & Yordan Alvarez\nREASON: Passage [3] states \"Yordan Alvarez led the major leagues in batting average (.316), on-base percentage (.432), and slugging percentage (.601),\" indicating he hit more home runs than any other teammate.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states \"Yordan Alvarez led the major leagues in batting average (.316), on-base percentage (.432), and slugging percentage (.601),\" indicating he hit more home runs than any other teammate.",
+        "answer": "Yordan Alvarez & Christian Walker",
+        "calls": 2,
+        "tok_in": 3743,
+        "tok_out": 76,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "2026 Houston Astros season#52",
+        "Randy Arozarena#15",
+        "2026 Houston Astros season#3",
+        "Randy Arozarena#8",
+        "2026 Houston Astros season#30",
+        "Randy Arozarena#13",
+        "2026 Houston Astros season#61",
+        "2026 Houston Astros season#55",
+        "2026 Houston Astros season#39",
+        "2026 Houston Astros season#7"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 29.516899998270674
+    }
+  },
+  "A": {
+    "raw": "Manny Ramirez and David Ortiz",
+    "answer": "Manny Ramirez and David Ortiz",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "2036bb207aac95245ec978f7a118f9d475d7f33b5709a649981adb2ef2a5ad12",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 7,
+      "total_duration_ns": 113665200
+    },
+    {
+      "prompt_sha256": "57297813f73d1a60acd90f1335184f8fd5bec398c13529b3cbe11b8a56a9aaed",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 82785200
+    },
+    {
+      "prompt_sha256": "1de215cfd0d4184fbbd3fa29c2cd9ba56b563658a87c99834727d686debdcd5f",
+      "done_reason": "stop",
+      "tok_in": 685,
+      "tok_out": 7,
+      "total_duration_ns": 283663700
+    },
+    {
+      "prompt_sha256": "8a336e37586a8cb1e71d1faf1d0362bddda22e776da43681364f221254b4bb02",
+      "done_reason": "stop",
+      "tok_in": 774,
+      "tok_out": 50,
+      "total_duration_ns": 849367600
+    },
+    {
+      "prompt_sha256": "c9fcbf4eaf3bfa92eec2d84660e9f80a440be2ea3020452fb911df83541c6a91",
+      "done_reason": "stop",
+      "tok_in": 991,
+      "tok_out": 7,
+      "total_duration_ns": 380165900
+    },
+    {
+      "prompt_sha256": "c8aecc2509f171e04e2b69bc69d0b5905771511efa2f590b5102724f49496203",
+      "done_reason": "stop",
+      "tok_in": 1080,
+      "tok_out": 70,
+      "total_duration_ns": 1222466200
+    },
+    {
+      "prompt_sha256": "7eadbba953040ae4d62e3624046535f1ca42cfe5f77dafef236d3fbb5680b2f5",
+      "done_reason": "stop",
+      "tok_in": 1827,
+      "tok_out": 7,
+      "total_duration_ns": 709782900
+    },
+    {
+      "prompt_sha256": "93f59165557c538242dbba5878029afe59ada82e7a8e70ec3f5f1b9d1eda5f4d",
+      "done_reason": "stop",
+      "tok_in": 1916,
+      "tok_out": 69,
+      "total_duration_ns": 1519158800
+    }
+  ]
+}

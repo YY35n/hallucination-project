@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1543",
+  "question": "who played anna in once upon a time",
+  "answers": [
+    "Elizabeth Dean Lail"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 520,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Elizabeth Mitchell and Brighton Sharbino\nREASON: Passage [2] explicitly states that Ingrid (played by Elizabeth Mitchell) and Brighton Sharbino portray the character of Ingrid/Snow Queen/Sarah Fisher in Once Upon a Time. This directly contradicts the draft answer, which claims \"I don't know\" about who played Anna.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states that Ingrid (played by Elizabeth Mitchell) and Brighton Sharbino portray the character of Ingrid/Snow Queen/Sarah Fisher in Once Upon a Time. This directly contradicts the draft answer, which claims \"I don't know\" about who played Anna.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1127,
+        "tok_out": 85,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Once Upon a Time characters#99",
+        "List of Once Upon a Time characters#103",
+        "List of Once Upon a Time characters#100"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 24.146099996869452
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 816,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Elizabeth Mitchell and Brighton Sharbino\nREASON: Passages [1] and [2] mention that Ingrid (played by Elizabeth Mitchell and Brighton Sharbino) is Prince Hans' previous lover, Anna. This indicates that both actresses played a role related to Anna in Once Upon a Time.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [2] mention that Ingrid (played by Elizabeth Mitchell and Brighton Sharbino) is Prince Hans' previous lover, Anna. This indicates that both actresses played a role related to Anna in Once Upon a Time.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1719,
+        "tok_out": 76,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Once Upon a Time characters#99",
+        "List of Once Upon a Time characters#103",
+        "List of Once Upon a Time characters#100",
+        "List of Once Upon a Time characters#96",
+        "List of Once Upon a Time characters#102"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.20970000134548
+    },
+    "10": {
+      "C": {
+        "raw": "Elizabeth Lail",
+        "answer": "Elizabeth Lail",
+        "calls": 1,
+        "tok_in": 1534,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Elizabeth Lail\nREASON: Passage [6] states \"Princess Anna (season 4) portrayed by Elizabeth Lail, is the second daughter of the King and Queen of Arendelle.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [6] states \"Princess Anna (season 4) portrayed by Elizabeth Lail, is the second daughter of the King and Queen of Arendelle.\"",
+        "answer": "Elizabeth Lail",
+        "calls": 2,
+        "tok_in": 3154,
+        "tok_out": 54,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of Once Upon a Time characters#99",
+        "List of Once Upon a Time characters#103",
+        "List of Once Upon a Time characters#100",
+        "List of Once Upon a Time characters#96",
+        "List of Once Upon a Time characters#102",
+        "List of Once Upon a Time characters#97",
+        "List of Once Upon a Time characters#98",
+        "List of Once Upon a Time characters#101",
+        "Once Upon a Time in Hollywood#71",
+        "List of Once Upon a Time characters#105"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.45230000195443
+    }
+  },
+  "A": {
+    "raw": "Lily Rose",
+    "answer": "Lily Rose",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "fcacfe442e988b811f0793058e4fbb9e7468bd4dfbff78d4f390f83c3e27d110",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 106811200
+    },
+    {
+      "prompt_sha256": "2f9e492ce707912d917b34146274c3ff0ad1b0134789640f7ade55b8ba127da1",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 135529100
+    },
+    {
+      "prompt_sha256": "0462739b3a263f7f2c98dc72fe62ffbcc3870f4ff5f122d31f003270eaf7abcb",
+      "done_reason": "stop",
+      "tok_in": 520,
+      "tok_out": 5,
+      "total_duration_ns": 242321500
+    },
+    {
+      "prompt_sha256": "4e972337222d55ef83945baa31e622584bbe70fe8e42e3afd2accd9aef9ed275",
+      "done_reason": "stop",
+      "tok_in": 607,
+      "tok_out": 80,
+      "total_duration_ns": 1744381100
+    },
+    {
+      "prompt_sha256": "67f22595e0da59a22fcdfb2b1173789b26cfa19c6a4129c50b1d3054e8b29816",
+      "done_reason": "stop",
+      "tok_in": 816,
+      "tok_out": 5,
+      "total_duration_ns": 336251100
+    },
+    {
+      "prompt_sha256": "250dbbdcc64f7ff8c284c69c084884b47a8abb0a75013457157d0050250f9a72",
+      "done_reason": "stop",
+      "tok_in": 903,
+      "tok_out": 71,
+      "total_duration_ns": 1851508200
+    },
+    {
+      "prompt_sha256": "5f019481dbf45f3a7a018d91f0b19af485e00eb92f82b17697fb326c5295c310",
+      "done_reason": "stop",
+      "tok_in": 1534,
+      "tok_out": 4,
+      "total_duration_ns": 601044400
+    },
+    {
+      "prompt_sha256": "f9c6a90f329586be0e0680470079d5c588c721d1efd7a809080badd25897c837",
+      "done_reason": "stop",
+      "tok_in": 1620,
+      "tok_out": 50,
+      "total_duration_ns": 1701641900
+    }
+  ]
+}

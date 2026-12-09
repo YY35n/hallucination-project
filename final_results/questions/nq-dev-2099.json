@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2099",
+  "question": "who sang one bad apple spoils the bunch",
+  "answers": [
+    "The Osmonds"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 506,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: short answer: George Washington\nREASON: The passages do not mention who sang \"One Bad Apple Spoils the Bunch\" or provide any information about this song. They discuss adaptations of Dr. Seuss books and films, but do not reference the specific song in question.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention who sang \"One Bad Apple Spoils the Bunch\" or provide any information about this song. They discuss adaptations of Dr. Seuss books and films, but do not reference the specific song in question.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1099,
+        "tok_out": 71,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Once Upon a Time in Hollywood#98",
+        "Once Upon a Time in Hollywood#99",
+        "How the Grinch Stole Christmas!#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 29.586399999971036
+    },
+    "5": {
+      "C": {
+        "raw": "Thurl Ravenscroft",
+        "answer": "Thurl Ravenscroft",
+        "calls": 1,
+        "tok_in": 826,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Thurl Ravenscroft\nREASON: Passage [4] mentions that Thurl Ravenscroft sang \"You're A Mean One, Mittens\" (a parody of \"You're a Mean One, Mr. Grinch\"), which is consistent with the song \"One Bad Apple Spoils the Bunch.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] mentions that Thurl Ravenscroft sang \"You're A Mean One, Mittens\" (a parody of \"You're a Mean One, Mr. Grinch\"), which is consistent with the song \"One Bad Apple Spoils the Bunch.\"",
+        "answer": "Thurl Ravenscroft",
+        "calls": 2,
+        "tok_in": 1739,
+        "tok_out": 75,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Once Upon a Time in Hollywood#98",
+        "Once Upon a Time in Hollywood#99",
+        "How the Grinch Stole Christmas!#12",
+        "List of Once Upon a Time characters#137",
+        "List of Saskatchewan municipal roads (700–799)#4"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.363499998202315
+    },
+    "10": {
+      "C": {
+        "raw": "Thurl Ravenscroft",
+        "answer": "Thurl Ravenscroft",
+        "calls": 1,
+        "tok_in": 1591,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Thurl Ravenscroft\nREASON: Passage [6] (List of performances on Top of the Pops) mentions that \"The Firm – \"Arthur Daley (E's Alright)\" and \"A Flock of Seagulls – \"Wishing (If I Had a Photograph of You)\". Additionally, it states that \"Fun Boy Three – \"It Ain't What You Do....\" (feat. Bananarama), \"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [6] (List of performances on Top of the Pops) mentions that \"The Firm – \"Arthur Daley (E's Alright)\" and \"A Flock of Seagulls – \"Wishing (If I Had a Photograph of You)\". Additionally, it states that \"Fun Boy Three – \"It Ain't What You Do....\" (feat. Bananarama), \"",
+        "answer": "Thurl Ravenscroft",
+        "calls": 2,
+        "tok_in": 3269,
+        "tok_out": 101,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Once Upon a Time in Hollywood#98",
+        "Once Upon a Time in Hollywood#99",
+        "How the Grinch Stole Christmas!#12",
+        "List of Once Upon a Time characters#137",
+        "List of Saskatchewan municipal roads (700–799)#4",
+        "List of performances on Top of the Pops#98",
+        "Killers of the Flower Moon#13",
+        "Japan–South Korea relations#26",
+        "The Beatles (album)#79",
+        "Killers of the Flower Moon#31"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.690399998391513
+    }
+  },
+  "A": {
+    "raw": "The Isley Brothers",
+    "answer": "The Isley Brothers",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "685a7fc222f9e1cfdf33c46a9de5f6ad64297797e293adb48bb6f51a9a3d83a5",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 90029200
+    },
+    {
+      "prompt_sha256": "cfc64ec29ea9f9deaddb14cbbc133924011936657221c2b05e13e00b903a1c0c",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 86853500
+    },
+    {
+      "prompt_sha256": "c3f4f1d0978f2f74393e9bacd1684ce5ba65c37a1e9d0f72494b14e4a3fee840",
+      "done_reason": "stop",
+      "tok_in": 506,
+      "tok_out": 5,
+      "total_duration_ns": 193940300
+    },
+    {
+      "prompt_sha256": "d6d597f5f1bc85683926a7d0f0ef7d27cd395ef33bc8b282b0702a646b72fd82",
+      "done_reason": "stop",
+      "tok_in": 593,
+      "tok_out": 66,
+      "total_duration_ns": 983083200
+    },
+    {
+      "prompt_sha256": "1efd3668d4c536ba7fc658e8ef662c936de982385733cdea40702be478c8fd2d",
+      "done_reason": "stop",
+      "tok_in": 826,
+      "tok_out": 5,
+      "total_duration_ns": 334875200
+    },
+    {
+      "prompt_sha256": "7ac0479ea586b23a773e64a1ca5767e5fa04956bb5d29f18556121a121c5a46c",
+      "done_reason": "stop",
+      "tok_in": 913,
+      "tok_out": 70,
+      "total_duration_ns": 1140828200
+    },
+    {
+      "prompt_sha256": "d99ed8067738a20be14435fe42d096bef70a2f619f1193dcc8666a504a9960c3",
+      "done_reason": "stop",
+      "tok_in": 1591,
+      "tok_out": 5,
+      "total_duration_ns": 564105700
+    },
+    {
+      "prompt_sha256": "c3bbfc6cd5e918d962cdff84b6b7a11987014f2124800a7506fa4f6ad0a91ab4",
+      "done_reason": "length",
+      "tok_in": 1678,
+      "tok_out": 96,
+      "total_duration_ns": 1771298900
+    }
+  ]
+}

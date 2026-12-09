@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1634",
+  "question": "in which country bikram sambhat the official calender",
+  "answers": [
+    "Nepal"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 545,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of the question.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of the question.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1177,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Australia at the Winter Olympics#81",
+        "Indian English#0",
+        "Kano State#13"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.18469999913941
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 768,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of the question.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of the question.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1623,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Australia at the Winter Olympics#81",
+        "Indian English#0",
+        "Kano State#13",
+        "Winter Olympic Games#87",
+        "Land of Oz#79"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.116299998946488
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1457,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of Winter Olympics, Indian English, Kano State, Winter Olympic pentathlon event, Land of Oz, Balfour Declaration, Bhutanese flag, Indian English in Bhutan, NCIS characters, or UEFA Champions League.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about Bikram Sambhat or his official calendar, nor are they related to the context of Winter Olympics, Indian English, Kano State, Winter Olympic pentathlon event, Land of Oz, Balfour Declaration, Bhutanese flag, Indian English in Bhutan, NCIS characters, or UEFA Champions League.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3001,
+        "tok_out": 94,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Australia at the Winter Olympics#81",
+        "Indian English#0",
+        "Kano State#13",
+        "Winter Olympic Games#87",
+        "Land of Oz#79",
+        "Balfour Declaration#21",
+        "Flag of Bhutan#13",
+        "Indian English#9",
+        "List of NCIS characters#84",
+        "UEFA Champions League#42"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.586900002148468
+    }
+  },
+  "A": {
+    "raw": "India",
+    "answer": "India",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "060bc9e7504f8f6247bcd3ef5b8700a6aa28ad660ed1799217d5fc2879e56265",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 2,
+      "total_duration_ns": 66344300
+    },
+    {
+      "prompt_sha256": "c3f64a774743369736f01e596735c78b1f3ffecb54a33030acb679687eedc19d",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 5,
+      "total_duration_ns": 88099700
+    },
+    {
+      "prompt_sha256": "ef755ec4f84a36100a64ba53f897c2faa7f569d5b9e8f0894e8f73ce57c6c0f8",
+      "done_reason": "stop",
+      "tok_in": 545,
+      "tok_out": 5,
+      "total_duration_ns": 202967300
+    },
+    {
+      "prompt_sha256": "f72019447a71bff26957e87a058aa80e60d1dfb8276e3e9ed0994df4a4514f14",
+      "done_reason": "stop",
+      "tok_in": 632,
+      "tok_out": 47,
+      "total_duration_ns": 738298800
+    },
+    {
+      "prompt_sha256": "79fed9ab2c9efb9d4132254c290f6320e9bda054794a6d45d25ccb0c2f68e538",
+      "done_reason": "stop",
+      "tok_in": 768,
+      "tok_out": 5,
+      "total_duration_ns": 280554700
+    },
+    {
+      "prompt_sha256": "5fc7be5debe3adf2896a5bf5f9a8fd41f0265dc0495e3cd53b8f2508bca91273",
+      "done_reason": "stop",
+      "tok_in": 855,
+      "tok_out": 47,
+      "total_duration_ns": 804523600
+    },
+    {
+      "prompt_sha256": "711e41dc4e580f5da9a6255df2e6bf91a10237cf7d6d4fe5ccfb143b913e77d0",
+      "done_reason": "stop",
+      "tok_in": 1457,
+      "tok_out": 5,
+      "total_duration_ns": 495403300
+    },
+    {
+      "prompt_sha256": "ae7f204c4b1237cb65563eed8ad26bb717efba2fa55bce8c832e5a37c5c59eb8",
+      "done_reason": "stop",
+      "tok_in": 1544,
+      "tok_out": 89,
+      "total_duration_ns": 1566677300
+    }
+  ]
+}

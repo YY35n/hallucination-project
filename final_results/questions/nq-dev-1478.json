@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1478",
+  "question": "who scored the most points in their nba career",
+  "answers": [
+    "Kareem Abdul-Jabbar"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Karl Malone",
+        "answer": "Karl Malone",
+        "calls": 1,
+        "tok_in": 564,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Karl Malone\nREASON: Passage [1] states that Karl Malone scored 36,374 points with the Utah Jazz, which is described as \"the most points by a player for a single franchise.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states that Karl Malone scored 36,374 points with the Utah Jazz, which is described as \"the most points by a player for a single franchise.\"",
+        "answer": "Karl Malone",
+        "calls": 2,
+        "tok_in": 1213,
+        "tok_out": 57,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of NBA franchise career scoring leaders#1",
+        "List of basketball players with most career points#0",
+        "Yaxel Lendeborg#22"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.36459999991348
+    },
+    "5": {
+      "C": {
+        "raw": "Karl Malone",
+        "answer": "Karl Malone",
+        "calls": 1,
+        "tok_in": 827,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Karl Malone\nREASON: Passage [1] states \"Karl Malone scored 36,374 points with the Utah Jazz, the most points by a player for a single franchise.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states \"Karl Malone scored 36,374 points with the Utah Jazz, the most points by a player for a single franchise.\"",
+        "answer": "Karl Malone",
+        "calls": 2,
+        "tok_in": 1739,
+        "tok_out": 53,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of NBA franchise career scoring leaders#1",
+        "List of basketball players with most career points#0",
+        "Yaxel Lendeborg#22",
+        "List of NBA single-game scoring leaders#0",
+        "List of NBA single-game scoring leaders#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 29.12819999983185
+    },
+    "10": {
+      "C": {
+        "raw": "LeBron James",
+        "answer": "LeBron James",
+        "calls": 1,
+        "tok_in": 1671,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: LeBron James\nREASON: Passages [1], [2], and [6] all mention that LeBron James has the highest career points record in basketball, with over 50,000 points scored over his 22-year active career.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [2], and [6] all mention that LeBron James has the highest career points record in basketball, with over 50,000 points scored over his 22-year active career.",
+        "answer": "LeBron James",
+        "calls": 2,
+        "tok_in": 3427,
+        "tok_out": 65,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of NBA franchise career scoring leaders#1",
+        "List of basketball players with most career points#0",
+        "Yaxel Lendeborg#22",
+        "List of NBA single-game scoring leaders#0",
+        "List of NBA single-game scoring leaders#1",
+        "List of basketball players with most career points#1",
+        "All-NBA Team#5",
+        "All-NBA Team#8",
+        "2011 Rugby World Cup#19",
+        "Yaxel Lendeborg#6"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 33.169700000144076
+    }
+  },
+  "A": {
+    "raw": "Kobe Bryant",
+    "answer": "Kobe Bryant",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9bd9d45a7c53428b07cf992750a62de22a02036acfef8342ac16532eb9dbac09",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 4,
+      "total_duration_ns": 95679900
+    },
+    {
+      "prompt_sha256": "91712bc5345c1573b822c92991e6ae8780e9d476a010ec933b36b7458241dbd4",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 116561200
+    },
+    {
+      "prompt_sha256": "bf74a6d985d2da8fd73bc88649da15e4fbe59ef06dce69ab03e2f51e64fe1d13",
+      "done_reason": "stop",
+      "tok_in": 564,
+      "tok_out": 4,
+      "total_duration_ns": 240700100
+    },
+    {
+      "prompt_sha256": "320b0ec01b1c7833aedf4b75784554388ccadab6e34a71f1e757f36dcc46764b",
+      "done_reason": "stop",
+      "tok_in": 649,
+      "tok_out": 53,
+      "total_duration_ns": 1117127700
+    },
+    {
+      "prompt_sha256": "f49eba2d1fe2dadb4303848f84c7bde18eb90b9a18850eb6dbad770d1638cc4c",
+      "done_reason": "stop",
+      "tok_in": 827,
+      "tok_out": 4,
+      "total_duration_ns": 308858000
+    },
+    {
+      "prompt_sha256": "a13543b241abfbd187e79438e781dab32c14c112033c1f3bcf95be5ddab51387",
+      "done_reason": "stop",
+      "tok_in": 912,
+      "tok_out": 49,
+      "total_duration_ns": 1269500900
+    },
+    {
+      "prompt_sha256": "d626d44869fb5a3098c0779fb479119bcd5f2bc456024a5263ca5eed0ee32268",
+      "done_reason": "stop",
+      "tok_in": 1671,
+      "tok_out": 4,
+      "total_duration_ns": 625534600
+    },
+    {
+      "prompt_sha256": "d560025db3106c2f4ab409f0ee6d68f1a974ff57c77fddef4875463672b02130",
+      "done_reason": "stop",
+      "tok_in": 1756,
+      "tok_out": 61,
+      "total_duration_ns": 1668536800
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1880",
+  "question": "what type of business is chamber of commerce",
+  "answers": [
+    "a form of business network"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Local business",
+        "answer": "Local business",
+        "calls": 1,
+        "tok_in": 470,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Local business\nREASON: Both passages mention that chambers of commerce are for local businesses and advocate for the interests of their members, indicating they are a type of local business organization.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Both passages mention that chambers of commerce are for local businesses and advocate for the interests of their members, indicating they are a type of local business organization.",
+        "answer": "Local business",
+        "calls": 2,
+        "tok_in": 1025,
+        "tok_out": 48,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Chamber of commerce#5",
+        "Chamber of commerce#0",
+        "United States Chamber of Commerce#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.82720000160043
+    },
+    "5": {
+      "C": {
+        "raw": "Business association",
+        "answer": "Business association",
+        "calls": 1,
+        "tok_in": 723,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Business association\nREASON: Both passages mention that a chamber of commerce is \"a local business network\" and \"serve as spokespeople and representatives of a business community\", indicating they are business associations.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Both passages mention that a chamber of commerce is \"a local business network\" and \"serve as spokespeople and representatives of a business community\", indicating they are business associations.",
+        "answer": "Business association",
+        "calls": 2,
+        "tok_in": 1531,
+        "tok_out": 52,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Chamber of commerce#5",
+        "Chamber of commerce#0",
+        "United States Chamber of Commerce#0",
+        "Chamber of commerce#7",
+        "Chamber of commerce#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 20.222400002239738
+    },
+    "10": {
+      "C": {
+        "raw": "Business advocacy group",
+        "answer": "Business advocacy group",
+        "calls": 1,
+        "tok_in": 1415,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Business advocacy group\nREASON: Passages [1], [2], and [3] consistently describe chambers of commerce as business advocacy groups, with passage [3] specifically mentioning the United States Chamber of Commerce as \"a business association advocacy group.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [2], and [3] consistently describe chambers of commerce as business advocacy groups, with passage [3] specifically mentioning the United States Chamber of Commerce as \"a business association advocacy group.\"",
+        "answer": "Business advocacy group",
+        "calls": 2,
+        "tok_in": 2916,
+        "tok_out": 63,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Chamber of commerce#5",
+        "Chamber of commerce#0",
+        "United States Chamber of Commerce#0",
+        "Chamber of commerce#7",
+        "Chamber of commerce#3",
+        "United States Chamber of Commerce#38",
+        "United States Chamber of Commerce#41",
+        "United States Chamber of Commerce#2",
+        "International Chamber of Commerce#0",
+        "Chamber of commerce#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.895599999377737
+    }
+  },
+  "A": {
+    "raw": "Business association",
+    "answer": "Business association",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Business association",
+    "answer": "Business association",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9bd6014e624163a9917b46b6d160a3a50d5efa3cdbae92a687a304f93c5b37cf",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 3,
+      "total_duration_ns": 67788100
+    },
+    {
+      "prompt_sha256": "7847c0542a55a5b8414e03b11b166b68d9502cc207fddd1742089b625a407ac7",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 3,
+      "total_duration_ns": 65274100
+    },
+    {
+      "prompt_sha256": "08747ff999874d2f8b819a5ab5507e2b68d84b22b10f9bd5ee30f7975c70f45a",
+      "done_reason": "stop",
+      "tok_in": 470,
+      "tok_out": 3,
+      "total_duration_ns": 148273000
+    },
+    {
+      "prompt_sha256": "1fcb2271bbc50e58e4aaaaca95ca87b5b40a908f2b2787e9d9ac1d8caa9de834",
+      "done_reason": "stop",
+      "tok_in": 555,
+      "tok_out": 45,
+      "total_duration_ns": 693024500
+    },
+    {
+      "prompt_sha256": "bff11ff3050bbb2a8b3b3f6c5e1a31fa50495943470ea99366cf2768fd5e08d7",
+      "done_reason": "stop",
+      "tok_in": 723,
+      "tok_out": 3,
+      "total_duration_ns": 241710300
+    },
+    {
+      "prompt_sha256": "11ba36d12f34dfa5a58d963b0354596a0b08be825b8c0c2e1d9740f884c244ec",
+      "done_reason": "stop",
+      "tok_in": 808,
+      "tok_out": 49,
+      "total_duration_ns": 816780900
+    },
+    {
+      "prompt_sha256": "8b843ef4d349537c9045a45b531f924d6cd3a518afe7b2879d68fd495158a781",
+      "done_reason": "stop",
+      "tok_in": 1415,
+      "tok_out": 4,
+      "total_duration_ns": 477668100
+    },
+    {
+      "prompt_sha256": "13f07346cc95e01157efc0fdad363717d7e09d9a9469de001e041bff6cdfd074",
+      "done_reason": "stop",
+      "tok_in": 1501,
+      "tok_out": 59,
+      "total_duration_ns": 1192308400
+    }
+  ]
+}

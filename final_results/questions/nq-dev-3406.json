@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3406",
+  "question": "where did the tradition of the pinata come from",
+  "answers": [
+    "treats"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Spain",
+        "answer": "Spain",
+        "calls": 1,
+        "tok_in": 452,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Spain\nREASON: While passage [2] mentions that the pinata was brought by Spanish colonizers, it does not provide a clear origin for the tradition itself. Passages [1] and [3] do not support or contradict this answer, leaving the origin ambiguous.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "While passage [2] mentions that the pinata was brought by Spanish colonizers, it does not provide a clear origin for the tradition itself. Passages [1] and [3] do not support or contradict this answer, leaving the origin ambiguous.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 988,
+        "tok_out": 68,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Criticism of the Quran#143",
+        "Piñata#21",
+        "Piñata#13"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.431100001587765
+    },
+    "5": {
+      "C": {
+        "raw": "Spanish colonizers",
+        "answer": "Spanish colonizers",
+        "calls": 1,
+        "tok_in": 755,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages provide information about piñatas from different cultural contexts (Spanish, Mexican, Filipino, Japanese), but do not clearly indicate that the tradition originated with Spanish colonizers. They suggest it was brought by Spanish colonizers to the Philippines and developed in Mexico, among other places.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provide information about piñatas from different cultural contexts (Spanish, Mexican, Filipino, Japanese), but do not clearly indicate that the tradition originated with Spanish colonizers. They suggest it was brought by Spanish colonizers to the Philippines and developed in Mexico, among other places.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1596,
+        "tok_out": 74,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Criticism of the Quran#143",
+        "Piñata#21",
+        "Piñata#13",
+        "Biblical Magi#39",
+        "Piñata#20"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.547099998424528
+    },
+    "10": {
+      "C": {
+        "raw": "Mexico",
+        "answer": "Mexico",
+        "calls": 1,
+        "tok_in": 1419,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Mexico\nREASON: The passages do not consistently support that the tradition of the pinata came from Mexico. Passage [2] mentions that piñatas are played during Filipino fiestas, and Passages [3], [4], and [5] discuss traditions in Mexico but also mention other origins such as Spain and Mesoamerica.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not consistently support that the tradition of the pinata came from Mexico. Passage [2] mentions that piñatas are played during Filipino fiestas, and Passages [3], [4], and [5] discuss traditions in Mexico but also mention other origins such as Spain and Mesoamerica.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2922,
+        "tok_out": 82,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Criticism of the Quran#143",
+        "Piñata#21",
+        "Piñata#13",
+        "Biblical Magi#39",
+        "Piñata#20",
+        "Piñata#3",
+        "Copernican heliocentrism#23",
+        "Fairy Queen#15",
+        "Heart#104",
+        "Biblical Magi#20"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.45039999918663
+    }
+  },
+  "A": {
+    "raw": "Mexico",
+    "answer": "Mexico",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e265c05f38bc90effbcc5fc3f17972f23174633b766db7b3f9f02535a8db2063",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 2,
+      "total_duration_ns": 73232600
+    },
+    {
+      "prompt_sha256": "431eafa21e62c3607a1c81585620eea78c343fc527d766699eaa270253e7fa25",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 119942200
+    },
+    {
+      "prompt_sha256": "ed3237261d54d1e3bb642cb3d81c4347adfe9675099b346bed410d7dc93233ef",
+      "done_reason": "stop",
+      "tok_in": 452,
+      "tok_out": 2,
+      "total_duration_ns": 146912100
+    },
+    {
+      "prompt_sha256": "df20b181678c2dcec0d908244d83bb9cf8b437bf277b9af0f0213fa8069a8d6d",
+      "done_reason": "stop",
+      "tok_in": 536,
+      "tok_out": 66,
+      "total_duration_ns": 1428420000
+    },
+    {
+      "prompt_sha256": "e88a625191a956b709a3a0de41c5c31a49828d421376d17ca07e58ae1cceccc7",
+      "done_reason": "stop",
+      "tok_in": 755,
+      "tok_out": 4,
+      "total_duration_ns": 284861900
+    },
+    {
+      "prompt_sha256": "88249b58471767d4f290dd1dd9eb11bea31e7321386cba5b49cd1a60d2fdc2da",
+      "done_reason": "stop",
+      "tok_in": 841,
+      "tok_out": 70,
+      "total_duration_ns": 1514889600
+    },
+    {
+      "prompt_sha256": "ce1d84f7fa8424aa58e469395763416ca14b94cb6da0fe8f33231523546f71b8",
+      "done_reason": "stop",
+      "tok_in": 1419,
+      "tok_out": 2,
+      "total_duration_ns": 451799000
+    },
+    {
+      "prompt_sha256": "c33a5646539d93f7c32c499afe10281004156197a7942a3298595fa696569140",
+      "done_reason": "stop",
+      "tok_in": 1503,
+      "tok_out": 80,
+      "total_duration_ns": 1932212200
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-3423",
+  "question": "when did cristiano ronaldo go to manchester united",
+  "answers": [
+    "2003",
+    "at age 18 in 2003"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 566,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when Cristiano Ronaldo went to Manchester United. They only mention his performance and achievements during his time at the club, but they do not specify the timing of his transfer or arrival.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when Cristiano Ronaldo went to Manchester United. They only mention his performance and achievements during his time at the club, but they do not specify the timing of his transfer or arrival.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1219,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#207",
+        "2007–08 Manchester United F.C. season#29",
+        "2007–08 Manchester United F.C. season#54"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.491799998941133
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 893,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when Cristiano Ronaldo went to Manchester United. They only mention his performance and achievements during his time at the club, but they do not specify the year he joined.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when Cristiano Ronaldo went to Manchester United. They only mention his performance and achievements during his time at the club, but they do not specify the year he joined.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1873,
+        "tok_out": 59,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#207",
+        "2007–08 Manchester United F.C. season#29",
+        "2007–08 Manchester United F.C. season#54",
+        "2007–08 Manchester United F.C. season#14",
+        "European Cup and UEFA Champions League records and statistics#209"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.606899998616427
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1617,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 2003\nREASON: The passages contradict each other. Passage [7] states that Cristiano Ronaldo was bought by Real Madrid in 2009, while the draft answer suggests he went to Manchester United in 2003.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other. Passage [7] states that Cristiano Ronaldo was bought by Real Madrid in 2009, while the draft answer suggests he went to Manchester United in 2003.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3321,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#207",
+        "2007–08 Manchester United F.C. season#29",
+        "2007–08 Manchester United F.C. season#54",
+        "2007–08 Manchester United F.C. season#14",
+        "European Cup and UEFA Champions League records and statistics#209",
+        "2007–08 Manchester United F.C. season#60",
+        "History of Real Madrid CF#77",
+        "2007–08 Manchester United F.C. season#4",
+        "2007–08 Manchester United F.C. season#13",
+        "2007–08 Manchester United F.C. season#9"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.03990000311751
+    }
+  },
+  "A": {
+    "raw": "2009",
+    "answer": "2009",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ae2266289c23f402bc15916e52d0dbc9fc2e4e946e76ad9f379d5a5e2d8cd3c6",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 5,
+      "total_duration_ns": 92665600
+    },
+    {
+      "prompt_sha256": "5c3a9cd0a76ab94c55bc63049a8b29b21d5918c31a9798209b73a6ad0d3bee0b",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 5,
+      "total_duration_ns": 86871800
+    },
+    {
+      "prompt_sha256": "ed1732ef8a75e68891aa101db901dd2c41c82354e8be55f7062e03be9b05754a",
+      "done_reason": "stop",
+      "tok_in": 566,
+      "tok_out": 5,
+      "total_duration_ns": 230855300
+    },
+    {
+      "prompt_sha256": "8616aaa851af6ae3e26f5bb011290ca160931c9070a415b4bb72786aa1481e82",
+      "done_reason": "stop",
+      "tok_in": 653,
+      "tok_out": 57,
+      "total_duration_ns": 863392900
+    },
+    {
+      "prompt_sha256": "599add62f0aae5cdedc3eed23677d4c095a2e49f0475faa9cba2cd49fb8edc32",
+      "done_reason": "stop",
+      "tok_in": 893,
+      "tok_out": 5,
+      "total_duration_ns": 314466100
+    },
+    {
+      "prompt_sha256": "d7565bc64c31062461926cfb793e16e33599671de59b697a5bde4c7e41a7fd2b",
+      "done_reason": "stop",
+      "tok_in": 980,
+      "tok_out": 54,
+      "total_duration_ns": 926572800
+    },
+    {
+      "prompt_sha256": "36283fd7f4eb8bee5983ed7878507710a088070d05fc72ba92c895c3233b3a7b",
+      "done_reason": "stop",
+      "tok_in": 1617,
+      "tok_out": 5,
+      "total_duration_ns": 554001500
+    },
+    {
+      "prompt_sha256": "1e3e45a5de58e4b9476e18d9943be4444a399cbdde2346e29043ad724dde4891",
+      "done_reason": "stop",
+      "tok_in": 1704,
+      "tok_out": 62,
+      "total_duration_ns": 1309974300
+    }
+  ]
+}

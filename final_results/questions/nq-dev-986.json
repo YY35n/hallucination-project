@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-986",
+  "question": "where are the highest average incomes found in north america",
+  "answers": [
+    "Virginia"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "US",
+        "answer": "US",
+        "calls": 1,
+        "tok_in": 715,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Cannot determine\nREASON: The passages do not provide specific information about where the highest average incomes are found in North America. They discuss income inequality and median incomes for different groups within the United States, but do not specify which region or country has the highest average incomes.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about where the highest average incomes are found in North America. They discuss income inequality and median incomes for different groups within the United States, but do not specify which region or country has the highest average incomes.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1514,
+        "tok_out": 66,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Income inequality in the United States#31",
+        "Not in This Lifetime... Tour#35",
+        "Affluence in the United States#37"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.50830000109272
+    },
+    "5": {
+      "C": {
+        "raw": "Asian Americans",
+        "answer": "Asian Americans",
+        "calls": 1,
+        "tok_in": 1025,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Asian Americans\nREASON: Passage [3] states that \"In the top household income quintile (households with incomes exceeding $91,200), Asian Americans and Whites were over represented, whereas Hispanics and African Americans were underrepresented.\" This indicates that among the highest average incomes in the United States, Asian Americans are found.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states that \"In the top household income quintile (households with incomes exceeding $91,200), Asian Americans and Whites were over represented, whereas Hispanics and African Americans were underrepresented.\" This indicates that among the highest average incomes in the United States, Asian Americans are found.",
+        "answer": "Asian Americans",
+        "calls": 2,
+        "tok_in": 2135,
+        "tok_out": 81,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Income inequality in the United States#31",
+        "Not in This Lifetime... Tour#35",
+        "Affluence in the United States#37",
+        "Income inequality in the United States#107",
+        "Fast & Furious 6#33"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.022300000477117
+    },
+    "10": {
+      "C": {
+        "raw": "California",
+        "answer": "California",
+        "calls": 1,
+        "tok_in": 1861,
+        "tok_out": 2,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: California\nREASON: The passages do not provide specific information about where the highest average incomes are found in North America. Instead, they discuss income inequality and median household incomes across different regions and time periods. Passage [8] mentions that California's median income was not near enough to afford the average California home or even a starter home, but it does not indicate that California has the highest average incomes.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about where the highest average incomes are found in North America. Instead, they discuss income inequality and median household incomes across different regions and time periods. Passage [8] mentions that California's median income was not near enough to afford the average California home or even a starter home, but it does not indicate that California has the highest average incomes.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3806,
+        "tok_out": 92,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Income inequality in the United States#31",
+        "Not in This Lifetime... Tour#35",
+        "Affluence in the United States#37",
+        "Income inequality in the United States#107",
+        "Fast & Furious 6#33",
+        "Social Security (United States)#112",
+        "Income inequality in the United States#9",
+        "Household income in the United States#32",
+        "Fast & Furious 6#32",
+        "Income inequality in the United States#8"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.671699997677933
+    }
+  },
+  "A": {
+    "raw": "Canada",
+    "answer": "Canada",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Canada",
+    "answer": "Canada",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "5c7d366ef4e24c227004c70502fab6e98df63fca84b48861e06d52b1fd156a5d",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 2,
+      "total_duration_ns": 64902900
+    },
+    {
+      "prompt_sha256": "ac9b972dac8dc1ac1430f36921ff7d7a179f1c4181d888c4d97ded18235412af",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 2,
+      "total_duration_ns": 63940500
+    },
+    {
+      "prompt_sha256": "67a50734a9275d8174028a9e74e9d44f0e8205e27fadfac7f798f572975f9ed6",
+      "done_reason": "stop",
+      "tok_in": 715,
+      "tok_out": 2,
+      "total_duration_ns": 245376800
+    },
+    {
+      "prompt_sha256": "bce41b52f20d8ede8e8dd9fd50ef42d0f4aae419ff4b417169dfdf129ed8398e",
+      "done_reason": "stop",
+      "tok_in": 799,
+      "tok_out": 64,
+      "total_duration_ns": 1423288100
+    },
+    {
+      "prompt_sha256": "34c78df027ca847f84376efbaab8fe0938a5b86ed3dff753e9f2d4162eb70d3d",
+      "done_reason": "stop",
+      "tok_in": 1025,
+      "tok_out": 3,
+      "total_duration_ns": 361685900
+    },
+    {
+      "prompt_sha256": "8d7bd5534d0c0e4a15b995d709dc1ad27c2f6472c1c4a051b35c6300276a463c",
+      "done_reason": "stop",
+      "tok_in": 1110,
+      "tok_out": 78,
+      "total_duration_ns": 1780925900
+    },
+    {
+      "prompt_sha256": "b679e2b3dbcf39e43715630464dc1186d2726bf34104a6deaf84745078f26d60",
+      "done_reason": "stop",
+      "tok_in": 1861,
+      "tok_out": 2,
+      "total_duration_ns": 656218400
+    },
+    {
+      "prompt_sha256": "61058592fe77a6edc6c3c57ad09e28fdbb645b755fe9fc39986bdc99ef4b2116",
+      "done_reason": "stop",
+      "tok_in": 1945,
+      "tok_out": 90,
+      "total_duration_ns": 2380793200
+    }
+  ]
+}

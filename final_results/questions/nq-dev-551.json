@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-551",
+  "question": "how many episodes in adventure time season 1",
+  "answers": [
+    "26"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "26",
+        "answer": "26",
+        "calls": 1,
+        "tok_in": 542,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 26\nREASON: Passage [1] explicitly states \"In addition to the 26 episodes created during the first season, several others were commissioned and storyboarded, but not produced.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"In addition to the 26 episodes created during the first season, several others were commissioned and storyboarded, but not produced.\"",
+        "answer": "26",
+        "calls": 2,
+        "tok_in": 1170,
+        "tok_out": 53,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Adventure Time season 1#11",
+        "Adventure Time: Fionna and Cake#3",
+        "Adventure Time season 1#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.320500001020264
+    },
+    "5": {
+      "C": {
+        "raw": "26",
+        "answer": "26",
+        "calls": 1,
+        "tok_in": 828,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 26\nREASON: Passage [3] explicitly states, \"The season follows the adventures of Finn the Human, a human boy, and his best friend Jake, who is an anthropomorphic dog. The full season set was released on DVD on July 10, 2012.\" This indicates that there were 26 episodes in Adventure Time season 1.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] explicitly states, \"The season follows the adventures of Finn the Human, a human boy, and his best friend Jake, who is an anthropomorphic dog. The full season set was released on DVD on July 10, 2012.\" This indicates that there were 26 episodes in Adventure Time season 1.",
+        "answer": "26",
+        "calls": 2,
+        "tok_in": 1742,
+        "tok_out": 90,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Adventure Time season 1#11",
+        "Adventure Time: Fionna and Cake#3",
+        "Adventure Time season 1#2",
+        "Adventure Time season 1#24",
+        "Adventure Time season 1#9"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.685000000928994
+    },
+    "10": {
+      "C": {
+        "raw": "26",
+        "answer": "26",
+        "calls": 1,
+        "tok_in": 1598,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 26\nREASON: Passages [1], [3], and [7] all mention that the first season of Adventure Time consists of 26 episodes.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [3], and [7] all mention that the first season of Adventure Time consists of 26 episodes.",
+        "answer": "26",
+        "calls": 2,
+        "tok_in": 3282,
+        "tok_out": 47,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Adventure Time season 1#11",
+        "Adventure Time: Fionna and Cake#3",
+        "Adventure Time season 1#2",
+        "Adventure Time season 1#24",
+        "Adventure Time season 1#9",
+        "Adventure Time season 1#18",
+        "Adventure Time season 1#19",
+        "Adventure Time season 1#22",
+        "Adventure Time season 1#13",
+        "Adventure Time season 1#14"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.179699998669093
+    }
+  },
+  "A": {
+    "raw": "10",
+    "answer": "10",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "8",
+    "answer": "8",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "f6aa054937239c695c31aa5ee2609b0d51eebc4a942998a0fa941a0666124ba2",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 67348500
+    },
+    {
+      "prompt_sha256": "d850b159f18ef76bbdcbc8de106ec5abfd29ada774053d02ea0f37571a9cd8b9",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 2,
+      "total_duration_ns": 52247700
+    },
+    {
+      "prompt_sha256": "b75dd01c8c99523afcc2b7710caced445a735ed3d6b63cc479014fe04b3bea6c",
+      "done_reason": "stop",
+      "tok_in": 542,
+      "tok_out": 3,
+      "total_duration_ns": 186676400
+    },
+    {
+      "prompt_sha256": "1e900fa8f8dd9b31ba36bebc0c1b88fab824c0a5ddd16c473af4ea3e7e811a57",
+      "done_reason": "stop",
+      "tok_in": 628,
+      "tok_out": 50,
+      "total_duration_ns": 802120600
+    },
+    {
+      "prompt_sha256": "5fd9aab1fd0da70fe33ab4388295ca69ce1f02b828d093149df5f09872ce85c1",
+      "done_reason": "stop",
+      "tok_in": 828,
+      "tok_out": 3,
+      "total_duration_ns": 274445100
+    },
+    {
+      "prompt_sha256": "55a0fdeb7e771d17d97c57b6db89760b7da993c89389df88c700a53e8616d680",
+      "done_reason": "stop",
+      "tok_in": 914,
+      "tok_out": 87,
+      "total_duration_ns": 1357809600
+    },
+    {
+      "prompt_sha256": "1419879a9612b44adccff5812bc3e7495343c3b54ae2341a5879ae437cb72932",
+      "done_reason": "stop",
+      "tok_in": 1598,
+      "tok_out": 3,
+      "total_duration_ns": 584899400
+    },
+    {
+      "prompt_sha256": "5ec57205b81b10e54af6bb70f60b21190d7e43320d514040677ad4191cb8bba3",
+      "done_reason": "stop",
+      "tok_in": 1684,
+      "tok_out": 44,
+      "total_duration_ns": 1121594100
+    }
+  ]
+}

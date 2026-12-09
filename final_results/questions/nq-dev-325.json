@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-325",
+  "question": "who is edmund on days of our lives",
+  "answers": [
+    "Adam Caine"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Edmund Phineas Crumb",
+        "answer": "Edmund Phineas Crumb",
+        "calls": 1,
+        "tok_in": 440,
+        "tok_out": 8,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Edmund Phineas Crumb\nREASON: Passage [1] directly states \"Edmund Phineas Crumb, played by Adam Caine from January 8, 1998, to May 8, 1998, and again on September 27, 2023 through October 4, 2023.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] directly states \"Edmund Phineas Crumb, played by Adam Caine from January 8, 1998, to May 8, 1998, and again on September 27, 2023 through October 4, 2023.\"",
+        "answer": "Edmund Phineas Crumb",
+        "calls": 2,
+        "tok_in": 969,
+        "tok_out": 93,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of Days of Our Lives characters introduced in the 1990s#45",
+        "List of Days of Our Lives characters introduced in the 1990s#46",
+        "List of previous Days of Our Lives cast members#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 18.46759999898495
+    },
+    "5": {
+      "C": {
+        "raw": "Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of",
+        "answer": "Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of",
+        "calls": 1,
+        "tok_in": 753,
+        "tok_out": 32,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Edmund Crumb\nREASON: The passages support that Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of Our Lives.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages support that Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of Our Lives.",
+        "answer": "Edmund Crumb, played by Adam Caine and later by John Callahan, was a character introduced in the 1990s on Days of",
+        "calls": 2,
+        "tok_in": 1620,
+        "tok_out": 86,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "List of Days of Our Lives characters introduced in the 1990s#45",
+        "List of Days of Our Lives characters introduced in the 1990s#46",
+        "List of previous Days of Our Lives cast members#0",
+        "List of Days of Our Lives characters introduced in the 1990s#47",
+        "John Callahan (actor)#1"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 17.77370000127121
+    },
+    "10": {
+      "C": {
+        "raw": "Edmund Phineas Crumb is a character played by Adam Caine and also later by Jason Brooks.",
+        "answer": "Edmund Phineas Crumb is a character played by Adam Caine and also later by Jason Brooks",
+        "calls": 1,
+        "tok_in": 1613,
+        "tok_out": 23,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Edmund Phineas Crumb\nREASON: Passages [1] and [6] both mention that Edmund Phineas Crumb is a character played by Adam Caine, with additional information about his role in the show.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1] and [6] both mention that Edmund Phineas Crumb is a character played by Adam Caine, with additional information about his role in the show.",
+        "answer": "Edmund Phineas Crumb is a character played by Adam Caine and also later by Jason Brooks",
+        "calls": 2,
+        "tok_in": 3329,
+        "tok_out": 79,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "List of Days of Our Lives characters introduced in the 1990s#45",
+        "List of Days of Our Lives characters introduced in the 1990s#46",
+        "List of previous Days of Our Lives cast members#0",
+        "List of Days of Our Lives characters introduced in the 1990s#47",
+        "John Callahan (actor)#1",
+        "List of Days of Our Lives characters introduced in the 1990s#1",
+        "List of Days of Our Lives characters introduced in the 1990s#20",
+        "List of Days of Our Lives characters introduced in the 1990s#31",
+        "List of Days of Our Lives characters introduced in the 1990s#0",
+        "List of Days of Our Lives characters introduced in the 1990s#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 18.02979999774834
+    }
+  },
+  "A": {
+    "raw": "Ed Millic",
+    "answer": "Ed Millic",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "619a1564efcacf537054f473dfc052e0f381f3866544e2b91c705d0ecd8c8233",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 79374300
+    },
+    {
+      "prompt_sha256": "cb1179e257eab9f8f3f94769dead3b5779a58b2942562e01754a87b946a249ca",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 85190200
+    },
+    {
+      "prompt_sha256": "a96d83037bb8947a35dce9dec64245b02ff9b812f8ddc39fd31d0e32f6aa5080",
+      "done_reason": "stop",
+      "tok_in": 440,
+      "tok_out": 8,
+      "total_duration_ns": 208530200
+    },
+    {
+      "prompt_sha256": "0141b4cd597657b5c82260408d7e796aee44707d09d46df3d5d8ee2ef5438621",
+      "done_reason": "stop",
+      "tok_in": 529,
+      "tok_out": 85,
+      "total_duration_ns": 1152986300
+    },
+    {
+      "prompt_sha256": "bd34f7d996153712c0ea31329b9a1062599166e6ebab3f0a2010e916d3751f08",
+      "done_reason": "length",
+      "tok_in": 753,
+      "tok_out": 32,
+      "total_duration_ns": 595426700
+    },
+    {
+      "prompt_sha256": "282bd65f1056c30c4e97eeeab6788b291d443edc4f1383607935cb7338b18372",
+      "done_reason": "stop",
+      "tok_in": 867,
+      "tok_out": 54,
+      "total_duration_ns": 882208200
+    },
+    {
+      "prompt_sha256": "f2e5da81e752cbf2e500e9d1784dcfb409b19489244990605d29e0346fa3f341",
+      "done_reason": "stop",
+      "tok_in": 1613,
+      "tok_out": 23,
+      "total_duration_ns": 800433700
+    },
+    {
+      "prompt_sha256": "99c4a100c418be981f60a5dc238635d73430f396d4cddf00beeeaacbd810b939",
+      "done_reason": "stop",
+      "tok_in": 1716,
+      "tok_out": 56,
+      "total_duration_ns": 1274894300
+    }
+  ]
+}

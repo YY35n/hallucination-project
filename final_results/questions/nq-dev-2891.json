@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2891",
+  "question": "when did the eagles last play in a superbowl",
+  "answers": [
+    "2017 season"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 591,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about when the Eagles last played in a Super Bowl or any details about their recent Super Bowls.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the Eagles last played in a Super Bowl or any details about their recent Super Bowls.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1269,
+        "tok_out": 50,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Tom Brady#99",
+        "Oregon#32",
+        "Julius Caesar (play)#37"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.752799998765113
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 935,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when the Eagles last played in a Super Bowl or any relevant details. Passage [1] discusses Tom Brady and the Patriots' appearance in Super Bowl LII, but it does not mention the Eagles' history with Super Bowls. Passages [2], [3], and [4] are unrelated to the question asked.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the Eagles last played in a Super Bowl or any relevant details. Passage [1] discusses Tom Brady and the Patriots' appearance in Super Bowl LII, but it does not mention the Eagles' history with Super Bowls. Passages [2], [3], and [4] are unrelated to the question asked.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1957,
+        "tok_out": 92,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Tom Brady#99",
+        "Oregon#32",
+        "Julius Caesar (play)#37",
+        "Super Bowl XLVII#31",
+        "European Cup and UEFA Champions League records and statistics#26"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.534500002715504
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1696,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 1998\nREASON: Passages [4] and [6] mention that the Dallas Cowboys, Detroit Lions, Minnesota Vikings, and Washington Commanders (as the Washington Redskins) are the only NFC teams not to have played in a Super Bowl since 1998.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [4] and [6] mention that the Dallas Cowboys, Detroit Lions, Minnesota Vikings, and Washington Commanders (as the Washington Redskins) are the only NFC teams not to have played in a Super Bowl since 1998.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3479,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Tom Brady#99",
+        "Oregon#32",
+        "Julius Caesar (play)#37",
+        "Super Bowl XLVII#31",
+        "European Cup and UEFA Champions League records and statistics#26",
+        "Super Bowl XLVII#50",
+        "Bette Midler#38",
+        "Leo the Lion (MGM)#19",
+        "Rugby union#53",
+        "Tom Brady#38"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 20.569600001181243
+    }
+  },
+  "A": {
+    "raw": "2018",
+    "answer": "2018",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "91508c2c42f68284d84d86ed1f5af14925bd38fb1b8c1be913ef78b2192f476f",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 5,
+      "total_duration_ns": 118805200
+    },
+    {
+      "prompt_sha256": "2c8713925afc3e8aa523a3fbf73cb551d90608d9f137cf005f6dd7ca14dcee8b",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 119708700
+    },
+    {
+      "prompt_sha256": "9363b1571dd89897533bfdbfcecfce12bc64e286184076359747452839966066",
+      "done_reason": "stop",
+      "tok_in": 591,
+      "tok_out": 5,
+      "total_duration_ns": 276443400
+    },
+    {
+      "prompt_sha256": "d78a7190251c98ad735578f07e6a47202c63c2e001a56039d8124a6ed84289b7",
+      "done_reason": "stop",
+      "tok_in": 678,
+      "tok_out": 45,
+      "total_duration_ns": 1007310400
+    },
+    {
+      "prompt_sha256": "06e74fea9f39e9d3d269921515ffcf993665a8891586eb9ba6501c162317dcdd",
+      "done_reason": "stop",
+      "tok_in": 935,
+      "tok_out": 5,
+      "total_duration_ns": 377185900
+    },
+    {
+      "prompt_sha256": "37603f1eb8f37cdd40024e85ed1646bf5ca344822454c8efb4043867814d2b52",
+      "done_reason": "stop",
+      "tok_in": 1022,
+      "tok_out": 87,
+      "total_duration_ns": 1855364000
+    },
+    {
+      "prompt_sha256": "b546247c1e8d803636b8c55ee43d8d72a7f58c0dcf7b1edba0dd8eea1438dce6",
+      "done_reason": "stop",
+      "tok_in": 1696,
+      "tok_out": 5,
+      "total_duration_ns": 684482300
+    },
+    {
+      "prompt_sha256": "4b22719ce0834d7a7e80b4570e74debdc9382b592dc33db5034ba0a0eb9364c0",
+      "done_reason": "stop",
+      "tok_in": 1783,
+      "tok_out": 70,
+      "total_duration_ns": 1836461800
+    }
+  ]
+}

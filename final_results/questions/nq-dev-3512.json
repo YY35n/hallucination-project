@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-3512",
+  "question": "who validated the civil rights movement by proclaiming we shall overcome",
+  "answers": [
+    "President Lyndon Johnson",
+    "Guy Carawan",
+    "Lucille Simmons"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 500,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Martin Luther King Jr.\nREASON: The passages mention that Martin Luther King Jr. delivered the \"I Have a Dream\" speech during the Civil Rights Movement, validating it by proclaiming \"we shall overcome.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Martin Luther King Jr. delivered the \"I Have a Dream\" speech during the Civil Rights Movement, validating it by proclaiming \"we shall overcome.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1087,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "United States Declaration of Independence#106",
+        "History of human rights#33",
+        "Income inequality in the United States#71"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 34.04739999677986
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 769,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not validate or mention any individual who proclaimed \"we shall overcome\" in connection with the civil rights movement. Instead, they discuss various aspects of human rights and the Civil Rights Movement itself.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not validate or mention any individual who proclaimed \"we shall overcome\" in connection with the civil rights movement. Instead, they discuss various aspects of human rights and the Civil Rights Movement itself.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1625,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "United States Declaration of Independence#106",
+        "History of human rights#33",
+        "Income inequality in the United States#71",
+        "Elvis Presley#152",
+        "History of human rights#31"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.750600003259024
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1479,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Martin Luther King Jr.\nREASON: The passages mention that Martin Luther King Jr. delivered his famous \"I Have a Dream\" speech in 1963, validating the civil rights movement by proclaiming \"we shall overcome.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Martin Luther King Jr. delivered his famous \"I Have a Dream\" speech in 1963, validating the civil rights movement by proclaiming \"we shall overcome.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3045,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "United States Declaration of Independence#106",
+        "History of human rights#33",
+        "Income inequality in the United States#71",
+        "Elvis Presley#152",
+        "History of human rights#31",
+        "United States Declaration of Independence#99",
+        "United States Declaration of Independence#52",
+        "The Boy Who Played the Harp#12",
+        "1949 Israeli Constituent Assembly election#1",
+        "History of human rights#45"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 32.56300000066403
+    }
+  },
+  "A": {
+    "raw": "Martin Luther King Jr.",
+    "answer": "Martin Luther King Jr",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Martin Luther King Jr.",
+    "answer": "Martin Luther King Jr",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "c70a29d0ff5fc8f4d4198474c53dd46ad24c48ffcd4bd4d552f1c61f3bc06538",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 6,
+      "total_duration_ns": 103122700
+    },
+    {
+      "prompt_sha256": "09c5a84669bd1600a4459d331160fe6fd092b509491e25adb456a0630e09c730",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 6,
+      "total_duration_ns": 97978600
+    },
+    {
+      "prompt_sha256": "c42e621fb55294bea2b37fff441c6612b09ee4e1a10560f759603e89f20c85fa",
+      "done_reason": "stop",
+      "tok_in": 500,
+      "tok_out": 5,
+      "total_duration_ns": 200004800
+    },
+    {
+      "prompt_sha256": "8f74ea9af414afe79cfcd309d5ba53c9a28058867ee0108f3e5c18130657a3a8",
+      "done_reason": "stop",
+      "tok_in": 587,
+      "tok_out": 52,
+      "total_duration_ns": 836047700
+    },
+    {
+      "prompt_sha256": "8512979d59f7ee8b818b5f644ca4a7bac2beb7e5dba6b93678d5f612c8fd8d6e",
+      "done_reason": "stop",
+      "tok_in": 769,
+      "tok_out": 5,
+      "total_duration_ns": 269493400
+    },
+    {
+      "prompt_sha256": "310c490f18ba0507fd94712290270f2770e28163c74db7883be2241970d26f44",
+      "done_reason": "stop",
+      "tok_in": 856,
+      "tok_out": 58,
+      "total_duration_ns": 972651600
+    },
+    {
+      "prompt_sha256": "04040af280c8eb4cfab0c7e91906c1b819e2c02d2bf635a4dd3146e2963fcb00",
+      "done_reason": "stop",
+      "tok_in": 1479,
+      "tok_out": 5,
+      "total_duration_ns": 551330300
+    },
+    {
+      "prompt_sha256": "1ef64281e59e32bd636b25efe10852d21953d6b620116c793fc2793259dd92ee",
+      "done_reason": "stop",
+      "tok_in": 1566,
+      "tok_out": 57,
+      "total_duration_ns": 1214304400
+    }
+  ]
+}

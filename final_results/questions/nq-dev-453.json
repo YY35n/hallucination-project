@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-453",
+  "question": "where is the left anterior descending artery located",
+  "answers": [
+    "the left coronary artery"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "within the interventricular groove",
+        "answer": "within the interventricular groove",
+        "calls": 1,
+        "tok_in": 492,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: within the interventricular groove\nREASON: Passage [1] explicitly states \"The LAD travels within the interventricular groove.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"The LAD travels within the interventricular groove.\"",
+        "answer": "within the interventricular groove",
+        "calls": 2,
+        "tok_in": 1073,
+        "tok_out": 44,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#17",
+        "Heart#24",
+        "Heart#23"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.592899998329813
+    },
+    "5": {
+      "C": {
+        "raw": "In a groove at the front.",
+        "answer": "In a groove at the front",
+        "calls": 1,
+        "tok_in": 770,
+        "tok_out": 8,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: In a groove at the front\nREASON: Passage [2] states \"The left anterior descending artery runs in a groove at the front.\" This directly supports the draft answer.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] states \"The left anterior descending artery runs in a groove at the front.\" This directly supports the draft answer.",
+        "answer": "In a groove at the front",
+        "calls": 2,
+        "tok_in": 1629,
+        "tok_out": 53,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#17",
+        "Heart#24",
+        "Heart#23",
+        "Heart#25",
+        "Femoral artery#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.74469999995199
+    },
+    "10": {
+      "C": {
+        "raw": "The left anterior descending artery runs in a groove at the front.",
+        "answer": "The left anterior descending artery runs in a groove at the front",
+        "calls": 1,
+        "tok_in": 1490,
+        "tok_out": 14,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: runs in a groove at the front\nREASON: Passage [1] states \"The LAD travels within the interventricular groove and gives of diagonal and septal branches.\" This directly supports the draft answer that the left anterior descending artery runs in a groove at the front.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states \"The LAD travels within the interventricular groove and gives of diagonal and septal branches.\" This directly supports the draft answer that the left anterior descending artery runs in a groove at the front.",
+        "answer": "The left anterior descending artery runs in a groove at the front",
+        "calls": 2,
+        "tok_in": 3075,
+        "tok_out": 79,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#17",
+        "Heart#24",
+        "Heart#23",
+        "Heart#25",
+        "Femoral artery#2",
+        "Aorta#13",
+        "Anatomy of the human heart#18",
+        "Anatomy of the human heart#11",
+        "Aorta#5",
+        "Aorta#3"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 21.936000001005596
+    }
+  },
+  "A": {
+    "raw": "In the left ventricle.",
+    "answer": "In the left ventricle",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 8,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "It runs along the left border of the heart.",
+    "answer": "It runs along the left border of the heart",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 11,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e65a6c4751ad2a6f75e5d9426c29329aa8cc0db6e49a4ce13b477f4ce7d81894",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 8,
+      "total_duration_ns": 145824100
+    },
+    {
+      "prompt_sha256": "2740b3946e648ed4fe9bd19ea7664512b0bbf6b8e3be1d32d0c02619074ec4eb",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 11,
+      "total_duration_ns": 160500800
+    },
+    {
+      "prompt_sha256": "eaeeacc097a5c7fd358729e84b8d7eae253e257696a3ac597e4693519fa04c97",
+      "done_reason": "stop",
+      "tok_in": 492,
+      "tok_out": 7,
+      "total_duration_ns": 221379100
+    },
+    {
+      "prompt_sha256": "a1119f8a4e3e3f0ab2a225fb040a2075011e95c41b72bc7f9be98c9b647c366a",
+      "done_reason": "stop",
+      "tok_in": 581,
+      "tok_out": 37,
+      "total_duration_ns": 639988900
+    },
+    {
+      "prompt_sha256": "f73fff6003e9d255f63bea0dc7c3b35d7f2388be93566de711d9ab99eb06ef4f",
+      "done_reason": "stop",
+      "tok_in": 770,
+      "tok_out": 8,
+      "total_duration_ns": 324725800
+    },
+    {
+      "prompt_sha256": "6240a7ffc873cff568a6c251aa4f775b7a2e4e386ebd18733e8283d3faa8f36a",
+      "done_reason": "stop",
+      "tok_in": 859,
+      "tok_out": 45,
+      "total_duration_ns": 819307300
+    },
+    {
+      "prompt_sha256": "4c2297a034f99ebb0ba703646b528dd9575af977435014aea14a4c95c7c980e8",
+      "done_reason": "stop",
+      "tok_in": 1490,
+      "tok_out": 14,
+      "total_duration_ns": 638220200
+    },
+    {
+      "prompt_sha256": "6a3cfb86747b7f974563a598d0d44021ae38d0fdc0bd730ca1e702cdd769b317",
+      "done_reason": "stop",
+      "tok_in": 1585,
+      "tok_out": 65,
+      "total_duration_ns": 1322334900
+    }
+  ]
+}

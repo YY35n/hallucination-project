@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1978",
+  "question": "where is the eagle creek fire located in oregon",
+  "answers": [
+    "Cascade Locks",
+    "Columbia River Gorge"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 537,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Astoria\nREASON: The Eagle Creek Fire is not mentioned as occurring in Oregon, but rather its effects are described. Passage [1] mentions the fire affecting the Columbia River Gorge and nearby areas, but does not specify a location within Oregon for the fire itself.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The Eagle Creek Fire is not mentioned as occurring in Oregon, but rather its effects are described. Passage [1] mentions the fire affecting the Columbia River Gorge and nearby areas, but does not specify a location within Oregon for the fire itself.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1161,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Historic Columbia River Highway#25",
+        "Oregon#60",
+        "Oregon#57"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.36449999670731
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 835,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Eagle Creek Fire\nREASON: The passages do not provide any information about the location of the Eagle Creek Fire in Oregon. Instead, they discuss various topics related to Oregon such as transportation and technology industries.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the location of the Eagle Creek Fire in Oregon. Instead, they discuss various topics related to Oregon such as transportation and technology industries.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1757,
+        "tok_out": 56,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Historic Columbia River Highway#25",
+        "Oregon#60",
+        "Oregon#57",
+        "Historic Columbia River Highway#22",
+        "Oregon#61"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.115899999334943
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1648,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Eagle Creek Fire\nREASON: The passages do not provide any specific location for the Eagle Creek Fire, instead discussing its impact on the Columbia River Highway and other related events in Oregon.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any specific location for the Eagle Creek Fire, instead discussing its impact on the Columbia River Highway and other related events in Oregon.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3383,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Historic Columbia River Highway#25",
+        "Oregon#60",
+        "Oregon#57",
+        "Historic Columbia River Highway#22",
+        "Oregon#61",
+        "Oregon#90",
+        "Brooklyn#18",
+        "Oregon#9",
+        "Oregon#42",
+        "Oregon#59"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.359099999448517
+    }
+  },
+  "A": {
+    "raw": "Eagle Creek Fire is located in Clackamas County, Oregon.",
+    "answer": "Eagle Creek Fire is located in Clackamas County, Oregon",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 15,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "68589c5094c1837a7c8e617430dd48b8b42c39418033120ca5ca3df03658137e",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 15,
+      "total_duration_ns": 203706900
+    },
+    {
+      "prompt_sha256": "e47711e0d18e38a8d484ab187b0b1c1623830692b9c347cec7108d0ddbefb29b",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 85472400
+    },
+    {
+      "prompt_sha256": "5c3ac5a3d9ddb1f047cb38e4b4261a9ff202b2fc1a6b44460bb9e53da2c3c65d",
+      "done_reason": "stop",
+      "tok_in": 537,
+      "tok_out": 5,
+      "total_duration_ns": 213595500
+    },
+    {
+      "prompt_sha256": "86ae9711af39535e118e945553e7a38aaee8cac827c2a0a34af8d1dcd8c02a58",
+      "done_reason": "stop",
+      "tok_in": 624,
+      "tok_out": 65,
+      "total_duration_ns": 1004404300
+    },
+    {
+      "prompt_sha256": "955dc22e888024a2f4e85423bc04e895da7127f20dcc97bd56423f66dd189e09",
+      "done_reason": "stop",
+      "tok_in": 835,
+      "tok_out": 5,
+      "total_duration_ns": 310861600
+    },
+    {
+      "prompt_sha256": "066e912c21bf2273a883242e546cb38d5d532c2650c3c6df4ca3a1cac6ebbd50",
+      "done_reason": "stop",
+      "tok_in": 922,
+      "tok_out": 51,
+      "total_duration_ns": 898933600
+    },
+    {
+      "prompt_sha256": "f78ffe3c03847c297925530b0d291b22e06b5c2fc99c147fa80eaad9198f2efb",
+      "done_reason": "stop",
+      "tok_in": 1648,
+      "tok_out": 5,
+      "total_duration_ns": 588677100
+    },
+    {
+      "prompt_sha256": "372411beb3a7d67d9ace57a646e9e44bd8cca80aeb1dc69e1c5c02fc7864ead9",
+      "done_reason": "stop",
+      "tok_in": 1735,
+      "tok_out": 47,
+      "total_duration_ns": 1143026300
+    }
+  ]
+}

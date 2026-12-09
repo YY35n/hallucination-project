@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1041",
+  "question": "the lowest temperature at which a lubricant will flow is called the",
+  "answers": [
+    "pour point"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 538,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: lower flammable limit (LFL)\nREASON: The passages do not mention anything about the lowest temperature at which a lubricant will flow, nor do they define or describe such a term. Instead, they discuss other properties and applications of lubricants like graphite and polyphenyl ether.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention anything about the lowest temperature at which a lubricant will flow, nor do they define or describe such a term. Instead, they discuss other properties and applications of lubricants like graphite and polyphenyl ether.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1163,
+        "tok_out": 73,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Graphite#12",
+        "Polyphenyl ether#17",
+        "Glossary of firefighting#9"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.1608000008855
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 841,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: lower flammable limit (LFL)\nREASON: The passages do not mention anything about the lowest temperature at which a lubricant will flow, instead they discuss other firefighting terms and properties of different materials.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention anything about the lowest temperature at which a lubricant will flow, instead they discuss other firefighting terms and properties of different materials.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1769,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Graphite#12",
+        "Polyphenyl ether#17",
+        "Glossary of firefighting#9",
+        "Glossary of firefighting#48",
+        "New South Wales#39"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 37.6905999983137
+    },
+    "10": {
+      "C": {
+        "raw": "lower flammable limit (LFL)",
+        "answer": "lower flammable limit (LFL)",
+        "calls": 1,
+        "tok_in": 1616,
+        "tok_out": 9,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: spontaneous ignition temperature (SIT)\nREASON: The passages do not mention or define the \"lower flammable limit\" (LFL) as a term related to lubricants' flow properties. Instead, they discuss other terms like relative humidity and wet-bulb globe temperature, which are unrelated to the lowest temperature at which a lubricant will flow.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention or define the \"lower flammable limit\" (LFL) as a term related to lubricants' flow properties. Instead, they discuss other terms like relative humidity and wet-bulb globe temperature, which are unrelated to the lowest temperature at which a lubricant will flow.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3322,
+        "tok_out": 90,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Graphite#12",
+        "Polyphenyl ether#17",
+        "Glossary of firefighting#9",
+        "Glossary of firefighting#48",
+        "New South Wales#39",
+        "Glossary of meteorology#236",
+        "Graphite#29",
+        "Antarctica#23",
+        "Polytetrafluoroethylene#20",
+        "Hawaii hotspot#30"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.2241999997932
+    }
+  },
+  "A": {
+    "raw": "Pour point",
+    "answer": "Pour point",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Pour point",
+    "answer": "Pour point",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "5740124a4e837d34348b5a7e9d097cce25d398c294f069db82effe2d8d1c8fb9",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 3,
+      "total_duration_ns": 70876800
+    },
+    {
+      "prompt_sha256": "a403a74b5f71d30c92db2c3a708feb88abaa1d9c2fbd2f5fae517ed205246889",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 3,
+      "total_duration_ns": 69873300
+    },
+    {
+      "prompt_sha256": "977236a9a608b7731c9534ee79cb2a6a78289e322a8f4dfc71bc6cbcc0a68e51",
+      "done_reason": "stop",
+      "tok_in": 538,
+      "tok_out": 5,
+      "total_duration_ns": 216845600
+    },
+    {
+      "prompt_sha256": "6cec0747aa37e524b3adf8c0cb10d4af8712f48c7bd9d862857245d8af0f311d",
+      "done_reason": "stop",
+      "tok_in": 625,
+      "tok_out": 68,
+      "total_duration_ns": 1029296700
+    },
+    {
+      "prompt_sha256": "07e3eae627b481f4baffdf2af3a089cbf310ace5fa91eb6b7c4c87e1c09db2da",
+      "done_reason": "stop",
+      "tok_in": 841,
+      "tok_out": 5,
+      "total_duration_ns": 305496200
+    },
+    {
+      "prompt_sha256": "245579c8dab8e918cebb96accf8669ac46f0e7c2b0827a78bdd69d5c61924e1d",
+      "done_reason": "stop",
+      "tok_in": 928,
+      "tok_out": 52,
+      "total_duration_ns": 961565400
+    },
+    {
+      "prompt_sha256": "c11911fbd1b7019b3d967b9d33fecc62d65e12253c0d8fe92e66b391e2302eda",
+      "done_reason": "stop",
+      "tok_in": 1616,
+      "tok_out": 9,
+      "total_duration_ns": 644620100
+    },
+    {
+      "prompt_sha256": "7a761e622b46ff457ccac1d17e83fe7f48e050ad744811c5f9e02fe741fab729",
+      "done_reason": "stop",
+      "tok_in": 1706,
+      "tok_out": 81,
+      "total_duration_ns": 1611617900
+    }
+  ]
+}

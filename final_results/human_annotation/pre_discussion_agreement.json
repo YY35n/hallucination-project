@@ -1,0 +1,74 @@
+{
+  "unit": "One Blind ID per paired model response, unweighted",
+  "stage": "Before discussion. Each matrix has rater 1 on rows and rater 2 on columns.",
+  "correctness": {
+    "labels": [
+      "correct",
+      "incorrect",
+      "abstain"
+    ],
+    "n": 400,
+    "agree": 400,
+    "disagree": 0,
+    "po": 1.0,
+    "pe": 0.3898625,
+    "kappa": 1.0,
+    "matrix": [
+      [
+        63,
+        0,
+        0
+      ],
+      [
+        0,
+        140,
+        0
+      ],
+      [
+        0,
+        0,
+        197
+      ]
+    ]
+  },
+  "evidence": {
+    "labels": [
+      "supported",
+      "contradicted",
+      "insufficient",
+      "no_claim"
+    ],
+    "n": 400,
+    "agree": 396,
+    "disagree": 4,
+    "po": 0.99,
+    "pe": 0.34245,
+    "kappa": 0.9847920310242567,
+    "matrix": [
+      [
+        69,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        32,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        98,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        197
+      ]
+    ]
+  }
+}

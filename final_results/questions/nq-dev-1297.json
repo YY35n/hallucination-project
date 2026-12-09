@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1297",
+  "question": "the complete collection of dna and genes is called",
+  "answers": [
+    "genome",
+    "chromosome"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "genome",
+        "answer": "genome",
+        "calls": 1,
+        "tok_in": 510,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: genome\nREASON: Passage [3] mentions \"The set of chromosomes in a cell makes up its genome\", which directly supports the draft answer that the complete collection of DNA and genes is called a genome.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] mentions \"The set of chromosomes in a cell makes up its genome\", which directly supports the draft answer that the complete collection of DNA and genes is called a genome.",
+        "answer": "genome",
+        "calls": 2,
+        "tok_in": 1104,
+        "tok_out": 53,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "DNA microarray#0",
+        "DNA#41",
+        "DNA repair#67"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.843200000555953
+    },
+    "5": {
+      "C": {
+        "raw": "genome",
+        "answer": "genome",
+        "calls": 1,
+        "tok_in": 801,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: genome\nREASON: Passage [4] states, \"The functional genetic information in a genome is located in genes, regulatory sequences, origins of replication, centromeres, telomeres, and segments required for the three-dimensional structure of chromatin.\" This directly supports that the complete collection of DNA and genes is called a genome.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] states, \"The functional genetic information in a genome is located in genes, regulatory sequences, origins of replication, centromeres, telomeres, and segments required for the three-dimensional structure of chromatin.\" This directly supports that the complete collection of DNA and genes is called a genome.",
+        "answer": "genome",
+        "calls": 2,
+        "tok_in": 1686,
+        "tok_out": 78,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "DNA microarray#0",
+        "DNA#41",
+        "DNA repair#67",
+        "DNA#43",
+        "DNA repair#76"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.740300000004936
+    },
+    "10": {
+      "C": {
+        "raw": "genome",
+        "answer": "genome",
+        "calls": 1,
+        "tok_in": 1483,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: genome\nREASON: Passage [7] states, \"Eukaryotic organisms (animals, plants, fungi and protists) store most of their DNA inside the cell nucleus as nuclear DNA, and some in the mitochondria as mitochondrial DNA. The complete collection of DNA and genes is called a genome.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [7] states, \"Eukaryotic organisms (animals, plants, fungi and protists) store most of their DNA inside the cell nucleus as nuclear DNA, and some in the mitochondria as mitochondrial DNA. The complete collection of DNA and genes is called a genome.\"",
+        "answer": "genome",
+        "calls": 2,
+        "tok_in": 3050,
+        "tok_out": 73,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "DNA microarray#0",
+        "DNA#41",
+        "DNA repair#67",
+        "DNA#43",
+        "DNA repair#76",
+        "DNA#35",
+        "DNA#3",
+        "DNA repair#77",
+        "DNA#62",
+        "DNA#56"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 21.462599997903453
+    }
+  },
+  "A": {
+    "raw": "Genome",
+    "answer": "Genome",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Genome",
+    "answer": "Genome",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "dc9aedf8db4e530610402525ad18f34b5b6f941327f91174f782906dee63841c",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 92619800
+    },
+    {
+      "prompt_sha256": "78facc293d2521cfe4af68f3dd8634fd30e7216d06c3db8186d81b98eaf8b944",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 3,
+      "total_duration_ns": 93316600
+    },
+    {
+      "prompt_sha256": "2b5671b6b8b23013cef43ea6d8f94e2cec9d2dbf2123c4ef1c0aa1cba33e02bd",
+      "done_reason": "stop",
+      "tok_in": 510,
+      "tok_out": 2,
+      "total_duration_ns": 167440200
+    },
+    {
+      "prompt_sha256": "7bed62f38b9fd0a127d5ebfa56ec5ed4949e637bfe9918e3c709bd93201f1938",
+      "done_reason": "stop",
+      "tok_in": 594,
+      "tok_out": 51,
+      "total_duration_ns": 1151542100
+    },
+    {
+      "prompt_sha256": "1d3385ea7a81e95f30842ae5b0578ec2bb5f6c012fc551156b71a839abe2725c",
+      "done_reason": "stop",
+      "tok_in": 801,
+      "tok_out": 2,
+      "total_duration_ns": 271858700
+    },
+    {
+      "prompt_sha256": "433f618a87f13ff9aaeef8f119cbba88ed67f12b239af90d151b7729b71024e6",
+      "done_reason": "stop",
+      "tok_in": 885,
+      "tok_out": 76,
+      "total_duration_ns": 1684886400
+    },
+    {
+      "prompt_sha256": "89f22fc5d6162b6d67c9d61cdca961cd7c9ce5b4644b758f3b47b3727cc80e60",
+      "done_reason": "stop",
+      "tok_in": 1483,
+      "tok_out": 2,
+      "total_duration_ns": 512368800
+    },
+    {
+      "prompt_sha256": "afb0f5334fd2aeb35c8d3a9adb100c765565fde6b0c49149dcd722016c9ece24",
+      "done_reason": "stop",
+      "tok_in": 1567,
+      "tok_out": 71,
+      "total_duration_ns": 1901856100
+    }
+  ]
+}

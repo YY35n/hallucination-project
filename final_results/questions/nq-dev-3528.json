@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3528",
+  "question": "south african tree with thorns on the trunk",
+  "answers": [
+    "silk floss tree"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Erythrina lysistemon",
+        "answer": "Erythrina lysistemon",
+        "calls": 1,
+        "tok_in": 605,
+        "tok_out": 8,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Erythrina lysistemon\nREASON: Passage [1] directly mentions Erythrina lysistemon as a South African tree with thorns on the trunk, including its common names and description.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] directly mentions Erythrina lysistemon as a South African tree with thorns on the trunk, including its common names and description.",
+        "answer": "Erythrina lysistemon",
+        "calls": 2,
+        "tok_in": 1300,
+        "tok_out": 60,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Erythrina lysistemon#0",
+        "Vachellia nilotica#2",
+        "Criticism of the Quran#88"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.799899998266483
+    },
+    "5": {
+      "C": {
+        "raw": "Erythrina lysistemon",
+        "answer": "Erythrina lysistemon",
+        "calls": 1,
+        "tok_in": 917,
+        "tok_out": 8,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Erythrina lysistemon\nREASON: Passage [1] explicitly states that Erythrina lysistemon has hooked prickles scattered on the trunk and branches, which matches the description in the question.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that Erythrina lysistemon has hooked prickles scattered on the trunk and branches, which matches the description in the question.",
+        "answer": "Erythrina lysistemon",
+        "calls": 2,
+        "tok_in": 1924,
+        "tok_out": 61,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Erythrina lysistemon#0",
+        "Vachellia nilotica#2",
+        "Criticism of the Quran#88",
+        "Ceiba speciosa#1",
+        "Ceiba speciosa#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.7009999982547
+    },
+    "10": {
+      "C": {
+        "raw": "Vachellia nilotica",
+        "answer": "Vachellia nilotica",
+        "calls": 1,
+        "tok_in": 1693,
+        "tok_out": 8,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Vachellia nilotica\nREASON: Passage [2] states that Acacia nilotica or Vachellia nilotica does not have thorns, contradicting the need for a tree with thorns on the trunk.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [2] states that Acacia nilotica or Vachellia nilotica does not have thorns, contradicting the need for a tree with thorns on the trunk.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3476,
+        "tok_out": 68,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Erythrina lysistemon#0",
+        "Vachellia nilotica#2",
+        "Criticism of the Quran#88",
+        "Ceiba speciosa#1",
+        "Ceiba speciosa#0",
+        "Second Battle of El Alamein#27",
+        "First Battle of El Alamein#35",
+        "Vachellia nilotica#3",
+        "Africa#74",
+        "First Battle of El Alamein#34"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.41129999695113
+    }
+  },
+  "A": {
+    "raw": "Mimosa Schœnlandii",
+    "answer": "Mimosa Schœnlandii",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 9,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Marula",
+    "answer": "Marula",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "fb4ffa59b43699ad4086d7651c95b73c6655c46d5b22ee66bd24f1c7cc66afe3",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 9,
+      "total_duration_ns": 135392900
+    },
+    {
+      "prompt_sha256": "d2bf341296313c6bea75e3f64186b43f2fdd5410c079737ad10ca1fbb16d6f12",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 3,
+      "total_duration_ns": 62036600
+    },
+    {
+      "prompt_sha256": "692e5d83467d1c8d9e61e51ae4291e185e17e457b32fe5b8c52b52c57da5fbc8",
+      "done_reason": "stop",
+      "tok_in": 605,
+      "tok_out": 8,
+      "total_duration_ns": 284692100
+    },
+    {
+      "prompt_sha256": "a4b3f56fbfd733f6f2534c71a01887e12f24db0cb98044ac49513ebdc197a8fa",
+      "done_reason": "stop",
+      "tok_in": 695,
+      "tok_out": 52,
+      "total_duration_ns": 851431100
+    },
+    {
+      "prompt_sha256": "5314ed12bb3cd2845799004ab848af7136611eadc64678434f596370236a8e66",
+      "done_reason": "stop",
+      "tok_in": 917,
+      "tok_out": 8,
+      "total_duration_ns": 378654700
+    },
+    {
+      "prompt_sha256": "5875a7f0b421b10a4b5bd47e67ba7c5320f816dd79d884f342dfe4abd66ba0f2",
+      "done_reason": "stop",
+      "tok_in": 1007,
+      "tok_out": 53,
+      "total_duration_ns": 978457900
+    },
+    {
+      "prompt_sha256": "6f4a3fe260ce822ea9c842554d5f995209f3227a6f181a07ad9daf3e60e6d600",
+      "done_reason": "stop",
+      "tok_in": 1693,
+      "tok_out": 8,
+      "total_duration_ns": 651000400
+    },
+    {
+      "prompt_sha256": "46bb06dd412034ea7a391e6a04ff707dbb72621a7704d8789e35f6d119c1b7df",
+      "done_reason": "stop",
+      "tok_in": 1783,
+      "tok_out": 60,
+      "total_duration_ns": 1362541100
+    }
+  ]
+}

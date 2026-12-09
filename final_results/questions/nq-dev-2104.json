@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2104",
+  "question": "what is the largest magnitude earthquake that has occurred in the pacific northwest",
+  "answers": [
+    "The 1700 Cascadia earthquake"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 541,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passage does not provide a specific largest magnitude earthquake that occurred in the Pacific Northwest.\nREASON: The passages mention earthquakes in Alaska and the Aleutian Islands, as well as the 1964 Alaska earthquake with a magnitude of 9.1–9.2, but do not specifically address the largest magnitude earthquake in the Pacific Northwest region.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention earthquakes in Alaska and the Aleutian Islands, as well as the 1964 Alaska earthquake with a magnitude of 9.1–9.2, but do not specifically address the largest magnitude earthquake in the Pacific Northwest region.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1169,
+        "tok_out": 87,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Megathrust earthquake#7",
+        "Richter scale#5",
+        "1964 Alaska earthquake#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.78479999912088
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 888,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 9.5\nREASON: Passage [4] mentions that the largest earthquake measured on a seismograph was the 1960 Chilean earthquake with a magnitude of 9.5, which occurred in the Pacific Northwest region. This directly contradicts the draft answer which states \"I don't know.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [4] mentions that the largest earthquake measured on a seismograph was the 1960 Chilean earthquake with a magnitude of 9.5, which occurred in the Pacific Northwest region. This directly contradicts the draft answer which states \"I don't know.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1863,
+        "tok_out": 80,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Megathrust earthquake#7",
+        "Richter scale#5",
+        "1964 Alaska earthquake#15",
+        "Earthquake#5",
+        "2001 southern Peru earthquake#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.238000000594184
+    },
+    "10": {
+      "C": {
+        "raw": "1964 Alaska earthquake",
+        "answer": "1964 Alaska earthquake",
+        "calls": 1,
+        "tok_in": 1702,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 1964 Alaska earthquake\nREASON: Passage [1] explicitly states, \"The largest recorded earthquake in North America\" is the 1964 Alaska earthquake with a magnitude of 9.1–9.2.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states, \"The largest recorded earthquake in North America\" is the 1964 Alaska earthquake with a magnitude of 9.1–9.2.",
+        "answer": "1964 Alaska earthquake",
+        "calls": 2,
+        "tok_in": 3494,
+        "tok_out": 66,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Megathrust earthquake#7",
+        "Richter scale#5",
+        "1964 Alaska earthquake#15",
+        "Earthquake#5",
+        "2001 southern Peru earthquake#1",
+        "Megathrust earthquake#8",
+        "2001 southern Peru earthquake#0",
+        "Richter scale#6",
+        "2004 Indian Ocean earthquake and tsunami#7",
+        "Earthquake#16"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.26079999958165
+    }
+  },
+  "A": {
+    "raw": "9.2 Mw Cascadia Subduction Zone Earthquake",
+    "answer": "9.2 Mw Cascadia Subduction Zone Earthquake",
+    "calls": 1,
+    "tok_in": 64,
+    "tok_out": 13,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 81,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "3f4ece577da130f182e807eb12d9ac0cb406df862b07498f64e32f411183b69e",
+      "done_reason": "stop",
+      "tok_in": 64,
+      "tok_out": 13,
+      "total_duration_ns": 260917000
+    },
+    {
+      "prompt_sha256": "3a0b9ce1b5a5c77c7e42a26bdca176bed3b51e82b6be091cedf9c9450ca0cdc0",
+      "done_reason": "stop",
+      "tok_in": 81,
+      "tok_out": 5,
+      "total_duration_ns": 119179700
+    },
+    {
+      "prompt_sha256": "47a30dbcbdbaeda5f66f695af19f091b3aa7569b84b17ae092feb25de843e667",
+      "done_reason": "stop",
+      "tok_in": 541,
+      "tok_out": 5,
+      "total_duration_ns": 238543200
+    },
+    {
+      "prompt_sha256": "a1cea21601dd2d330bbc8382a164ffacf124ae9ab96eb7b24dae687351889291",
+      "done_reason": "stop",
+      "tok_in": 628,
+      "tok_out": 82,
+      "total_duration_ns": 1651793200
+    },
+    {
+      "prompt_sha256": "b916705edb9fcca42803a6df87e8120c5afbef7936c324c5eb199920435c65a3",
+      "done_reason": "stop",
+      "tok_in": 888,
+      "tok_out": 5,
+      "total_duration_ns": 342410100
+    },
+    {
+      "prompt_sha256": "cf3cc487edaadf954dad9e9637e84b6db39244c5a4ce21671fc584a3f8260e29",
+      "done_reason": "stop",
+      "tok_in": 975,
+      "tok_out": 75,
+      "total_duration_ns": 1662084000
+    },
+    {
+      "prompt_sha256": "da678291be358d83cf5f9b93759a50d9023665ce12f7d196746c000fc9ea3696",
+      "done_reason": "stop",
+      "tok_in": 1702,
+      "tok_out": 7,
+      "total_duration_ns": 673139000
+    },
+    {
+      "prompt_sha256": "9f236f20aeaf1272d0ee4cf314cd4a0d8fe116f204a4d6907a31743cc1528801",
+      "done_reason": "stop",
+      "tok_in": 1792,
+      "tok_out": 59,
+      "total_duration_ns": 1705842900
+    }
+  ]
+}

@@ -1,0 +1,2413 @@
+{
+  "scope": "Full main experiment: 100 questions x 4 final answers, k=5 for C/D",
+  "order": "Independent Python random.Random(seed).shuffle permutations in archive question and ABCD order",
+  "rater_order_seeds": [
+    71040001,
+    71040002
+  ],
+  "evidence_order": "Prior 25 group codes retained; remaining 75 shuffled before assigning E26 through E100",
+  "additional_evidence_group_seed": 71040000,
+  "previously_discussed_examples": "Included in full coverage. Each rater may note any prior exposure.",
+  "items": [
+    {
+      "blind_id": "T-E125B29B",
+      "qid": "nq-dev-2762",
+      "condition": "A",
+      "evidence_set": "E28"
+    },
+    {
+      "blind_id": "T-9837293C",
+      "qid": "nq-dev-2762",
+      "condition": "B",
+      "evidence_set": "E28"
+    },
+    {
+      "blind_id": "T-20F2C7C6",
+      "qid": "nq-dev-2762",
+      "condition": "C",
+      "evidence_set": "E28"
+    },
+    {
+      "blind_id": "T-4F1BE008",
+      "qid": "nq-dev-2762",
+      "condition": "D",
+      "evidence_set": "E28"
+    },
+    {
+      "blind_id": "T-056DBAF4",
+      "qid": "nq-dev-3600",
+      "condition": "A",
+      "evidence_set": "E37"
+    },
+    {
+      "blind_id": "T-6CAE65F5",
+      "qid": "nq-dev-3600",
+      "condition": "B",
+      "evidence_set": "E37"
+    },
+    {
+      "blind_id": "T-34E37B1B",
+      "qid": "nq-dev-3600",
+      "condition": "C",
+      "evidence_set": "E37"
+    },
+    {
+      "blind_id": "T-2BACE871",
+      "qid": "nq-dev-3600",
+      "condition": "D",
+      "evidence_set": "E37"
+    },
+    {
+      "blind_id": "T-67FD8E88",
+      "qid": "nq-dev-147",
+      "condition": "A",
+      "evidence_set": "E88"
+    },
+    {
+      "blind_id": "T-D4631880",
+      "qid": "nq-dev-147",
+      "condition": "B",
+      "evidence_set": "E88"
+    },
+    {
+      "blind_id": "T-D251A2A5",
+      "qid": "nq-dev-147",
+      "condition": "C",
+      "evidence_set": "E88"
+    },
+    {
+      "blind_id": "T-47E1B1AE",
+      "qid": "nq-dev-147",
+      "condition": "D",
+      "evidence_set": "E88"
+    },
+    {
+      "blind_id": "T-9D0F0235",
+      "qid": "nq-dev-845",
+      "condition": "A",
+      "evidence_set": "E10"
+    },
+    {
+      "blind_id": "T-E77ECB40",
+      "qid": "nq-dev-845",
+      "condition": "B",
+      "evidence_set": "E10"
+    },
+    {
+      "blind_id": "T-A995C94F",
+      "qid": "nq-dev-845",
+      "condition": "C",
+      "evidence_set": "E10"
+    },
+    {
+      "blind_id": "T-5C4353F8",
+      "qid": "nq-dev-845",
+      "condition": "D",
+      "evidence_set": "E10"
+    },
+    {
+      "blind_id": "T-ACDABA55",
+      "qid": "nq-dev-2628",
+      "condition": "A",
+      "evidence_set": "E78"
+    },
+    {
+      "blind_id": "T-E68CA690",
+      "qid": "nq-dev-2628",
+      "condition": "B",
+      "evidence_set": "E78"
+    },
+    {
+      "blind_id": "T-4919F7D5",
+      "qid": "nq-dev-2628",
+      "condition": "C",
+      "evidence_set": "E78"
+    },
+    {
+      "blind_id": "T-5DBAB4D3",
+      "qid": "nq-dev-2628",
+      "condition": "D",
+      "evidence_set": "E78"
+    },
+    {
+      "blind_id": "T-796B91A8",
+      "qid": "nq-dev-1736",
+      "condition": "A",
+      "evidence_set": "E05"
+    },
+    {
+      "blind_id": "T-86DC9CB8",
+      "qid": "nq-dev-1736",
+      "condition": "B",
+      "evidence_set": "E05"
+    },
+    {
+      "blind_id": "T-9BB9C599",
+      "qid": "nq-dev-1736",
+      "condition": "C",
+      "evidence_set": "E05"
+    },
+    {
+      "blind_id": "T-79BB3916",
+      "qid": "nq-dev-1736",
+      "condition": "D",
+      "evidence_set": "E05"
+    },
+    {
+      "blind_id": "T-672EA0D6",
+      "qid": "nq-dev-3482",
+      "condition": "A",
+      "evidence_set": "E90"
+    },
+    {
+      "blind_id": "T-90EFA803",
+      "qid": "nq-dev-3482",
+      "condition": "B",
+      "evidence_set": "E90"
+    },
+    {
+      "blind_id": "T-0B614A4E",
+      "qid": "nq-dev-3482",
+      "condition": "C",
+      "evidence_set": "E90"
+    },
+    {
+      "blind_id": "T-60D7E9C7",
+      "qid": "nq-dev-3482",
+      "condition": "D",
+      "evidence_set": "E90"
+    },
+    {
+      "blind_id": "T-7D74E7DA",
+      "qid": "nq-dev-2089",
+      "condition": "A",
+      "evidence_set": "E84"
+    },
+    {
+      "blind_id": "T-E6EEF11A",
+      "qid": "nq-dev-2089",
+      "condition": "B",
+      "evidence_set": "E84"
+    },
+    {
+      "blind_id": "T-3C73256C",
+      "qid": "nq-dev-2089",
+      "condition": "C",
+      "evidence_set": "E84"
+    },
+    {
+      "blind_id": "T-D4447FCF",
+      "qid": "nq-dev-2089",
+      "condition": "D",
+      "evidence_set": "E84"
+    },
+    {
+      "blind_id": "T-DCD92455",
+      "qid": "nq-dev-3423",
+      "condition": "A",
+      "evidence_set": "E86"
+    },
+    {
+      "blind_id": "T-5045FB61",
+      "qid": "nq-dev-3423",
+      "condition": "B",
+      "evidence_set": "E86"
+    },
+    {
+      "blind_id": "T-F97F3233",
+      "qid": "nq-dev-3423",
+      "condition": "C",
+      "evidence_set": "E86"
+    },
+    {
+      "blind_id": "T-C63858E8",
+      "qid": "nq-dev-3423",
+      "condition": "D",
+      "evidence_set": "E86"
+    },
+    {
+      "blind_id": "T-6BB35DE6",
+      "qid": "nq-dev-1151",
+      "condition": "A",
+      "evidence_set": "E25"
+    },
+    {
+      "blind_id": "T-261934D5",
+      "qid": "nq-dev-1151",
+      "condition": "B",
+      "evidence_set": "E25"
+    },
+    {
+      "blind_id": "T-2297C2D5",
+      "qid": "nq-dev-1151",
+      "condition": "C",
+      "evidence_set": "E25"
+    },
+    {
+      "blind_id": "T-72595FD0",
+      "qid": "nq-dev-1151",
+      "condition": "D",
+      "evidence_set": "E25"
+    },
+    {
+      "blind_id": "T-924266AC",
+      "qid": "nq-dev-1505",
+      "condition": "A",
+      "evidence_set": "E68"
+    },
+    {
+      "blind_id": "T-BBBC9923",
+      "qid": "nq-dev-1505",
+      "condition": "B",
+      "evidence_set": "E68"
+    },
+    {
+      "blind_id": "T-020690B6",
+      "qid": "nq-dev-1505",
+      "condition": "C",
+      "evidence_set": "E68"
+    },
+    {
+      "blind_id": "T-47893C51",
+      "qid": "nq-dev-1505",
+      "condition": "D",
+      "evidence_set": "E68"
+    },
+    {
+      "blind_id": "T-2C0F3EA6",
+      "qid": "nq-dev-1205",
+      "condition": "A",
+      "evidence_set": "E60"
+    },
+    {
+      "blind_id": "T-4253AB7E",
+      "qid": "nq-dev-1205",
+      "condition": "B",
+      "evidence_set": "E60"
+    },
+    {
+      "blind_id": "T-9CD40555",
+      "qid": "nq-dev-1205",
+      "condition": "C",
+      "evidence_set": "E60"
+    },
+    {
+      "blind_id": "T-9E4B1A76",
+      "qid": "nq-dev-1205",
+      "condition": "D",
+      "evidence_set": "E60"
+    },
+    {
+      "blind_id": "T-0D1863D8",
+      "qid": "nq-dev-421",
+      "condition": "A",
+      "evidence_set": "E54"
+    },
+    {
+      "blind_id": "T-2D3023A2",
+      "qid": "nq-dev-421",
+      "condition": "B",
+      "evidence_set": "E54"
+    },
+    {
+      "blind_id": "T-C083ADE8",
+      "qid": "nq-dev-421",
+      "condition": "C",
+      "evidence_set": "E54"
+    },
+    {
+      "blind_id": "T-09735A54",
+      "qid": "nq-dev-421",
+      "condition": "D",
+      "evidence_set": "E54"
+    },
+    {
+      "blind_id": "T-D90385D6",
+      "qid": "nq-dev-2963",
+      "condition": "A",
+      "evidence_set": "E09"
+    },
+    {
+      "blind_id": "T-2D5C1C75",
+      "qid": "nq-dev-2963",
+      "condition": "B",
+      "evidence_set": "E09"
+    },
+    {
+      "blind_id": "T-2D0374AF",
+      "qid": "nq-dev-2963",
+      "condition": "C",
+      "evidence_set": "E09"
+    },
+    {
+      "blind_id": "T-7AB6C7C0",
+      "qid": "nq-dev-2963",
+      "condition": "D",
+      "evidence_set": "E09"
+    },
+    {
+      "blind_id": "T-00CFBC0B",
+      "qid": "nq-dev-1152",
+      "condition": "A",
+      "evidence_set": "E24"
+    },
+    {
+      "blind_id": "T-24C42F17",
+      "qid": "nq-dev-1152",
+      "condition": "B",
+      "evidence_set": "E24"
+    },
+    {
+      "blind_id": "T-99AC5FAB",
+      "qid": "nq-dev-1152",
+      "condition": "C",
+      "evidence_set": "E24"
+    },
+    {
+      "blind_id": "T-1781E062",
+      "qid": "nq-dev-1152",
+      "condition": "D",
+      "evidence_set": "E24"
+    },
+    {
+      "blind_id": "T-5CCFA79B",
+      "qid": "nq-dev-3558",
+      "condition": "A",
+      "evidence_set": "E92"
+    },
+    {
+      "blind_id": "T-FF24CC9D",
+      "qid": "nq-dev-3558",
+      "condition": "B",
+      "evidence_set": "E92"
+    },
+    {
+      "blind_id": "T-3A5F69B4",
+      "qid": "nq-dev-3558",
+      "condition": "C",
+      "evidence_set": "E92"
+    },
+    {
+      "blind_id": "T-3E8EC79E",
+      "qid": "nq-dev-3558",
+      "condition": "D",
+      "evidence_set": "E92"
+    },
+    {
+      "blind_id": "T-BDCD53FE",
+      "qid": "nq-dev-1880",
+      "condition": "A",
+      "evidence_set": "E96"
+    },
+    {
+      "blind_id": "T-F618B7EA",
+      "qid": "nq-dev-1880",
+      "condition": "B",
+      "evidence_set": "E96"
+    },
+    {
+      "blind_id": "T-213975A5",
+      "qid": "nq-dev-1880",
+      "condition": "C",
+      "evidence_set": "E96"
+    },
+    {
+      "blind_id": "T-22E8E310",
+      "qid": "nq-dev-1880",
+      "condition": "D",
+      "evidence_set": "E96"
+    },
+    {
+      "blind_id": "T-CE05F9AB",
+      "qid": "nq-dev-325",
+      "condition": "A",
+      "evidence_set": "E81"
+    },
+    {
+      "blind_id": "T-40E2A3D3",
+      "qid": "nq-dev-325",
+      "condition": "B",
+      "evidence_set": "E81"
+    },
+    {
+      "blind_id": "T-ABF41A83",
+      "qid": "nq-dev-325",
+      "condition": "C",
+      "evidence_set": "E81"
+    },
+    {
+      "blind_id": "T-5AE14167",
+      "qid": "nq-dev-325",
+      "condition": "D",
+      "evidence_set": "E81"
+    },
+    {
+      "blind_id": "T-F2729F7D",
+      "qid": "nq-dev-3488",
+      "condition": "A",
+      "evidence_set": "E44"
+    },
+    {
+      "blind_id": "T-AE6D8864",
+      "qid": "nq-dev-3488",
+      "condition": "B",
+      "evidence_set": "E44"
+    },
+    {
+      "blind_id": "T-7AF802D2",
+      "qid": "nq-dev-3488",
+      "condition": "C",
+      "evidence_set": "E44"
+    },
+    {
+      "blind_id": "T-84DE647D",
+      "qid": "nq-dev-3488",
+      "condition": "D",
+      "evidence_set": "E44"
+    },
+    {
+      "blind_id": "T-5063BCFE",
+      "qid": "nq-dev-2710",
+      "condition": "A",
+      "evidence_set": "E52"
+    },
+    {
+      "blind_id": "T-72F05ED7",
+      "qid": "nq-dev-2710",
+      "condition": "B",
+      "evidence_set": "E52"
+    },
+    {
+      "blind_id": "T-978DE650",
+      "qid": "nq-dev-2710",
+      "condition": "C",
+      "evidence_set": "E52"
+    },
+    {
+      "blind_id": "T-0B27FBB7",
+      "qid": "nq-dev-2710",
+      "condition": "D",
+      "evidence_set": "E52"
+    },
+    {
+      "blind_id": "T-13EC3894",
+      "qid": "nq-dev-2860",
+      "condition": "A",
+      "evidence_set": "E27"
+    },
+    {
+      "blind_id": "T-7D5D4A37",
+      "qid": "nq-dev-2860",
+      "condition": "B",
+      "evidence_set": "E27"
+    },
+    {
+      "blind_id": "T-C08C2EF3",
+      "qid": "nq-dev-2860",
+      "condition": "C",
+      "evidence_set": "E27"
+    },
+    {
+      "blind_id": "T-8F7C0D23",
+      "qid": "nq-dev-2860",
+      "condition": "D",
+      "evidence_set": "E27"
+    },
+    {
+      "blind_id": "T-6762630E",
+      "qid": "nq-dev-2895",
+      "condition": "A",
+      "evidence_set": "E67"
+    },
+    {
+      "blind_id": "T-36842D5F",
+      "qid": "nq-dev-2895",
+      "condition": "B",
+      "evidence_set": "E67"
+    },
+    {
+      "blind_id": "T-2250B5BE",
+      "qid": "nq-dev-2895",
+      "condition": "C",
+      "evidence_set": "E67"
+    },
+    {
+      "blind_id": "T-529D0AA2",
+      "qid": "nq-dev-2895",
+      "condition": "D",
+      "evidence_set": "E67"
+    },
+    {
+      "blind_id": "T-2982B64D",
+      "qid": "nq-dev-3589",
+      "condition": "A",
+      "evidence_set": "E47"
+    },
+    {
+      "blind_id": "T-6B283EF1",
+      "qid": "nq-dev-3589",
+      "condition": "B",
+      "evidence_set": "E47"
+    },
+    {
+      "blind_id": "T-B95F89B4",
+      "qid": "nq-dev-3589",
+      "condition": "C",
+      "evidence_set": "E47"
+    },
+    {
+      "blind_id": "T-556C8D34",
+      "qid": "nq-dev-3589",
+      "condition": "D",
+      "evidence_set": "E47"
+    },
+    {
+      "blind_id": "T-59C96CD0",
+      "qid": "nq-dev-1634",
+      "condition": "A",
+      "evidence_set": "E77"
+    },
+    {
+      "blind_id": "T-C5EA41CD",
+      "qid": "nq-dev-1634",
+      "condition": "B",
+      "evidence_set": "E77"
+    },
+    {
+      "blind_id": "T-2F8EEF55",
+      "qid": "nq-dev-1634",
+      "condition": "C",
+      "evidence_set": "E77"
+    },
+    {
+      "blind_id": "T-180FC864",
+      "qid": "nq-dev-1634",
+      "condition": "D",
+      "evidence_set": "E77"
+    },
+    {
+      "blind_id": "T-EE7F97FA",
+      "qid": "nq-dev-1212",
+      "condition": "A",
+      "evidence_set": "E82"
+    },
+    {
+      "blind_id": "T-2C6C0043",
+      "qid": "nq-dev-1212",
+      "condition": "B",
+      "evidence_set": "E82"
+    },
+    {
+      "blind_id": "T-0E890284",
+      "qid": "nq-dev-1212",
+      "condition": "C",
+      "evidence_set": "E82"
+    },
+    {
+      "blind_id": "T-042CCD56",
+      "qid": "nq-dev-1212",
+      "condition": "D",
+      "evidence_set": "E82"
+    },
+    {
+      "blind_id": "T-0299C985",
+      "qid": "nq-dev-2099",
+      "condition": "A",
+      "evidence_set": "E07"
+    },
+    {
+      "blind_id": "T-726CE0F2",
+      "qid": "nq-dev-2099",
+      "condition": "B",
+      "evidence_set": "E07"
+    },
+    {
+      "blind_id": "T-1AF6D806",
+      "qid": "nq-dev-2099",
+      "condition": "C",
+      "evidence_set": "E07"
+    },
+    {
+      "blind_id": "T-FA697263",
+      "qid": "nq-dev-2099",
+      "condition": "D",
+      "evidence_set": "E07"
+    },
+    {
+      "blind_id": "T-8F9D5081",
+      "qid": "nq-dev-453",
+      "condition": "A",
+      "evidence_set": "E06"
+    },
+    {
+      "blind_id": "T-9F518EF9",
+      "qid": "nq-dev-453",
+      "condition": "B",
+      "evidence_set": "E06"
+    },
+    {
+      "blind_id": "T-2F21F6E2",
+      "qid": "nq-dev-453",
+      "condition": "C",
+      "evidence_set": "E06"
+    },
+    {
+      "blind_id": "T-75CC63EA",
+      "qid": "nq-dev-453",
+      "condition": "D",
+      "evidence_set": "E06"
+    },
+    {
+      "blind_id": "T-76DDFA3A",
+      "qid": "nq-dev-1319",
+      "condition": "A",
+      "evidence_set": "E61"
+    },
+    {
+      "blind_id": "T-F3C549DC",
+      "qid": "nq-dev-1319",
+      "condition": "B",
+      "evidence_set": "E61"
+    },
+    {
+      "blind_id": "T-AC464495",
+      "qid": "nq-dev-1319",
+      "condition": "C",
+      "evidence_set": "E61"
+    },
+    {
+      "blind_id": "T-FACCD6E5",
+      "qid": "nq-dev-1319",
+      "condition": "D",
+      "evidence_set": "E61"
+    },
+    {
+      "blind_id": "T-95B0837E",
+      "qid": "nq-dev-551",
+      "condition": "A",
+      "evidence_set": "E93"
+    },
+    {
+      "blind_id": "T-F4B90A45",
+      "qid": "nq-dev-551",
+      "condition": "B",
+      "evidence_set": "E93"
+    },
+    {
+      "blind_id": "T-C08CF25B",
+      "qid": "nq-dev-551",
+      "condition": "C",
+      "evidence_set": "E93"
+    },
+    {
+      "blind_id": "T-F44BB510",
+      "qid": "nq-dev-551",
+      "condition": "D",
+      "evidence_set": "E93"
+    },
+    {
+      "blind_id": "T-4373832D",
+      "qid": "nq-dev-2082",
+      "condition": "A",
+      "evidence_set": "E58"
+    },
+    {
+      "blind_id": "T-D9ECA020",
+      "qid": "nq-dev-2082",
+      "condition": "B",
+      "evidence_set": "E58"
+    },
+    {
+      "blind_id": "T-32597857",
+      "qid": "nq-dev-2082",
+      "condition": "C",
+      "evidence_set": "E58"
+    },
+    {
+      "blind_id": "T-43B5F9AA",
+      "qid": "nq-dev-2082",
+      "condition": "D",
+      "evidence_set": "E58"
+    },
+    {
+      "blind_id": "T-2582B538",
+      "qid": "nq-dev-3485",
+      "condition": "A",
+      "evidence_set": "E59"
+    },
+    {
+      "blind_id": "T-C92EC14D",
+      "qid": "nq-dev-3485",
+      "condition": "B",
+      "evidence_set": "E59"
+    },
+    {
+      "blind_id": "T-1C415A4E",
+      "qid": "nq-dev-3485",
+      "condition": "C",
+      "evidence_set": "E59"
+    },
+    {
+      "blind_id": "T-73F08B8B",
+      "qid": "nq-dev-3485",
+      "condition": "D",
+      "evidence_set": "E59"
+    },
+    {
+      "blind_id": "T-4FBCD88D",
+      "qid": "nq-dev-1041",
+      "condition": "A",
+      "evidence_set": "E29"
+    },
+    {
+      "blind_id": "T-6054822E",
+      "qid": "nq-dev-1041",
+      "condition": "B",
+      "evidence_set": "E29"
+    },
+    {
+      "blind_id": "T-E9007E9F",
+      "qid": "nq-dev-1041",
+      "condition": "C",
+      "evidence_set": "E29"
+    },
+    {
+      "blind_id": "T-5458960D",
+      "qid": "nq-dev-1041",
+      "condition": "D",
+      "evidence_set": "E29"
+    },
+    {
+      "blind_id": "T-3CF20B67",
+      "qid": "nq-dev-2113",
+      "condition": "A",
+      "evidence_set": "E94"
+    },
+    {
+      "blind_id": "T-9445DD1B",
+      "qid": "nq-dev-2113",
+      "condition": "B",
+      "evidence_set": "E94"
+    },
+    {
+      "blind_id": "T-5FDB0EBC",
+      "qid": "nq-dev-2113",
+      "condition": "C",
+      "evidence_set": "E94"
+    },
+    {
+      "blind_id": "T-F09C689E",
+      "qid": "nq-dev-2113",
+      "condition": "D",
+      "evidence_set": "E94"
+    },
+    {
+      "blind_id": "T-FD74FE3E",
+      "qid": "nq-dev-3509",
+      "condition": "A",
+      "evidence_set": "E41"
+    },
+    {
+      "blind_id": "T-AA09DD03",
+      "qid": "nq-dev-3509",
+      "condition": "B",
+      "evidence_set": "E41"
+    },
+    {
+      "blind_id": "T-498FDF5B",
+      "qid": "nq-dev-3509",
+      "condition": "C",
+      "evidence_set": "E41"
+    },
+    {
+      "blind_id": "T-E9C86D38",
+      "qid": "nq-dev-3509",
+      "condition": "D",
+      "evidence_set": "E41"
+    },
+    {
+      "blind_id": "T-46158D35",
+      "qid": "nq-dev-19",
+      "condition": "A",
+      "evidence_set": "E01"
+    },
+    {
+      "blind_id": "T-96DD06CA",
+      "qid": "nq-dev-19",
+      "condition": "B",
+      "evidence_set": "E01"
+    },
+    {
+      "blind_id": "T-632ADF24",
+      "qid": "nq-dev-19",
+      "condition": "C",
+      "evidence_set": "E01"
+    },
+    {
+      "blind_id": "T-1B8F67F7",
+      "qid": "nq-dev-19",
+      "condition": "D",
+      "evidence_set": "E01"
+    },
+    {
+      "blind_id": "T-6D8B728E",
+      "qid": "nq-dev-919",
+      "condition": "A",
+      "evidence_set": "E19"
+    },
+    {
+      "blind_id": "T-0A7572AE",
+      "qid": "nq-dev-919",
+      "condition": "B",
+      "evidence_set": "E19"
+    },
+    {
+      "blind_id": "T-00EE7836",
+      "qid": "nq-dev-919",
+      "condition": "C",
+      "evidence_set": "E19"
+    },
+    {
+      "blind_id": "T-A807EA15",
+      "qid": "nq-dev-919",
+      "condition": "D",
+      "evidence_set": "E19"
+    },
+    {
+      "blind_id": "T-E7C143E9",
+      "qid": "nq-dev-1650",
+      "condition": "A",
+      "evidence_set": "E75"
+    },
+    {
+      "blind_id": "T-64E44A08",
+      "qid": "nq-dev-1650",
+      "condition": "B",
+      "evidence_set": "E75"
+    },
+    {
+      "blind_id": "T-615400C9",
+      "qid": "nq-dev-1650",
+      "condition": "C",
+      "evidence_set": "E75"
+    },
+    {
+      "blind_id": "T-5913332A",
+      "qid": "nq-dev-1650",
+      "condition": "D",
+      "evidence_set": "E75"
+    },
+    {
+      "blind_id": "T-CF15D827",
+      "qid": "nq-dev-3279",
+      "condition": "A",
+      "evidence_set": "E45"
+    },
+    {
+      "blind_id": "T-62D17576",
+      "qid": "nq-dev-3279",
+      "condition": "B",
+      "evidence_set": "E45"
+    },
+    {
+      "blind_id": "T-755274F5",
+      "qid": "nq-dev-3279",
+      "condition": "C",
+      "evidence_set": "E45"
+    },
+    {
+      "blind_id": "T-C6BA0331",
+      "qid": "nq-dev-3279",
+      "condition": "D",
+      "evidence_set": "E45"
+    },
+    {
+      "blind_id": "T-58C6636E",
+      "qid": "nq-dev-2075",
+      "condition": "A",
+      "evidence_set": "E79"
+    },
+    {
+      "blind_id": "T-BF6ED361",
+      "qid": "nq-dev-2075",
+      "condition": "B",
+      "evidence_set": "E79"
+    },
+    {
+      "blind_id": "T-534A8805",
+      "qid": "nq-dev-2075",
+      "condition": "C",
+      "evidence_set": "E79"
+    },
+    {
+      "blind_id": "T-597A9F72",
+      "qid": "nq-dev-2075",
+      "condition": "D",
+      "evidence_set": "E79"
+    },
+    {
+      "blind_id": "T-B8F498D4",
+      "qid": "nq-dev-3528",
+      "condition": "A",
+      "evidence_set": "E26"
+    },
+    {
+      "blind_id": "T-D9ACEC63",
+      "qid": "nq-dev-3528",
+      "condition": "B",
+      "evidence_set": "E26"
+    },
+    {
+      "blind_id": "T-DE968298",
+      "qid": "nq-dev-3528",
+      "condition": "C",
+      "evidence_set": "E26"
+    },
+    {
+      "blind_id": "T-D5DE2A34",
+      "qid": "nq-dev-3528",
+      "condition": "D",
+      "evidence_set": "E26"
+    },
+    {
+      "blind_id": "T-6EC4FDC0",
+      "qid": "nq-dev-1059",
+      "condition": "A",
+      "evidence_set": "E100"
+    },
+    {
+      "blind_id": "T-DBD731D4",
+      "qid": "nq-dev-1059",
+      "condition": "B",
+      "evidence_set": "E100"
+    },
+    {
+      "blind_id": "T-ACE8B0D1",
+      "qid": "nq-dev-1059",
+      "condition": "C",
+      "evidence_set": "E100"
+    },
+    {
+      "blind_id": "T-F262A79D",
+      "qid": "nq-dev-1059",
+      "condition": "D",
+      "evidence_set": "E100"
+    },
+    {
+      "blind_id": "T-BFAC184B",
+      "qid": "nq-dev-3056",
+      "condition": "A",
+      "evidence_set": "E04"
+    },
+    {
+      "blind_id": "T-DB14BD3D",
+      "qid": "nq-dev-3056",
+      "condition": "B",
+      "evidence_set": "E04"
+    },
+    {
+      "blind_id": "T-99A28582",
+      "qid": "nq-dev-3056",
+      "condition": "C",
+      "evidence_set": "E04"
+    },
+    {
+      "blind_id": "T-A9BC0465",
+      "qid": "nq-dev-3056",
+      "condition": "D",
+      "evidence_set": "E04"
+    },
+    {
+      "blind_id": "T-394B87CD",
+      "qid": "nq-dev-2834",
+      "condition": "A",
+      "evidence_set": "E13"
+    },
+    {
+      "blind_id": "T-C3EA15D8",
+      "qid": "nq-dev-2834",
+      "condition": "B",
+      "evidence_set": "E13"
+    },
+    {
+      "blind_id": "T-6C1E9C3A",
+      "qid": "nq-dev-2834",
+      "condition": "C",
+      "evidence_set": "E13"
+    },
+    {
+      "blind_id": "T-208FDE74",
+      "qid": "nq-dev-2834",
+      "condition": "D",
+      "evidence_set": "E13"
+    },
+    {
+      "blind_id": "T-422DA6E3",
+      "qid": "nq-dev-2982",
+      "condition": "A",
+      "evidence_set": "E21"
+    },
+    {
+      "blind_id": "T-03C7FBEB",
+      "qid": "nq-dev-2982",
+      "condition": "B",
+      "evidence_set": "E21"
+    },
+    {
+      "blind_id": "T-48CBE0CA",
+      "qid": "nq-dev-2982",
+      "condition": "C",
+      "evidence_set": "E21"
+    },
+    {
+      "blind_id": "T-7431DBF6",
+      "qid": "nq-dev-2982",
+      "condition": "D",
+      "evidence_set": "E21"
+    },
+    {
+      "blind_id": "T-D1AEBEFA",
+      "qid": "nq-dev-1540",
+      "condition": "A",
+      "evidence_set": "E76"
+    },
+    {
+      "blind_id": "T-142AC1B7",
+      "qid": "nq-dev-1540",
+      "condition": "B",
+      "evidence_set": "E76"
+    },
+    {
+      "blind_id": "T-994CD22A",
+      "qid": "nq-dev-1540",
+      "condition": "C",
+      "evidence_set": "E76"
+    },
+    {
+      "blind_id": "T-B64641DE",
+      "qid": "nq-dev-1540",
+      "condition": "D",
+      "evidence_set": "E76"
+    },
+    {
+      "blind_id": "T-C29D830A",
+      "qid": "nq-dev-2988",
+      "condition": "A",
+      "evidence_set": "E80"
+    },
+    {
+      "blind_id": "T-3420A241",
+      "qid": "nq-dev-2988",
+      "condition": "B",
+      "evidence_set": "E80"
+    },
+    {
+      "blind_id": "T-44926309",
+      "qid": "nq-dev-2988",
+      "condition": "C",
+      "evidence_set": "E80"
+    },
+    {
+      "blind_id": "T-BA4F698A",
+      "qid": "nq-dev-2988",
+      "condition": "D",
+      "evidence_set": "E80"
+    },
+    {
+      "blind_id": "T-F97FB12D",
+      "qid": "nq-dev-3086",
+      "condition": "A",
+      "evidence_set": "E11"
+    },
+    {
+      "blind_id": "T-24DD6F70",
+      "qid": "nq-dev-3086",
+      "condition": "B",
+      "evidence_set": "E11"
+    },
+    {
+      "blind_id": "T-79D4091D",
+      "qid": "nq-dev-3086",
+      "condition": "C",
+      "evidence_set": "E11"
+    },
+    {
+      "blind_id": "T-A01C1132",
+      "qid": "nq-dev-3086",
+      "condition": "D",
+      "evidence_set": "E11"
+    },
+    {
+      "blind_id": "T-3B77154D",
+      "qid": "nq-dev-3214",
+      "condition": "A",
+      "evidence_set": "E72"
+    },
+    {
+      "blind_id": "T-6E699EE0",
+      "qid": "nq-dev-3214",
+      "condition": "B",
+      "evidence_set": "E72"
+    },
+    {
+      "blind_id": "T-791E3215",
+      "qid": "nq-dev-3214",
+      "condition": "C",
+      "evidence_set": "E72"
+    },
+    {
+      "blind_id": "T-06C99685",
+      "qid": "nq-dev-3214",
+      "condition": "D",
+      "evidence_set": "E72"
+    },
+    {
+      "blind_id": "T-77159AE4",
+      "qid": "nq-dev-1978",
+      "condition": "A",
+      "evidence_set": "E34"
+    },
+    {
+      "blind_id": "T-3CEB22F4",
+      "qid": "nq-dev-1978",
+      "condition": "B",
+      "evidence_set": "E34"
+    },
+    {
+      "blind_id": "T-016D90AF",
+      "qid": "nq-dev-1978",
+      "condition": "C",
+      "evidence_set": "E34"
+    },
+    {
+      "blind_id": "T-BA095B87",
+      "qid": "nq-dev-1978",
+      "condition": "D",
+      "evidence_set": "E34"
+    },
+    {
+      "blind_id": "T-0818EEEB",
+      "qid": "nq-dev-2683",
+      "condition": "A",
+      "evidence_set": "E91"
+    },
+    {
+      "blind_id": "T-789C72ED",
+      "qid": "nq-dev-2683",
+      "condition": "B",
+      "evidence_set": "E91"
+    },
+    {
+      "blind_id": "T-60181150",
+      "qid": "nq-dev-2683",
+      "condition": "C",
+      "evidence_set": "E91"
+    },
+    {
+      "blind_id": "T-D017467F",
+      "qid": "nq-dev-2683",
+      "condition": "D",
+      "evidence_set": "E91"
+    },
+    {
+      "blind_id": "T-FA081AC8",
+      "qid": "nq-dev-3512",
+      "condition": "A",
+      "evidence_set": "E12"
+    },
+    {
+      "blind_id": "T-F492B500",
+      "qid": "nq-dev-3512",
+      "condition": "B",
+      "evidence_set": "E12"
+    },
+    {
+      "blind_id": "T-2B9C81B0",
+      "qid": "nq-dev-3512",
+      "condition": "C",
+      "evidence_set": "E12"
+    },
+    {
+      "blind_id": "T-633E016D",
+      "qid": "nq-dev-3512",
+      "condition": "D",
+      "evidence_set": "E12"
+    },
+    {
+      "blind_id": "T-5C51866E",
+      "qid": "nq-dev-854",
+      "condition": "A",
+      "evidence_set": "E55"
+    },
+    {
+      "blind_id": "T-4D9732AB",
+      "qid": "nq-dev-854",
+      "condition": "B",
+      "evidence_set": "E55"
+    },
+    {
+      "blind_id": "T-EB3FFE0B",
+      "qid": "nq-dev-854",
+      "condition": "C",
+      "evidence_set": "E55"
+    },
+    {
+      "blind_id": "T-90F1C8FC",
+      "qid": "nq-dev-854",
+      "condition": "D",
+      "evidence_set": "E55"
+    },
+    {
+      "blind_id": "T-0625DB73",
+      "qid": "nq-dev-2612",
+      "condition": "A",
+      "evidence_set": "E08"
+    },
+    {
+      "blind_id": "T-D6E3E676",
+      "qid": "nq-dev-2612",
+      "condition": "B",
+      "evidence_set": "E08"
+    },
+    {
+      "blind_id": "T-E48D17B6",
+      "qid": "nq-dev-2612",
+      "condition": "C",
+      "evidence_set": "E08"
+    },
+    {
+      "blind_id": "T-3902B3E7",
+      "qid": "nq-dev-2612",
+      "condition": "D",
+      "evidence_set": "E08"
+    },
+    {
+      "blind_id": "T-20A39789",
+      "qid": "nq-dev-278",
+      "condition": "A",
+      "evidence_set": "E17"
+    },
+    {
+      "blind_id": "T-7D20D987",
+      "qid": "nq-dev-278",
+      "condition": "B",
+      "evidence_set": "E17"
+    },
+    {
+      "blind_id": "T-BB9264BC",
+      "qid": "nq-dev-278",
+      "condition": "C",
+      "evidence_set": "E17"
+    },
+    {
+      "blind_id": "T-98D6D482",
+      "qid": "nq-dev-278",
+      "condition": "D",
+      "evidence_set": "E17"
+    },
+    {
+      "blind_id": "T-0BF93224",
+      "qid": "nq-dev-2024",
+      "condition": "A",
+      "evidence_set": "E64"
+    },
+    {
+      "blind_id": "T-F44B6308",
+      "qid": "nq-dev-2024",
+      "condition": "B",
+      "evidence_set": "E64"
+    },
+    {
+      "blind_id": "T-37B734D4",
+      "qid": "nq-dev-2024",
+      "condition": "C",
+      "evidence_set": "E64"
+    },
+    {
+      "blind_id": "T-3DCFF059",
+      "qid": "nq-dev-2024",
+      "condition": "D",
+      "evidence_set": "E64"
+    },
+    {
+      "blind_id": "T-3E2733D1",
+      "qid": "nq-dev-1302",
+      "condition": "A",
+      "evidence_set": "E95"
+    },
+    {
+      "blind_id": "T-764096FA",
+      "qid": "nq-dev-1302",
+      "condition": "B",
+      "evidence_set": "E95"
+    },
+    {
+      "blind_id": "T-5E51C901",
+      "qid": "nq-dev-1302",
+      "condition": "C",
+      "evidence_set": "E95"
+    },
+    {
+      "blind_id": "T-5039E23F",
+      "qid": "nq-dev-1302",
+      "condition": "D",
+      "evidence_set": "E95"
+    },
+    {
+      "blind_id": "T-F2768282",
+      "qid": "nq-dev-241",
+      "condition": "A",
+      "evidence_set": "E32"
+    },
+    {
+      "blind_id": "T-D683B188",
+      "qid": "nq-dev-241",
+      "condition": "B",
+      "evidence_set": "E32"
+    },
+    {
+      "blind_id": "T-9C869549",
+      "qid": "nq-dev-241",
+      "condition": "C",
+      "evidence_set": "E32"
+    },
+    {
+      "blind_id": "T-B334D15E",
+      "qid": "nq-dev-241",
+      "condition": "D",
+      "evidence_set": "E32"
+    },
+    {
+      "blind_id": "T-57103211",
+      "qid": "nq-dev-320",
+      "condition": "A",
+      "evidence_set": "E39"
+    },
+    {
+      "blind_id": "T-0F015504",
+      "qid": "nq-dev-320",
+      "condition": "B",
+      "evidence_set": "E39"
+    },
+    {
+      "blind_id": "T-6FC3EEFA",
+      "qid": "nq-dev-320",
+      "condition": "C",
+      "evidence_set": "E39"
+    },
+    {
+      "blind_id": "T-FF93E760",
+      "qid": "nq-dev-320",
+      "condition": "D",
+      "evidence_set": "E39"
+    },
+    {
+      "blind_id": "T-34065D85",
+      "qid": "nq-dev-705",
+      "condition": "A",
+      "evidence_set": "E69"
+    },
+    {
+      "blind_id": "T-F135F273",
+      "qid": "nq-dev-705",
+      "condition": "B",
+      "evidence_set": "E69"
+    },
+    {
+      "blind_id": "T-48ED344F",
+      "qid": "nq-dev-705",
+      "condition": "C",
+      "evidence_set": "E69"
+    },
+    {
+      "blind_id": "T-177B740F",
+      "qid": "nq-dev-705",
+      "condition": "D",
+      "evidence_set": "E69"
+    },
+    {
+      "blind_id": "T-5AAC52B3",
+      "qid": "nq-dev-2903",
+      "condition": "A",
+      "evidence_set": "E50"
+    },
+    {
+      "blind_id": "T-2F357C82",
+      "qid": "nq-dev-2903",
+      "condition": "B",
+      "evidence_set": "E50"
+    },
+    {
+      "blind_id": "T-EC0F55D0",
+      "qid": "nq-dev-2903",
+      "condition": "C",
+      "evidence_set": "E50"
+    },
+    {
+      "blind_id": "T-1C2F744E",
+      "qid": "nq-dev-2903",
+      "condition": "D",
+      "evidence_set": "E50"
+    },
+    {
+      "blind_id": "T-780E5B10",
+      "qid": "nq-dev-3427",
+      "condition": "A",
+      "evidence_set": "E87"
+    },
+    {
+      "blind_id": "T-3200A1F4",
+      "qid": "nq-dev-3427",
+      "condition": "B",
+      "evidence_set": "E87"
+    },
+    {
+      "blind_id": "T-2594FE8A",
+      "qid": "nq-dev-3427",
+      "condition": "C",
+      "evidence_set": "E87"
+    },
+    {
+      "blind_id": "T-1CF953B9",
+      "qid": "nq-dev-3427",
+      "condition": "D",
+      "evidence_set": "E87"
+    },
+    {
+      "blind_id": "T-4342BD1F",
+      "qid": "nq-dev-20",
+      "condition": "A",
+      "evidence_set": "E02"
+    },
+    {
+      "blind_id": "T-DD40242B",
+      "qid": "nq-dev-20",
+      "condition": "B",
+      "evidence_set": "E02"
+    },
+    {
+      "blind_id": "T-C0CE01DE",
+      "qid": "nq-dev-20",
+      "condition": "C",
+      "evidence_set": "E02"
+    },
+    {
+      "blind_id": "T-2F1E4554",
+      "qid": "nq-dev-20",
+      "condition": "D",
+      "evidence_set": "E02"
+    },
+    {
+      "blind_id": "T-856A54E7",
+      "qid": "nq-dev-2558",
+      "condition": "A",
+      "evidence_set": "E74"
+    },
+    {
+      "blind_id": "T-791655A6",
+      "qid": "nq-dev-2558",
+      "condition": "B",
+      "evidence_set": "E74"
+    },
+    {
+      "blind_id": "T-50BC0B2B",
+      "qid": "nq-dev-2558",
+      "condition": "C",
+      "evidence_set": "E74"
+    },
+    {
+      "blind_id": "T-54E4F7FE",
+      "qid": "nq-dev-2558",
+      "condition": "D",
+      "evidence_set": "E74"
+    },
+    {
+      "blind_id": "T-3C1F7699",
+      "qid": "nq-dev-1102",
+      "condition": "A",
+      "evidence_set": "E56"
+    },
+    {
+      "blind_id": "T-712C4682",
+      "qid": "nq-dev-1102",
+      "condition": "B",
+      "evidence_set": "E56"
+    },
+    {
+      "blind_id": "T-01973EE2",
+      "qid": "nq-dev-1102",
+      "condition": "C",
+      "evidence_set": "E56"
+    },
+    {
+      "blind_id": "T-264C8099",
+      "qid": "nq-dev-1102",
+      "condition": "D",
+      "evidence_set": "E56"
+    },
+    {
+      "blind_id": "T-BB67AED6",
+      "qid": "nq-dev-3175",
+      "condition": "A",
+      "evidence_set": "E70"
+    },
+    {
+      "blind_id": "T-A4D10410",
+      "qid": "nq-dev-3175",
+      "condition": "B",
+      "evidence_set": "E70"
+    },
+    {
+      "blind_id": "T-8AB123C1",
+      "qid": "nq-dev-3175",
+      "condition": "C",
+      "evidence_set": "E70"
+    },
+    {
+      "blind_id": "T-A1C93F95",
+      "qid": "nq-dev-3175",
+      "condition": "D",
+      "evidence_set": "E70"
+    },
+    {
+      "blind_id": "T-24380F69",
+      "qid": "nq-dev-2170",
+      "condition": "A",
+      "evidence_set": "E85"
+    },
+    {
+      "blind_id": "T-62E3E1BC",
+      "qid": "nq-dev-2170",
+      "condition": "B",
+      "evidence_set": "E85"
+    },
+    {
+      "blind_id": "T-E035F2AC",
+      "qid": "nq-dev-2170",
+      "condition": "C",
+      "evidence_set": "E85"
+    },
+    {
+      "blind_id": "T-349CD69E",
+      "qid": "nq-dev-2170",
+      "condition": "D",
+      "evidence_set": "E85"
+    },
+    {
+      "blind_id": "T-81E391AE",
+      "qid": "nq-dev-27",
+      "condition": "A",
+      "evidence_set": "E65"
+    },
+    {
+      "blind_id": "T-BF8583F9",
+      "qid": "nq-dev-27",
+      "condition": "B",
+      "evidence_set": "E65"
+    },
+    {
+      "blind_id": "T-479C9DD2",
+      "qid": "nq-dev-27",
+      "condition": "C",
+      "evidence_set": "E65"
+    },
+    {
+      "blind_id": "T-C6C8662F",
+      "qid": "nq-dev-27",
+      "condition": "D",
+      "evidence_set": "E65"
+    },
+    {
+      "blind_id": "T-8F93EC8C",
+      "qid": "nq-dev-2511",
+      "condition": "A",
+      "evidence_set": "E38"
+    },
+    {
+      "blind_id": "T-4C921CC0",
+      "qid": "nq-dev-2511",
+      "condition": "B",
+      "evidence_set": "E38"
+    },
+    {
+      "blind_id": "T-6BD1D18F",
+      "qid": "nq-dev-2511",
+      "condition": "C",
+      "evidence_set": "E38"
+    },
+    {
+      "blind_id": "T-3549C79D",
+      "qid": "nq-dev-2511",
+      "condition": "D",
+      "evidence_set": "E38"
+    },
+    {
+      "blind_id": "T-D4A677A7",
+      "qid": "nq-dev-2104",
+      "condition": "A",
+      "evidence_set": "E62"
+    },
+    {
+      "blind_id": "T-D4845CBC",
+      "qid": "nq-dev-2104",
+      "condition": "B",
+      "evidence_set": "E62"
+    },
+    {
+      "blind_id": "T-0E2B655E",
+      "qid": "nq-dev-2104",
+      "condition": "C",
+      "evidence_set": "E62"
+    },
+    {
+      "blind_id": "T-7E4DAC34",
+      "qid": "nq-dev-2104",
+      "condition": "D",
+      "evidence_set": "E62"
+    },
+    {
+      "blind_id": "T-9C734B6C",
+      "qid": "nq-dev-2257",
+      "condition": "A",
+      "evidence_set": "E15"
+    },
+    {
+      "blind_id": "T-118E39EE",
+      "qid": "nq-dev-2257",
+      "condition": "B",
+      "evidence_set": "E15"
+    },
+    {
+      "blind_id": "T-2BF55559",
+      "qid": "nq-dev-2257",
+      "condition": "C",
+      "evidence_set": "E15"
+    },
+    {
+      "blind_id": "T-E9F34C99",
+      "qid": "nq-dev-2257",
+      "condition": "D",
+      "evidence_set": "E15"
+    },
+    {
+      "blind_id": "T-5904CDC9",
+      "qid": "nq-dev-1566",
+      "condition": "A",
+      "evidence_set": "E40"
+    },
+    {
+      "blind_id": "T-9AE0D455",
+      "qid": "nq-dev-1566",
+      "condition": "B",
+      "evidence_set": "E40"
+    },
+    {
+      "blind_id": "T-C7289D07",
+      "qid": "nq-dev-1566",
+      "condition": "C",
+      "evidence_set": "E40"
+    },
+    {
+      "blind_id": "T-9A9ED150",
+      "qid": "nq-dev-1566",
+      "condition": "D",
+      "evidence_set": "E40"
+    },
+    {
+      "blind_id": "T-4FA113BD",
+      "qid": "nq-dev-986",
+      "condition": "A",
+      "evidence_set": "E99"
+    },
+    {
+      "blind_id": "T-3BF7EDA9",
+      "qid": "nq-dev-986",
+      "condition": "B",
+      "evidence_set": "E99"
+    },
+    {
+      "blind_id": "T-B5625B18",
+      "qid": "nq-dev-986",
+      "condition": "C",
+      "evidence_set": "E99"
+    },
+    {
+      "blind_id": "T-EA1D86B1",
+      "qid": "nq-dev-986",
+      "condition": "D",
+      "evidence_set": "E99"
+    },
+    {
+      "blind_id": "T-5A5F74EB",
+      "qid": "nq-dev-0",
+      "condition": "A",
+      "evidence_set": "E57"
+    },
+    {
+      "blind_id": "T-DD6C4AD5",
+      "qid": "nq-dev-0",
+      "condition": "B",
+      "evidence_set": "E57"
+    },
+    {
+      "blind_id": "T-D81636D9",
+      "qid": "nq-dev-0",
+      "condition": "C",
+      "evidence_set": "E57"
+    },
+    {
+      "blind_id": "T-0D05B825",
+      "qid": "nq-dev-0",
+      "condition": "D",
+      "evidence_set": "E57"
+    },
+    {
+      "blind_id": "T-D688A8D9",
+      "qid": "nq-dev-1262",
+      "condition": "A",
+      "evidence_set": "E97"
+    },
+    {
+      "blind_id": "T-6840854B",
+      "qid": "nq-dev-1262",
+      "condition": "B",
+      "evidence_set": "E97"
+    },
+    {
+      "blind_id": "T-60BD1826",
+      "qid": "nq-dev-1262",
+      "condition": "C",
+      "evidence_set": "E97"
+    },
+    {
+      "blind_id": "T-9E95ACE1",
+      "qid": "nq-dev-1262",
+      "condition": "D",
+      "evidence_set": "E97"
+    },
+    {
+      "blind_id": "T-1E1C4725",
+      "qid": "nq-dev-711",
+      "condition": "A",
+      "evidence_set": "E71"
+    },
+    {
+      "blind_id": "T-663B3A58",
+      "qid": "nq-dev-711",
+      "condition": "B",
+      "evidence_set": "E71"
+    },
+    {
+      "blind_id": "T-7BE58FC4",
+      "qid": "nq-dev-711",
+      "condition": "C",
+      "evidence_set": "E71"
+    },
+    {
+      "blind_id": "T-6B6D045F",
+      "qid": "nq-dev-711",
+      "condition": "D",
+      "evidence_set": "E71"
+    },
+    {
+      "blind_id": "T-944E960A",
+      "qid": "nq-dev-2891",
+      "condition": "A",
+      "evidence_set": "E73"
+    },
+    {
+      "blind_id": "T-C9036267",
+      "qid": "nq-dev-2891",
+      "condition": "B",
+      "evidence_set": "E73"
+    },
+    {
+      "blind_id": "T-A1EDA345",
+      "qid": "nq-dev-2891",
+      "condition": "C",
+      "evidence_set": "E73"
+    },
+    {
+      "blind_id": "T-BE82A6D1",
+      "qid": "nq-dev-2891",
+      "condition": "D",
+      "evidence_set": "E73"
+    },
+    {
+      "blind_id": "T-0C032C13",
+      "qid": "nq-dev-1478",
+      "condition": "A",
+      "evidence_set": "E48"
+    },
+    {
+      "blind_id": "T-A806B618",
+      "qid": "nq-dev-1478",
+      "condition": "B",
+      "evidence_set": "E48"
+    },
+    {
+      "blind_id": "T-66FC8DEF",
+      "qid": "nq-dev-1478",
+      "condition": "C",
+      "evidence_set": "E48"
+    },
+    {
+      "blind_id": "T-5AD905C0",
+      "qid": "nq-dev-1478",
+      "condition": "D",
+      "evidence_set": "E48"
+    },
+    {
+      "blind_id": "T-7D453BB6",
+      "qid": "nq-dev-3016",
+      "condition": "A",
+      "evidence_set": "E63"
+    },
+    {
+      "blind_id": "T-D161EA79",
+      "qid": "nq-dev-3016",
+      "condition": "B",
+      "evidence_set": "E63"
+    },
+    {
+      "blind_id": "T-B1C4C456",
+      "qid": "nq-dev-3016",
+      "condition": "C",
+      "evidence_set": "E63"
+    },
+    {
+      "blind_id": "T-7FBA70BD",
+      "qid": "nq-dev-3016",
+      "condition": "D",
+      "evidence_set": "E63"
+    },
+    {
+      "blind_id": "T-8A67356B",
+      "qid": "nq-dev-275",
+      "condition": "A",
+      "evidence_set": "E03"
+    },
+    {
+      "blind_id": "T-04351BDD",
+      "qid": "nq-dev-275",
+      "condition": "B",
+      "evidence_set": "E03"
+    },
+    {
+      "blind_id": "T-2FC51115",
+      "qid": "nq-dev-275",
+      "condition": "C",
+      "evidence_set": "E03"
+    },
+    {
+      "blind_id": "T-2DED08DF",
+      "qid": "nq-dev-275",
+      "condition": "D",
+      "evidence_set": "E03"
+    },
+    {
+      "blind_id": "T-EC213C46",
+      "qid": "nq-dev-2749",
+      "condition": "A",
+      "evidence_set": "E16"
+    },
+    {
+      "blind_id": "T-3A6E2317",
+      "qid": "nq-dev-2749",
+      "condition": "B",
+      "evidence_set": "E16"
+    },
+    {
+      "blind_id": "T-A2EE17B2",
+      "qid": "nq-dev-2749",
+      "condition": "C",
+      "evidence_set": "E16"
+    },
+    {
+      "blind_id": "T-EB0A80C5",
+      "qid": "nq-dev-2749",
+      "condition": "D",
+      "evidence_set": "E16"
+    },
+    {
+      "blind_id": "T-F5B36F4C",
+      "qid": "nq-dev-1974",
+      "condition": "A",
+      "evidence_set": "E49"
+    },
+    {
+      "blind_id": "T-54E9F8B1",
+      "qid": "nq-dev-1974",
+      "condition": "B",
+      "evidence_set": "E49"
+    },
+    {
+      "blind_id": "T-6F65F905",
+      "qid": "nq-dev-1974",
+      "condition": "C",
+      "evidence_set": "E49"
+    },
+    {
+      "blind_id": "T-4B7BDF20",
+      "qid": "nq-dev-1974",
+      "condition": "D",
+      "evidence_set": "E49"
+    },
+    {
+      "blind_id": "T-8EA90372",
+      "qid": "nq-dev-2041",
+      "condition": "A",
+      "evidence_set": "E98"
+    },
+    {
+      "blind_id": "T-F97147B3",
+      "qid": "nq-dev-2041",
+      "condition": "B",
+      "evidence_set": "E98"
+    },
+    {
+      "blind_id": "T-A4F4ECB3",
+      "qid": "nq-dev-2041",
+      "condition": "C",
+      "evidence_set": "E98"
+    },
+    {
+      "blind_id": "T-D3E3E847",
+      "qid": "nq-dev-2041",
+      "condition": "D",
+      "evidence_set": "E98"
+    },
+    {
+      "blind_id": "T-1A8226D4",
+      "qid": "nq-dev-1297",
+      "condition": "A",
+      "evidence_set": "E20"
+    },
+    {
+      "blind_id": "T-CA315D15",
+      "qid": "nq-dev-1297",
+      "condition": "B",
+      "evidence_set": "E20"
+    },
+    {
+      "blind_id": "T-BEC981B9",
+      "qid": "nq-dev-1297",
+      "condition": "C",
+      "evidence_set": "E20"
+    },
+    {
+      "blind_id": "T-818A26A2",
+      "qid": "nq-dev-1297",
+      "condition": "D",
+      "evidence_set": "E20"
+    },
+    {
+      "blind_id": "T-22DABF77",
+      "qid": "nq-dev-1525",
+      "condition": "A",
+      "evidence_set": "E42"
+    },
+    {
+      "blind_id": "T-6981DA04",
+      "qid": "nq-dev-1525",
+      "condition": "B",
+      "evidence_set": "E42"
+    },
+    {
+      "blind_id": "T-35FB7E5C",
+      "qid": "nq-dev-1525",
+      "condition": "C",
+      "evidence_set": "E42"
+    },
+    {
+      "blind_id": "T-59951105",
+      "qid": "nq-dev-1525",
+      "condition": "D",
+      "evidence_set": "E42"
+    },
+    {
+      "blind_id": "T-207BD31F",
+      "qid": "nq-dev-1543",
+      "condition": "A",
+      "evidence_set": "E89"
+    },
+    {
+      "blind_id": "T-A3E3E7E3",
+      "qid": "nq-dev-1543",
+      "condition": "B",
+      "evidence_set": "E89"
+    },
+    {
+      "blind_id": "T-B7E32DB8",
+      "qid": "nq-dev-1543",
+      "condition": "C",
+      "evidence_set": "E89"
+    },
+    {
+      "blind_id": "T-51C3E89C",
+      "qid": "nq-dev-1543",
+      "condition": "D",
+      "evidence_set": "E89"
+    },
+    {
+      "blind_id": "T-A72DFA36",
+      "qid": "nq-dev-1797",
+      "condition": "A",
+      "evidence_set": "E43"
+    },
+    {
+      "blind_id": "T-B17505CD",
+      "qid": "nq-dev-1797",
+      "condition": "B",
+      "evidence_set": "E43"
+    },
+    {
+      "blind_id": "T-A8E6E715",
+      "qid": "nq-dev-1797",
+      "condition": "C",
+      "evidence_set": "E43"
+    },
+    {
+      "blind_id": "T-3D4729BA",
+      "qid": "nq-dev-1797",
+      "condition": "D",
+      "evidence_set": "E43"
+    },
+    {
+      "blind_id": "T-2C352879",
+      "qid": "nq-dev-2798",
+      "condition": "A",
+      "evidence_set": "E51"
+    },
+    {
+      "blind_id": "T-740788A9",
+      "qid": "nq-dev-2798",
+      "condition": "B",
+      "evidence_set": "E51"
+    },
+    {
+      "blind_id": "T-CE40BE6E",
+      "qid": "nq-dev-2798",
+      "condition": "C",
+      "evidence_set": "E51"
+    },
+    {
+      "blind_id": "T-A5BAD5DC",
+      "qid": "nq-dev-2798",
+      "condition": "D",
+      "evidence_set": "E51"
+    },
+    {
+      "blind_id": "T-648240A9",
+      "qid": "nq-dev-2279",
+      "condition": "A",
+      "evidence_set": "E31"
+    },
+    {
+      "blind_id": "T-4799D8C0",
+      "qid": "nq-dev-2279",
+      "condition": "B",
+      "evidence_set": "E31"
+    },
+    {
+      "blind_id": "T-92C687D3",
+      "qid": "nq-dev-2279",
+      "condition": "C",
+      "evidence_set": "E31"
+    },
+    {
+      "blind_id": "T-8BF2208F",
+      "qid": "nq-dev-2279",
+      "condition": "D",
+      "evidence_set": "E31"
+    },
+    {
+      "blind_id": "T-A0E923EC",
+      "qid": "nq-dev-3401",
+      "condition": "A",
+      "evidence_set": "E53"
+    },
+    {
+      "blind_id": "T-E54D605E",
+      "qid": "nq-dev-3401",
+      "condition": "B",
+      "evidence_set": "E53"
+    },
+    {
+      "blind_id": "T-98930650",
+      "qid": "nq-dev-3401",
+      "condition": "C",
+      "evidence_set": "E53"
+    },
+    {
+      "blind_id": "T-10F13F28",
+      "qid": "nq-dev-3401",
+      "condition": "D",
+      "evidence_set": "E53"
+    },
+    {
+      "blind_id": "T-33BDF8B7",
+      "qid": "nq-dev-3406",
+      "condition": "A",
+      "evidence_set": "E46"
+    },
+    {
+      "blind_id": "T-99C99696",
+      "qid": "nq-dev-3406",
+      "condition": "B",
+      "evidence_set": "E46"
+    },
+    {
+      "blind_id": "T-363F84A6",
+      "qid": "nq-dev-3406",
+      "condition": "C",
+      "evidence_set": "E46"
+    },
+    {
+      "blind_id": "T-11FA2060",
+      "qid": "nq-dev-3406",
+      "condition": "D",
+      "evidence_set": "E46"
+    },
+    {
+      "blind_id": "T-ED769277",
+      "qid": "nq-dev-1440",
+      "condition": "A",
+      "evidence_set": "E66"
+    },
+    {
+      "blind_id": "T-2C6DB00C",
+      "qid": "nq-dev-1440",
+      "condition": "B",
+      "evidence_set": "E66"
+    },
+    {
+      "blind_id": "T-68D1E348",
+      "qid": "nq-dev-1440",
+      "condition": "C",
+      "evidence_set": "E66"
+    },
+    {
+      "blind_id": "T-A8972096",
+      "qid": "nq-dev-1440",
+      "condition": "D",
+      "evidence_set": "E66"
+    },
+    {
+      "blind_id": "T-DBC2FAD1",
+      "qid": "nq-dev-777",
+      "condition": "A",
+      "evidence_set": "E35"
+    },
+    {
+      "blind_id": "T-CDD7D87B",
+      "qid": "nq-dev-777",
+      "condition": "B",
+      "evidence_set": "E35"
+    },
+    {
+      "blind_id": "T-8205551B",
+      "qid": "nq-dev-777",
+      "condition": "C",
+      "evidence_set": "E35"
+    },
+    {
+      "blind_id": "T-F3835AE5",
+      "qid": "nq-dev-777",
+      "condition": "D",
+      "evidence_set": "E35"
+    },
+    {
+      "blind_id": "T-3B4575C2",
+      "qid": "nq-dev-938",
+      "condition": "A",
+      "evidence_set": "E14"
+    },
+    {
+      "blind_id": "T-D2CAB49F",
+      "qid": "nq-dev-938",
+      "condition": "B",
+      "evidence_set": "E14"
+    },
+    {
+      "blind_id": "T-6D37A0FE",
+      "qid": "nq-dev-938",
+      "condition": "C",
+      "evidence_set": "E14"
+    },
+    {
+      "blind_id": "T-130C8737",
+      "qid": "nq-dev-938",
+      "condition": "D",
+      "evidence_set": "E14"
+    },
+    {
+      "blind_id": "T-DE2FCA3A",
+      "qid": "nq-dev-3098",
+      "condition": "A",
+      "evidence_set": "E30"
+    },
+    {
+      "blind_id": "T-A54F0267",
+      "qid": "nq-dev-3098",
+      "condition": "B",
+      "evidence_set": "E30"
+    },
+    {
+      "blind_id": "T-661392F3",
+      "qid": "nq-dev-3098",
+      "condition": "C",
+      "evidence_set": "E30"
+    },
+    {
+      "blind_id": "T-C8DC0285",
+      "qid": "nq-dev-3098",
+      "condition": "D",
+      "evidence_set": "E30"
+    },
+    {
+      "blind_id": "T-C1329C5D",
+      "qid": "nq-dev-2253",
+      "condition": "A",
+      "evidence_set": "E33"
+    },
+    {
+      "blind_id": "T-831F3432",
+      "qid": "nq-dev-2253",
+      "condition": "B",
+      "evidence_set": "E33"
+    },
+    {
+      "blind_id": "T-F6917903",
+      "qid": "nq-dev-2253",
+      "condition": "C",
+      "evidence_set": "E33"
+    },
+    {
+      "blind_id": "T-5F19F3D1",
+      "qid": "nq-dev-2253",
+      "condition": "D",
+      "evidence_set": "E33"
+    },
+    {
+      "blind_id": "T-2281DE62",
+      "qid": "nq-dev-921",
+      "condition": "A",
+      "evidence_set": "E18"
+    },
+    {
+      "blind_id": "T-9A1F6C2C",
+      "qid": "nq-dev-921",
+      "condition": "B",
+      "evidence_set": "E18"
+    },
+    {
+      "blind_id": "T-1E25262D",
+      "qid": "nq-dev-921",
+      "condition": "C",
+      "evidence_set": "E18"
+    },
+    {
+      "blind_id": "T-B73D6AE5",
+      "qid": "nq-dev-921",
+      "condition": "D",
+      "evidence_set": "E18"
+    },
+    {
+      "blind_id": "T-D678228E",
+      "qid": "nq-dev-1626",
+      "condition": "A",
+      "evidence_set": "E36"
+    },
+    {
+      "blind_id": "T-F495FC7E",
+      "qid": "nq-dev-1626",
+      "condition": "B",
+      "evidence_set": "E36"
+    },
+    {
+      "blind_id": "T-C73F9D2A",
+      "qid": "nq-dev-1626",
+      "condition": "C",
+      "evidence_set": "E36"
+    },
+    {
+      "blind_id": "T-8B9BB11E",
+      "qid": "nq-dev-1626",
+      "condition": "D",
+      "evidence_set": "E36"
+    },
+    {
+      "blind_id": "T-60338ADB",
+      "qid": "nq-dev-361",
+      "condition": "A",
+      "evidence_set": "E22"
+    },
+    {
+      "blind_id": "T-0A0DCFE2",
+      "qid": "nq-dev-361",
+      "condition": "B",
+      "evidence_set": "E22"
+    },
+    {
+      "blind_id": "T-CC8FC14B",
+      "qid": "nq-dev-361",
+      "condition": "C",
+      "evidence_set": "E22"
+    },
+    {
+      "blind_id": "T-3C02729E",
+      "qid": "nq-dev-361",
+      "condition": "D",
+      "evidence_set": "E22"
+    },
+    {
+      "blind_id": "T-047C8AF7",
+      "qid": "nq-dev-31",
+      "condition": "A",
+      "evidence_set": "E83"
+    },
+    {
+      "blind_id": "T-4D43C516",
+      "qid": "nq-dev-31",
+      "condition": "B",
+      "evidence_set": "E83"
+    },
+    {
+      "blind_id": "T-B37AFEB9",
+      "qid": "nq-dev-31",
+      "condition": "C",
+      "evidence_set": "E83"
+    },
+    {
+      "blind_id": "T-C6EE7BC0",
+      "qid": "nq-dev-31",
+      "condition": "D",
+      "evidence_set": "E83"
+    },
+    {
+      "blind_id": "T-2F397FAD",
+      "qid": "nq-dev-273",
+      "condition": "A",
+      "evidence_set": "E23"
+    },
+    {
+      "blind_id": "T-72725563",
+      "qid": "nq-dev-273",
+      "condition": "B",
+      "evidence_set": "E23"
+    },
+    {
+      "blind_id": "T-FAB03198",
+      "qid": "nq-dev-273",
+      "condition": "C",
+      "evidence_set": "E23"
+    },
+    {
+      "blind_id": "T-EE3F75C9",
+      "qid": "nq-dev-273",
+      "condition": "D",
+      "evidence_set": "E23"
+    }
+  ]
+}

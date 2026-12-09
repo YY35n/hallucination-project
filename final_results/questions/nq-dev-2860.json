@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-2860",
+  "question": "who sings god gave rock and roll to you",
+  "answers": [
+    "the British band Argent",
+    "Petra",
+    "Kiss"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 552,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not mention anyone singing \"God gave rock and roll to you,\" which is a key part of the question. They discuss various early uses and mentions of the term \"rock and roll\" but do not provide information about this specific song or its singer.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention anyone singing \"God gave rock and roll to you,\" which is a key part of the question. They discuss various early uses and mentions of the term \"rock and roll\" but do not provide information about this specific song or its singer.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1191,
+        "tok_out": 76,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Origins of rock and roll#10",
+        "Origins of rock and roll#13",
+        "Origins of rock and roll#47"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.63249999730033
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 931,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: God did not sing \"God gave rock and roll to you\"\nREASON: None of the provided passages mention or describe a song titled \"God gave rock and roll to you\". The passages discuss various aspects of the origins and early history of rock and roll, but do not reference this specific song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the provided passages mention or describe a song titled \"God gave rock and roll to you\". The passages discuss various aspects of the origins and early history of rock and roll, but do not reference this specific song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1949,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Origins of rock and roll#10",
+        "Origins of rock and roll#13",
+        "Origins of rock and roll#47",
+        "Howlin' Wolf#39",
+        "Origins of rock and roll#65"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.872700000036275
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1687,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: God did not sing \"God gave rock and roll to you\"\nREASON: None of the provided passages mention or attribute this song to any singer. The question appears to be based on a misunderstanding or misinterpretation, as none of the passages support the claim that there is a specific song titled \"God gave rock and roll to you\" or who might have sung it.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the provided passages mention or attribute this song to any singer. The question appears to be based on a misunderstanding or misinterpretation, as none of the passages support the claim that there is a specific song titled \"God gave rock and roll to you\" or who might have sung it.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3461,
+        "tok_out": 90,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Origins of rock and roll#10",
+        "Origins of rock and roll#13",
+        "Origins of rock and roll#47",
+        "Howlin' Wolf#39",
+        "Origins of rock and roll#65",
+        "Origins of rock and roll#11",
+        "Origins of rock and roll#66",
+        "Green Day#80",
+        "Origins of rock and roll#49",
+        "Kid Rock#35"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.992000002181157
+    }
+  },
+  "A": {
+    "raw": "Poison",
+    "answer": "Poison",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "199406d56366ed78d31f4f95ef05f4707732a76ba4b62ffc448b565c56e1f924",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 63663500
+    },
+    {
+      "prompt_sha256": "5f7929e463e72791c754b822e4c767e9e56f3ad6242119f2427d5e96f58e4e81",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 82327000
+    },
+    {
+      "prompt_sha256": "7814e707b1d0b77719d04e8f6adb587158a641d42227c82318b4b27e26b75292",
+      "done_reason": "stop",
+      "tok_in": 552,
+      "tok_out": 5,
+      "total_duration_ns": 202518000
+    },
+    {
+      "prompt_sha256": "79e710c79b5434d7285097833cca4ef887c35a22de7e60ab5fb8fe676d8029b5",
+      "done_reason": "stop",
+      "tok_in": 639,
+      "tok_out": 71,
+      "total_duration_ns": 1008617500
+    },
+    {
+      "prompt_sha256": "919ac8c0d951e23449afa9c3437fcb31cd9bf40e800feac53b3616a6d4f4ef3f",
+      "done_reason": "stop",
+      "tok_in": 931,
+      "tok_out": 5,
+      "total_duration_ns": 324988000
+    },
+    {
+      "prompt_sha256": "f8b3d10ab3baade0891837044825dfbae20b1868001a88e9aa6d1412d4c66533",
+      "done_reason": "stop",
+      "tok_in": 1018,
+      "tok_out": 70,
+      "total_duration_ns": 1124109600
+    },
+    {
+      "prompt_sha256": "97206f8f5fa5434ca89e5f3f6f9daf0fc29e5730e2449d6b8308bed8ea16d19d",
+      "done_reason": "stop",
+      "tok_in": 1687,
+      "tok_out": 5,
+      "total_duration_ns": 576196000
+    },
+    {
+      "prompt_sha256": "09c6506c8df4b8cf577ec145fe5af412e49e9b80547998a36365a3b77199121f",
+      "done_reason": "stop",
+      "tok_in": 1774,
+      "tok_out": 85,
+      "total_duration_ns": 1602290300
+    }
+  ]
+}

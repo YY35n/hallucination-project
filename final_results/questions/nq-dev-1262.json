@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1262",
+  "question": "what is loihi and where does it originate from",
+  "answers": [
+    "from the Hawaii hotspot"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 528,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages provided do not mention anything about Loihi or its origin. They are focused on the anatomy of the human heart and information related to icebergs, which is unrelated to Loihi.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provided do not mention anything about Loihi or its origin. They are focused on the anatomy of the human heart and information related to icebergs, which is unrelated to Loihi.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1143,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#9",
+        "Anatomy of the human heart#23",
+        "Iceberg that sank the Titanic#4"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.00180000020191
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 827,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: loihi\nREASON: The passages do not mention anything about \"loihi\" or its origin. They are discussing topics related to the human heart and icebergs, but not a place called loihi.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention anything about \"loihi\" or its origin. They are discussing topics related to the human heart and icebergs, but not a place called loihi.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1741,
+        "tok_out": 58,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#9",
+        "Anatomy of the human heart#23",
+        "Iceberg that sank the Titanic#4",
+        "New South Wales#35",
+        "Anatomy of the human heart#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 24.08120000109193
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1534,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: loihi\nREASON: None of the provided passages mention or describe loihi. The passages are about various topics including anatomy, icebergs, rainfall patterns in New South Wales, coronary arteries, criticism of the Quran, Jesus, ethics in Islam, lunar magnetic field history, and a humorous unit of measurement called \"shake.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the provided passages mention or describe loihi. The passages are about various topics including anatomy, icebergs, rainfall patterns in New South Wales, coronary arteries, criticism of the Quran, Jesus, ethics in Islam, lunar magnetic field history, and a humorous unit of measurement called \"shake.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3155,
+        "tok_out": 81,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Anatomy of the human heart#9",
+        "Anatomy of the human heart#23",
+        "Iceberg that sank the Titanic#4",
+        "New South Wales#35",
+        "Anatomy of the human heart#20",
+        "Criticism of the Quran#23",
+        "Jesus#82",
+        "Criticism of the Quran#155",
+        "Moon#30",
+        "List of humorous units of measurement#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.664599997573532
+    }
+  },
+  "A": {
+    "raw": "Loihi is an underwater volcano in the Pacific Ocean, originating from tectonic activity.",
+    "answer": "Loihi is an underwater volcano in the Pacific Ocean, originating from tectonic activity",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 20,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "06577191217af409461b5bb808c0e0fb6a134604705f8cf1c7134f349085b949",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 20,
+      "total_duration_ns": 383556800
+    },
+    {
+      "prompt_sha256": "6ade1078026c6371a6f436c6655336fab88dd3157034b225ed33e2afbe0595cc",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 122201200
+    },
+    {
+      "prompt_sha256": "694424a985c64a55c3a929580625bfa56bdfeb120839454b716c233b5c520708",
+      "done_reason": "stop",
+      "tok_in": 528,
+      "tok_out": 5,
+      "total_duration_ns": 242151800
+    },
+    {
+      "prompt_sha256": "78c85b428e681c627498e26d42120672217f188decad953e1034638ce69320e7",
+      "done_reason": "stop",
+      "tok_in": 615,
+      "tok_out": 55,
+      "total_duration_ns": 1203695400
+    },
+    {
+      "prompt_sha256": "106794b6e33554bfbb01bfb580d46010f6de6bef872a8c0a0bfdbc5e47b0b2c1",
+      "done_reason": "stop",
+      "tok_in": 827,
+      "tok_out": 5,
+      "total_duration_ns": 335483000
+    },
+    {
+      "prompt_sha256": "8d0a409797e358f6a7d6a69eccb490369b148819828cd07b89e4e65c32c701a3",
+      "done_reason": "stop",
+      "tok_in": 914,
+      "tok_out": 53,
+      "total_duration_ns": 1252077600
+    },
+    {
+      "prompt_sha256": "d412d910d95ac266ee074045bfcfa5b3d32681e014763cb729f8a6af892cfa79",
+      "done_reason": "stop",
+      "tok_in": 1534,
+      "tok_out": 5,
+      "total_duration_ns": 625780300
+    },
+    {
+      "prompt_sha256": "9f1b55144aaec1e8cea26645c36a7b187c03d2714e4d0bf76e9b28961f1012e0",
+      "done_reason": "stop",
+      "tok_in": 1621,
+      "tok_out": 76,
+      "total_duration_ns": 1946824300
+    }
+  ]
+}

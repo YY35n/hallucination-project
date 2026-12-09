@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1626",
+  "question": "when did new york stop using the electric chair",
+  "answers": [
+    "1963",
+    "1972"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 521,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide a clear date when New York stopped using the electric chair, and they contradict each other regarding the timeline of its introduction. Passage [1] mentions that it was first used in 1890, while passage [3] indicates that New York instituted death by electrocution on January 1, 1888, which predates any mention of the",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a clear date when New York stopped using the electric chair, and they contradict each other regarding the timeline of its introduction. Passage [1] mentions that it was first used in 1890, while passage [3] indicates that New York instituted death by electrocution on January 1, 1888, which predates any mention of the",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1129,
+        "tok_out": 101,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Electric chair#0",
+        "Electric chair#23",
+        "William Kemmler#4"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.47050000107265
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 805,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict each other regarding when New York stopped using the electric chair.\nREASON: Passages [1] and [5] suggest that the electric chair was still in use as late as 1928, while Passage [3] mentions it being used for William Kemmler on January 1, 1888. There is no clear indication of when New York stopped using the electric chair based on these",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [5] suggest that the electric chair was still in use as late as 1928, while Passage [3] mentions it being used for William Kemmler on January 1, 1888. There is no clear indication of when New York stopped using the electric chair based on these",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1697,
+        "tok_out": 101,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Electric chair#0",
+        "Electric chair#23",
+        "William Kemmler#4",
+        "William Kemmler#5",
+        "Electric chair#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.53849999862723
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1522,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passage does not provide a clear date when New York stopped using the electric chair.\nREASON: The passages do not give any information about when New York stopped using the electric chair, instead they focus on its development and early uses.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not give any information about when New York stopped using the electric chair, instead they focus on its development and early uses.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3131,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Electric chair#0",
+        "Electric chair#23",
+        "William Kemmler#4",
+        "William Kemmler#5",
+        "Electric chair#20",
+        "Electric chair#16",
+        "Old Sparky#12",
+        "Old Sparky#10",
+        "Electric chair#21",
+        "Electric chair#19"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.49099999689497
+    }
+  },
+  "A": {
+    "raw": "2019",
+    "answer": "2019",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e853c608ca2f492e70f68cbea74956cb430ff576290d5f5ceb88c15eb10f9639",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 115474300
+    },
+    {
+      "prompt_sha256": "b13275f32f00cf867c5a88248e18614cb170192f8d3526526fd382a5d00a005f",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 112500100
+    },
+    {
+      "prompt_sha256": "b3f99bda302bb1206aaa70e4a8d943f3b735cc9424bbe31b89230726366d7855",
+      "done_reason": "stop",
+      "tok_in": 521,
+      "tok_out": 5,
+      "total_duration_ns": 229392900
+    },
+    {
+      "prompt_sha256": "6b0bf45e5c594f3fb0071d068619acdaca38975c3cc2e9e675daf35829f0cc4d",
+      "done_reason": "length",
+      "tok_in": 608,
+      "tok_out": 96,
+      "total_duration_ns": 1851916000
+    },
+    {
+      "prompt_sha256": "c5f12e545645425637d4e767c71975a65bd0a012ff84b92f0ef7eb23cec29ffd",
+      "done_reason": "stop",
+      "tok_in": 805,
+      "tok_out": 5,
+      "total_duration_ns": 306370700
+    },
+    {
+      "prompt_sha256": "e0f58a313f73b1f6fe7ff8c37a0790c2614596cbf352fc190c71f58646bbdde4",
+      "done_reason": "length",
+      "tok_in": 892,
+      "tok_out": 96,
+      "total_duration_ns": 1961390600
+    },
+    {
+      "prompt_sha256": "f9644e7266348185479a86dcddae8627a454dc68970eeadcf8ecfa878f3c1160",
+      "done_reason": "stop",
+      "tok_in": 1522,
+      "tok_out": 5,
+      "total_duration_ns": 546629600
+    },
+    {
+      "prompt_sha256": "2ec09b6d1e47a914052e970354cc168773b49fca3b72dcf140915a95130a7364",
+      "done_reason": "stop",
+      "tok_in": 1609,
+      "tok_out": 57,
+      "total_duration_ns": 1543898600
+    }
+  ]
+}

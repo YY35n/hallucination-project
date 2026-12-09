@@ -1,0 +1,43 @@
+{
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "3.1B",
+    "quantization_level": "Q4_K_M"
+  },
+  "ollama_version": "0.6.7",
+  "platform": "Windows 11",
+  "python": "3.12.16",
+  "packages": {
+    "requests": "2.32.3",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4"
+  },
+  "n": 100,
+  "sampling_seed": 42,
+  "depths": [
+    3,
+    5,
+    10
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 4096
+  },
+  "answer_token_limit": 32,
+  "checker_token_limit": 96,
+  "sha256_lf": {
+    "data/NQ-open.dev.jsonl": "f15567f38099f3615f5b8a685c0aef449c11ad90d3da3735e8d1b98115b40616",
+    "results/corpus.jsonl": "8c131b0aff133c66831165ad99c7f5296d9581bebb291366e900f69e79c8db32",
+    "results/records.jsonl": "3e5a022899cc395a7b41bb95e09f445c0a63117936f3c1ef71332e5242381329",
+    "run_experiment.py": "596e1d28f30b5c62fc92920a410021c5583317fc8cfcb1480130968d1bae5d19",
+    "run_final.py": "f9972b371db42937380fac349b486cb07bd681c82f4084bb9c6724c88f22c3b4"
+  }
+}

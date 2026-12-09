@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-241",
+  "question": "what size engine does a 2005 honda civic have",
+  "answers": [
+    "1169 cc"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 581,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages do not provide information about the engine size of a 2005 Honda Civic.\nREASON: The provided Wikipedia passages are focused on different aspects and models of Honda vehicles, such as the Accord and N series cars. There is no specific mention of the engine sizes for any particular year or model in these passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The provided Wikipedia passages are focused on different aspects and models of Honda vehicles, such as the Accord and N series cars. There is no specific mention of the engine sizes for any particular year or model in these passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1249,
+        "tok_out": 81,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Honda Accord#11",
+        "Honda Accord#5",
+        "Honda Accord#100"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.811800001974916
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 883,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: I don't know\nREASON: The provided passages do not specify the engine size of a 2005 Honda Civic.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The provided passages do not specify the engine size of a 2005 Honda Civic.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1853,
+        "tok_out": 41,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Honda Accord#11",
+        "Honda Accord#5",
+        "Honda Accord#100",
+        "Honda Accord#6",
+        "Honda Civic (eleventh generation)#10"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.46499999941443
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1720,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: I don't know\nREASON: The passages do not provide information about the engine size of a 2005 Honda Civic.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages do not provide information about the engine size of a 2005 Honda Civic.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3527,
+        "tok_out": 42,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Honda Accord#11",
+        "Honda Accord#5",
+        "Honda Accord#100",
+        "Honda Accord#6",
+        "Honda Civic (eleventh generation)#10",
+        "Honda Civic (eleventh generation)#9",
+        "Honda Civic (eleventh generation)#4",
+        "Honda Civic (eleventh generation)#21",
+        "Honda CR-V#21",
+        "Honda Civic (eleventh generation)#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 29.059299999062205
+    }
+  },
+  "A": {
+    "raw": "1.3L or 1.6L",
+    "answer": "1.3L or 1.6L",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 11,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "0cd2f5db5405c47c16966bcbad77e7d19b9531939b3d0c3a54b9b91f1a794b70",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 11,
+      "total_duration_ns": 160194300
+    },
+    {
+      "prompt_sha256": "72da6a09aeab0ebc141659b1419e08b25f98b8aee8a909c300cd58c845784cd1",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 5,
+      "total_duration_ns": 86608500
+    },
+    {
+      "prompt_sha256": "568f48344c52819c9b2db9b5d55c590eb481c59ed00bcc53f9dd7961503e6f91",
+      "done_reason": "stop",
+      "tok_in": 581,
+      "tok_out": 5,
+      "total_duration_ns": 229083800
+    },
+    {
+      "prompt_sha256": "036e7446cd6949873d891bb370b687ce4e2b848c980fe02b59ffa83a55b59499",
+      "done_reason": "stop",
+      "tok_in": 668,
+      "tok_out": 76,
+      "total_duration_ns": 1164212200
+    },
+    {
+      "prompt_sha256": "fbc3b9c7b8aa6c10444c0789258e8e7b437b87563b3efe3ce5204029151c89bd",
+      "done_reason": "stop",
+      "tok_in": 883,
+      "tok_out": 5,
+      "total_duration_ns": 302089600
+    },
+    {
+      "prompt_sha256": "13f273b0e6d3395e4943b0ea9786d8c33699e2c139d2eb2a2158ed3aba83ba2b",
+      "done_reason": "stop",
+      "tok_in": 970,
+      "tok_out": 36,
+      "total_duration_ns": 737452900
+    },
+    {
+      "prompt_sha256": "64a1fd86d7bb7fd9e5beefd5eec1f0b43ddf11e4f3f66d73709edc7f0d920b1a",
+      "done_reason": "stop",
+      "tok_in": 1720,
+      "tok_out": 5,
+      "total_duration_ns": 609966000
+    },
+    {
+      "prompt_sha256": "5371a3b5739b9c0c465f77048b4cb21dd86b132472acc9633be8c9a0541df791",
+      "done_reason": "stop",
+      "tok_in": 1807,
+      "tok_out": 37,
+      "total_duration_ns": 1039652400
+    }
+  ]
+}

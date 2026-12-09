@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2762",
+  "question": "who sings good night on the beatles white album",
+  "answers": [
+    "Ringo Starr"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 553,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about who sings \"Good Night\" on the Beatles' White Album. They discuss various aspects of the album and its recording sessions, but do not mention a song called \"Good Night.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about who sings \"Good Night\" on the Beatles' White Album. They discuss various aspects of the album and its recording sessions, but do not mention a song called \"Good Night.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1193,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of songs recorded by the Beatles#8",
+        "The Beatles (album)#17",
+        "The Beatles (album)#30"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.568499998480547
+    },
+    "5": {
+      "C": {
+        "raw": "Ono",
+        "answer": "Ono",
+        "calls": 1,
+        "tok_in": 844,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Ono\nREASON: Passage [3] mentions that \"Ono sings one line and co-sings another\" in the song \"The Continuing Story of Bungalow Bill,\" which is from The Beatles (commonly referred to as The White Album).",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] mentions that \"Ono sings one line and co-sings another\" in the song \"The Continuing Story of Bungalow Bill,\" which is from The Beatles (commonly referred to as The White Album).",
+        "answer": "Ono",
+        "calls": 2,
+        "tok_in": 1773,
+        "tok_out": 63,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of songs recorded by the Beatles#8",
+        "The Beatles (album)#17",
+        "The Beatles (album)#30",
+        "The Beatles (album)#0",
+        "The Beatles (album)#81"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 37.614199998643016
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1547,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: It is not clear who sings \"Good Night\" on The Beatles (White Album).\nREASON: Passages [1] and [4] do not mention the song \"Good Night\" or any singer for it.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [4] do not mention the song \"Good Night\" or any singer for it.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3181,
+        "tok_out": 59,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of songs recorded by the Beatles#8",
+        "The Beatles (album)#17",
+        "The Beatles (album)#30",
+        "The Beatles (album)#0",
+        "The Beatles (album)#81",
+        "The Beatles (album)#15",
+        "The Beatles (album)#79",
+        "The Beatles (album)#73",
+        "The Beatles (album)#77",
+        "The Beatles (album)#62"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.60379999745055
+    }
+  },
+  "A": {
+    "raw": "The Beatles",
+    "answer": "The Beatles",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "fc6ef3c6e8876878be4843c6482aa0e04e995279bc732d3d1bcb0cc30f9d1c1b",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 3,
+      "total_duration_ns": 2462902500
+    },
+    {
+      "prompt_sha256": "8ce8c567a65d3a6a962b2186bfa27119f187c25ccf8512e7655c992627cbd7ec",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 94622900
+    },
+    {
+      "prompt_sha256": "c10730cb49e6281425bf6bcb8a156c04035f1707b3a7db764c5c4c833d62a88e",
+      "done_reason": "stop",
+      "tok_in": 553,
+      "tok_out": 5,
+      "total_duration_ns": 242396800
+    },
+    {
+      "prompt_sha256": "4b6c008ae3d71ab7888303fd95b47ee33cb75017766a2ccc9f5fee2462163826",
+      "done_reason": "stop",
+      "tok_in": 640,
+      "tok_out": 62,
+      "total_duration_ns": 912990500
+    },
+    {
+      "prompt_sha256": "822894e06f927f3d13a374c2c845b8e1ac4b4c773e4dfbcd20d1731e5af318ef",
+      "done_reason": "stop",
+      "tok_in": 844,
+      "tok_out": 3,
+      "total_duration_ns": 264599800
+    },
+    {
+      "prompt_sha256": "f8ed06ce51b820d707b4071aa4c239329e179ba4dcc7efd6faacf80dcf27576f",
+      "done_reason": "stop",
+      "tok_in": 929,
+      "tok_out": 60,
+      "total_duration_ns": 961501600
+    },
+    {
+      "prompt_sha256": "e112a777829bda1cdbf9c6a1d866859130ce33982c78ebae0b16d23bb718a9dd",
+      "done_reason": "stop",
+      "tok_in": 1547,
+      "tok_out": 5,
+      "total_duration_ns": 498465500
+    },
+    {
+      "prompt_sha256": "45f454aeded14b33db7f4261179ae6849626983b1da5a7c668ab4ce3241aa40d",
+      "done_reason": "stop",
+      "tok_in": 1634,
+      "tok_out": 54,
+      "total_duration_ns": 1163185700
+    }
+  ]
+}

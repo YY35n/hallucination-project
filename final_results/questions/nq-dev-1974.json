@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1974",
+  "question": "who played mary in christmas with the kranks",
+  "answers": [
+    "Felicity Huffman"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 503,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Jamie Lee Curtis\nREASON: The passages mention that (Jamie Lee Curtis) starred in the Christmas comedy film Christmas with the Kranks, indicating she played Mary in the movie.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that (Jamie Lee Curtis) starred in the Christmas comedy film Christmas with the Kranks, indicating she played Mary in the movie.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1093,
+        "tok_out": 51,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kelly Curtis#4",
+        "Jamie Lee Curtis#18",
+        "Kelly Curtis#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.201299997395836
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 823,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not mention who played the role of Mary in \"Christmas with the Kranks.\" They provide information about Jamie Lee Curtis's career and personal life, but do not specify her performance in this film.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention who played the role of Mary in \"Christmas with the Kranks.\" They provide information about Jamie Lee Curtis's career and personal life, but do not specify her performance in this film.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1733,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kelly Curtis#4",
+        "Jamie Lee Curtis#18",
+        "Kelly Curtis#3",
+        "Jamie Lee Curtis#2",
+        "Biblical Magi#42"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.285499998251908
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1683,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: Passages [2] and [3] do not provide any information about who played Mary in Christmas with the Kranks. They focus on Jamie Lee Curtis's career and personal life, but do not mention a character named Mary or her role in the film.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [2] and [3] do not provide any information about who played Mary in Christmas with the Kranks. They focus on Jamie Lee Curtis's career and personal life, but do not mention a character named Mary or her role in the film.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3453,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kelly Curtis#4",
+        "Jamie Lee Curtis#18",
+        "Kelly Curtis#3",
+        "Jamie Lee Curtis#2",
+        "Biblical Magi#42",
+        "Grinch#15",
+        "Grinch#16",
+        "List of Christmas films#1",
+        "Grinch#18",
+        "Grinch#13"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 16.92209999964689
+    }
+  },
+  "A": {
+    "raw": "Emily Watson",
+    "answer": "Emily Watson",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "df55f7a291093996d9b1eb5d93259a6a5180eec1d1d5c46ecacd5d8fb9fd37a9",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 81084400
+    },
+    {
+      "prompt_sha256": "8216cbe3e9f970c6b6b79963e6d921ea157b589477d63a2534207ef9594c80a4",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 109912600
+    },
+    {
+      "prompt_sha256": "ca9138063099d3950d458c330c1cab00b892a7e46dbae7507ab337f7a0c0df8d",
+      "done_reason": "stop",
+      "tok_in": 503,
+      "tok_out": 5,
+      "total_duration_ns": 216854100
+    },
+    {
+      "prompt_sha256": "55be80751a7b4d931a379f381a811d03046c10807d40b458271f7d6ca974d68a",
+      "done_reason": "stop",
+      "tok_in": 590,
+      "tok_out": 46,
+      "total_duration_ns": 1000630000
+    },
+    {
+      "prompt_sha256": "7ebce9c7e4297a4a34f601c62213f91c7eadb3ca66e31b856d187625106bccd3",
+      "done_reason": "stop",
+      "tok_in": 823,
+      "tok_out": 5,
+      "total_duration_ns": 343582400
+    },
+    {
+      "prompt_sha256": "e721b22f5df1d5b14c6672827d09b212903f8ab2b5b57ac64d1d254201f67a8f",
+      "done_reason": "stop",
+      "tok_in": 910,
+      "tok_out": 60,
+      "total_duration_ns": 1348894200
+    },
+    {
+      "prompt_sha256": "822b6a2eb7a30047e410317e0f0cddc070d0adb658e072d9a1d62c2226b159b9",
+      "done_reason": "stop",
+      "tok_in": 1683,
+      "tok_out": 5,
+      "total_duration_ns": 633280100
+    },
+    {
+      "prompt_sha256": "18531beffe298c3c6a84fbaf94be3ed647f94a96e801269a4a66fcc8d8390673",
+      "done_reason": "stop",
+      "tok_in": 1770,
+      "tok_out": 70,
+      "total_duration_ns": 1912184500
+    }
+  ]
+}

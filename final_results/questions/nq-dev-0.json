@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-0",
+  "question": "when was the last time anyone was on the moon",
+  "answers": [
+    "14 December 1972 UTC",
+    "December 1972"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 529,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about when the last time anyone was on the moon, nor do they mention anything related to George Washington or the first president. They focus on Keith Moon's life and death in rock music.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the last time anyone was on the moon, nor do they mention anything related to George Washington or the first president. They focus on Keith Moon's life and death in rock music.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1145,
+        "tok_out": 68,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Keith Moon#48",
+        "Keith Moon#69",
+        "Keith Moon#45"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.40720000109286
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 803,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when anyone was on the moon. They discuss Keith Moon's life, his drumming style, and events related to him but do not mention anything about lunar missions or astronauts.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when anyone was on the moon. They discuss Keith Moon's life, his drumming style, and events related to him but do not mention anything about lunar missions or astronauts.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1693,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Keith Moon#48",
+        "Keith Moon#69",
+        "Keith Moon#45",
+        "Keith Moon#53",
+        "Keith Moon#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.668600001750747
+    },
+    "10": {
+      "C": {
+        "raw": "1976",
+        "answer": "1976",
+        "calls": 1,
+        "tok_in": 1577,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 1976\nREASON: Passages [3] and [6] mention that the last dedicated U.S. lunar probe until 1976 was in 1974, and the Soviet Union continued sending robotic missions to the Moon until 1976.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [3] and [6] mention that the last dedicated U.S. lunar probe until 1976 was in 1974, and the Soviet Union continued sending robotic missions to the Moon until 1976.",
+        "answer": "1976",
+        "calls": 2,
+        "tok_in": 3242,
+        "tok_out": 74,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Keith Moon#48",
+        "Keith Moon#69",
+        "Keith Moon#45",
+        "Keith Moon#53",
+        "Keith Moon#12",
+        "Moon#100",
+        "Moon#99",
+        "Once Upon a Time in Hollywood#124",
+        "Once Upon a Studio#6",
+        "Transformers: Dark of the Moon#44"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 20.259100001567276
+    }
+  },
+  "A": {
+    "raw": "2018",
+    "answer": "2018",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "1972",
+    "answer": "1972",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9d178311162d91eb36046f5aa7e21a4fd5adb58b27f9741195d755e63cac34eb",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 5,
+      "total_duration_ns": 120956000
+    },
+    {
+      "prompt_sha256": "468720de8b700ebc4ea0d102b33b6fcb29cb709d14f093737f24b409429a9110",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 120123900
+    },
+    {
+      "prompt_sha256": "16d6816dadf802231c646041c45fcec7b61fa01fc3b0ce26a16fe6fc4fd95aa1",
+      "done_reason": "stop",
+      "tok_in": 529,
+      "tok_out": 5,
+      "total_duration_ns": 237553200
+    },
+    {
+      "prompt_sha256": "fd7cc525fb51de5127a582a3a6b870510da01fee6f84967fb61deb58897f8639",
+      "done_reason": "stop",
+      "tok_in": 616,
+      "tok_out": 63,
+      "total_duration_ns": 1309431700
+    },
+    {
+      "prompt_sha256": "9e914e016d3a2579854fa27714667f4f4a3528c44ad11e20d8a134039151e5d5",
+      "done_reason": "stop",
+      "tok_in": 803,
+      "tok_out": 5,
+      "total_duration_ns": 329793700
+    },
+    {
+      "prompt_sha256": "75f4e6f9a4d35b2c136f7f4757538999762528692458e3613b934d94f19ed263",
+      "done_reason": "stop",
+      "tok_in": 890,
+      "tok_out": 57,
+      "total_duration_ns": 1322354600
+    },
+    {
+      "prompt_sha256": "9f1c31a8f090557106cf14a1d470e2c299e703fcf3deb3ce0f58b211826b0129",
+      "done_reason": "stop",
+      "tok_in": 1577,
+      "tok_out": 5,
+      "total_duration_ns": 624773400
+    },
+    {
+      "prompt_sha256": "c51b6c2ad64c0caeff560ffde56df27b80fafed8bf9a17150b62d3c9cee0380b",
+      "done_reason": "stop",
+      "tok_in": 1665,
+      "tok_out": 69,
+      "total_duration_ns": 1880086900
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-19",
+  "question": "what age do you need to be to buy a bb gun",
+  "answers": [
+    "18"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "18",
+        "answer": "18",
+        "calls": 1,
+        "tok_in": 494,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: No specific age is mentioned for buying BB guns in the given passages.\nREASON: The passages discuss various gun laws and regulations but do not specify an exact age requirement for purchasing BB guns.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages discuss various gun laws and regulations but do not specify an exact age requirement for purchasing BB guns.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1074,
+        "tok_out": 51,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Gun laws in New York#34",
+        "Airsoft#28",
+        "Gun laws in New York#31"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 27.35970000139787
+    },
+    "5": {
+      "C": {
+        "raw": "21",
+        "answer": "21",
+        "calls": 1,
+        "tok_in": 776,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: No specific age is mentioned for buying BB guns in any of the provided passages.\nREASON: The passages discuss various aspects of gun laws and regulations, including different types of firearms like semi-automatic rifles and airsoft guns, but do not specify an exact minimum age requirement for purchasing BB guns.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages discuss various aspects of gun laws and regulations, including different types of firearms like semi-automatic rifles and airsoft guns, but do not specify an exact minimum age requirement for purchasing BB guns.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1638,
+        "tok_out": 71,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Gun laws in New York#34",
+        "Airsoft#28",
+        "Gun laws in New York#31",
+        "Gun laws in New York#3",
+        "Airsoft#30"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 25.253200001316145
+    },
+    "10": {
+      "C": {
+        "raw": "18",
+        "answer": "18",
+        "calls": 1,
+        "tok_in": 1537,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 18\nREASON: Passage [7] states \"In the rest of the state, adults 18 years of age or older can purchase long guns (rifles & shotguns) without a permit\", which implies that BB guns are also subject to this age restriction.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [7] states \"In the rest of the state, adults 18 years of age or older can purchase long guns (rifles & shotguns) without a permit\", which implies that BB guns are also subject to this age restriction.",
+        "answer": "18",
+        "calls": 2,
+        "tok_in": 3160,
+        "tok_out": 70,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Gun laws in New York#34",
+        "Airsoft#28",
+        "Gun laws in New York#31",
+        "Gun laws in New York#3",
+        "Airsoft#30",
+        "Big Brother (franchise)#57",
+        "Pensions in the Netherlands#5",
+        "Gun laws in New York#30",
+        "West Side Story (2021 film)#50",
+        "Not in This Lifetime... Tour#23"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.409599999169586
+    }
+  },
+  "A": {
+    "raw": "16",
+    "answer": "16",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "16",
+    "answer": "16",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e042179cb7d9f19357eaf5db9edda3f315776cff532c91e5e914aef84855da23",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 3,
+      "total_duration_ns": 65947200
+    },
+    {
+      "prompt_sha256": "9ed271377fe154e4cdd39cd5ae55c053e6ba86e1ff47604ef69ae6e39034b02d",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 3,
+      "total_duration_ns": 66267400
+    },
+    {
+      "prompt_sha256": "a128bdacbe29cc2c8225df803833efdf59e6e1231cfc9439b09e93596c9ad516",
+      "done_reason": "stop",
+      "tok_in": 494,
+      "tok_out": 3,
+      "total_duration_ns": 179109700
+    },
+    {
+      "prompt_sha256": "4fef780aef0f1c9d2d4ab8e2f06f073bdd514618ffc7d5dc868ecea2bd06634a",
+      "done_reason": "stop",
+      "tok_in": 580,
+      "tok_out": 48,
+      "total_duration_ns": 801886300
+    },
+    {
+      "prompt_sha256": "023a74705bfbee7794dabe3339743354104b2fae76da4055e937b667dee56a14",
+      "done_reason": "stop",
+      "tok_in": 776,
+      "tok_out": 3,
+      "total_duration_ns": 285577600
+    },
+    {
+      "prompt_sha256": "39f6fa1d7d17303d9322bb45e1f8e59632b08d353c0ae79834ef16a4e8acdaa0",
+      "done_reason": "stop",
+      "tok_in": 862,
+      "tok_out": 68,
+      "total_duration_ns": 1142449200
+    },
+    {
+      "prompt_sha256": "a1791d7e511eb3c8825bd6f1963435f4fa5093650a7d9b2feab0665f761c1ab0",
+      "done_reason": "stop",
+      "tok_in": 1537,
+      "tok_out": 3,
+      "total_duration_ns": 545259700
+    },
+    {
+      "prompt_sha256": "2521fec76e05a01d0d67558a337cd5e46f2c88dd26bca4176eae1d6ae64240a5",
+      "done_reason": "stop",
+      "tok_in": 1623,
+      "tok_out": 67,
+      "total_duration_ns": 1387310000
+    }
+  ]
+}

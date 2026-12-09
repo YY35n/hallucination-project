@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2683",
+  "question": "when did lord howe island became a world heritage site",
+  "answers": [
+    "in 1982",
+    "1982"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 508,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: July 2010\nREASON: The passages do not provide any information about when Lord Howe Island became a World Heritage Site, nor do they mention the year 2010. Passage [1] is about local government in New South Wales and does not contain relevant information.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when Lord Howe Island became a World Heritage Site, nor do they mention the year 2010. Passage [1] is about local government in New South Wales and does not contain relevant information.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1103,
+        "tok_out": 74,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "New South Wales#46",
+        "Cockatoo Island#2",
+        "New South Wales#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 32.28780000063125
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 810,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 2010\nREASON: Passage [1] mentions that Cockatoo Island was proclaimed a World Heritage Site in July 2010, but there is no mention of Lord Howe Island becoming a World Heritage Site. The draft answer incorrectly suggests when Cockatoo Island became a World Heritage Site instead of addressing the question about Lord Howe Island.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions that Cockatoo Island was proclaimed a World Heritage Site in July 2010, but there is no mention of Lord Howe Island becoming a World Heritage Site. The draft answer incorrectly suggests when Cockatoo Island became a World Heritage Site instead of addressing the question about Lord Howe Island.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1707,
+        "tok_out": 88,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "New South Wales#46",
+        "Cockatoo Island#2",
+        "New South Wales#1",
+        "New South Wales#2",
+        "Cockatoo Island#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.31080000073416
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1560,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when Lord Howe Island became a World Heritage Site. They only mention that Lord Howe Island remains part of New South Wales and are focused on different aspects such as local government, emergency services, history, and heritage listings.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when Lord Howe Island became a World Heritage Site. They only mention that Lord Howe Island remains part of New South Wales and are focused on different aspects such as local government, emergency services, history, and heritage listings.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3207,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "New South Wales#46",
+        "Cockatoo Island#2",
+        "New South Wales#1",
+        "New South Wales#2",
+        "Cockatoo Island#1",
+        "Cockatoo Island#15",
+        "Norfolk Island#79",
+        "Norfolk Island#52",
+        "Norfolk Island#0",
+        "Cockatoo Island#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.48149999874295
+    }
+  },
+  "A": {
+    "raw": "2018",
+    "answer": "2018",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e3b6bc95482f6c1df43352e58afb2e0f50fa472aa91207b7f5c8514e927e6423",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 5,
+      "total_duration_ns": 93820800
+    },
+    {
+      "prompt_sha256": "7aca1af5ef43a4ecb9c6525f88c4a00e1ce7ef007679fdb0de3bb147daecc71f",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 86373800
+    },
+    {
+      "prompt_sha256": "d19ad8647455525261c3feebcf9ae6d37a676b6188852cb69518350a3b729874",
+      "done_reason": "stop",
+      "tok_in": 508,
+      "tok_out": 5,
+      "total_duration_ns": 190152200
+    },
+    {
+      "prompt_sha256": "e53cf0aaeab89db3a8bb2fddbab3ccfd71db3cdc8729fba84ef0ddf3cb3dfb3b",
+      "done_reason": "stop",
+      "tok_in": 595,
+      "tok_out": 69,
+      "total_duration_ns": 1000732100
+    },
+    {
+      "prompt_sha256": "2aea09b0647ff5089e193db8e06c6471c181a14c064c74b47856ca8af6313c6c",
+      "done_reason": "stop",
+      "tok_in": 810,
+      "tok_out": 5,
+      "total_duration_ns": 280406500
+    },
+    {
+      "prompt_sha256": "970dac25c037603453e0148e40be0a45f227208ba0fb43a97a7fba2a1b53ae69",
+      "done_reason": "stop",
+      "tok_in": 897,
+      "tok_out": 83,
+      "total_duration_ns": 1263728600
+    },
+    {
+      "prompt_sha256": "5c3fec88c5c44d379046b3b4d0074d880d15cc527953fc837ce23cd7201a2f61",
+      "done_reason": "stop",
+      "tok_in": 1560,
+      "tok_out": 5,
+      "total_duration_ns": 587020800
+    },
+    {
+      "prompt_sha256": "ec8c06f4aafd499b96e3d2692f2baa719db52e62619e27fe7d2e2c7c5f1f97e0",
+      "done_reason": "stop",
+      "tok_in": 1647,
+      "tok_out": 65,
+      "total_duration_ns": 1387241200
+    }
+  ]
+}

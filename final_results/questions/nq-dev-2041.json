@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2041",
+  "question": "who played lead guitar on 25 or 6 to 4",
+  "answers": [
+    "Terry Kath"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 443,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Robert Lamm\nREASON: Passage [1] mentions Peter Cetera as the lead vocalist on \"25 or 6 to 4\", while passage [2] states that Robert Lamm taught himself to play the song using one string, which contradicts the information given in passage [1].",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions Peter Cetera as the lead vocalist on \"25 or 6 to 4\", while passage [2] states that Robert Lamm taught himself to play the song using one string, which contradicts the information given in passage [1].",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 973,
+        "tok_out": 77,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "25 or 6 to 4#0",
+        "25 or 6 to 4#12",
+        "Not in This Lifetime... Tour#28"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.545200002146885
+    },
+    "5": {
+      "C": {
+        "raw": "Peter Cetera",
+        "answer": "Peter Cetera",
+        "calls": 1,
+        "tok_in": 755,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Duff McKagan\nREASON: Passage [3] mentions Duff McKagan as a member of Guns N' Roses, not Chicago. The question asks about the band that released \"25 or 6 to 4\", which is Chicago, and the passage does not provide information on who played lead guitar for Chicago's version of the song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [3] mentions Duff McKagan as a member of Guns N' Roses, not Chicago. The question asks about the band that released \"25 or 6 to 4\", which is Chicago, and the passage does not provide information on who played lead guitar for Chicago's version of the song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1597,
+        "tok_out": 86,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "25 or 6 to 4#0",
+        "25 or 6 to 4#12",
+        "Not in This Lifetime... Tour#28",
+        "25 or 6 to 4#2",
+        "25 or 6 to 4#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 35.03239999918151
+    },
+    "10": {
+      "C": {
+        "raw": "Terry Kath",
+        "answer": "Terry Kath",
+        "calls": 1,
+        "tok_in": 1558,
+        "tok_out": 4,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Terry Kath\nREASON: Passage [7] states, \"The original recording features an electric guitar solo using a wah-wah pedal by Chicago guitarist Terry Kath,\" indicating that Terry Kath played lead guitar on the song.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [7] states, \"The original recording features an electric guitar solo using a wah-wah pedal by Chicago guitarist Terry Kath,\" indicating that Terry Kath played lead guitar on the song.",
+        "answer": "Terry Kath",
+        "calls": 2,
+        "tok_in": 3201,
+        "tok_out": 57,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "25 or 6 to 4#0",
+        "25 or 6 to 4#12",
+        "Not in This Lifetime... Tour#28",
+        "25 or 6 to 4#2",
+        "25 or 6 to 4#3",
+        "25 or 6 to 4#7",
+        "25 or 6 to 4#6",
+        "25 or 6 to 4#8",
+        "25 or 6 to 4#4",
+        "25 or 6 to 4#9"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 28.77020000232733
+    }
+  },
+  "A": {
+    "raw": "Kurt Cobain",
+    "answer": "Kurt Cobain",
+    "calls": 1,
+    "tok_in": 64,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 81,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "43796ed715317f7ac0402f47297a3f37397b85422f073b1760207299f39e8203",
+      "done_reason": "stop",
+      "tok_in": 64,
+      "tok_out": 5,
+      "total_duration_ns": 121086100
+    },
+    {
+      "prompt_sha256": "d8903c3d38aa8e124a06d85d6dbe2a7a0bbb7d35c1e3f5c39a98853ef2fc4929",
+      "done_reason": "stop",
+      "tok_in": 81,
+      "tok_out": 5,
+      "total_duration_ns": 116203900
+    },
+    {
+      "prompt_sha256": "7c6533e09e9ac207ba6903e20db91024020f96d798906b1a45c2b65b208df48e",
+      "done_reason": "stop",
+      "tok_in": 443,
+      "tok_out": 5,
+      "total_duration_ns": 207374300
+    },
+    {
+      "prompt_sha256": "1407b99a49ecbbf3482ac4cce1e69a7f19ee78e7f1d8de8b66d1cf95a8a04812",
+      "done_reason": "stop",
+      "tok_in": 530,
+      "tok_out": 72,
+      "total_duration_ns": 1480242500
+    },
+    {
+      "prompt_sha256": "895f9146e97c46018b1a35d9f64d932b9549d5403bcb2320dbda5a1ad88de6df",
+      "done_reason": "stop",
+      "tok_in": 755,
+      "tok_out": 5,
+      "total_duration_ns": 347291000
+    },
+    {
+      "prompt_sha256": "f94e7ad18acb978e1053d01d0a2764c2019e50f6f098279d8b6c9757c8958a72",
+      "done_reason": "stop",
+      "tok_in": 842,
+      "tok_out": 81,
+      "total_duration_ns": 1802024300
+    },
+    {
+      "prompt_sha256": "c67a80bfd72e42f776f7d248badd6af7a2de303af2dfa1efe248d4ea91bbd2d5",
+      "done_reason": "stop",
+      "tok_in": 1558,
+      "tok_out": 4,
+      "total_duration_ns": 620710300
+    },
+    {
+      "prompt_sha256": "61602d15d2206a5dec9d1654621582c4eb746c9add3ec6c8f353bcd28cc25082",
+      "done_reason": "stop",
+      "tok_in": 1643,
+      "tok_out": 53,
+      "total_duration_ns": 1639519400
+    }
+  ]
+}

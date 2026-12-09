@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1736",
+  "question": "where is the largest salt mine in the us",
+  "answers": [
+    "Western New York",
+    "Central New York"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Retsof, New York",
+        "answer": "Retsof, New York",
+        "calls": 1,
+        "tok_in": 581,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Retsof, New York\nREASON: The passages do not support that Retsof, New York is the largest salt mine in the US. Instead, they mention it as a significant salt mine but do not provide information about its size relative to other mines in the United States. Passage [1] discusses the Khewra Salt Mine in Pakistan, which is much larger than any mentioned in the Retsof passage.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not support that Retsof, New York is the largest salt mine in the US. Instead, they mention it as a significant salt mine but do not provide information about its size relative to other mines in the United States. Passage [1] discusses the Khewra Salt Mine in Pakistan, which is much larger than any mentioned in the Retsof passage.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1251,
+        "tok_out": 103,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Khewra Salt Mine#0",
+        "Retsof, New York#3",
+        "Khewra Salt Mine#4"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 16.869400002178736
+    },
+    "5": {
+      "C": {
+        "raw": "Retsof, New York",
+        "answer": "Retsof, New York",
+        "calls": 1,
+        "tok_in": 904,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Retsof, New York\nREASON: The passages do not support that Retsof, New York is the largest salt mine in the US. Instead, they mention it as a significant salt mine but do not provide information about its size relative to other mines in the United States.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not support that Retsof, New York is the largest salt mine in the US. Instead, they mention it as a significant salt mine but do not provide information about its size relative to other mines in the United States.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1897,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Khewra Salt Mine#0",
+        "Retsof, New York#3",
+        "Khewra Salt Mine#4",
+        "Khewra Salt Mine#1",
+        "Khewra Salt Mine#11"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.7143999976106
+    },
+    "10": {
+      "C": {
+        "raw": "Retsof, New York",
+        "answer": "Retsof, New York",
+        "calls": 1,
+        "tok_in": 1658,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Bingham Canyon Mine\nREASON: The passages support that the Bingham Canyon Mine (also known as Kennecott Copper Mine) is the largest human-made excavation and deepest open-pit mine in the world, producing more copper than any other mine in history. This directly contradicts the draft answer of Retsof, New York which is associated with a salt mine rather than a large-scale mining operation.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages support that the Bingham Canyon Mine (also known as Kennecott Copper Mine) is the largest human-made excavation and deepest open-pit mine in the world, producing more copper than any other mine in history. This directly contradicts the draft answer of Retsof, New York which is associated with a salt mine rather than a large-scale mining operation.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3405,
+        "tok_out": 99,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Khewra Salt Mine#0",
+        "Retsof, New York#3",
+        "Khewra Salt Mine#4",
+        "Khewra Salt Mine#1",
+        "Khewra Salt Mine#11",
+        "Bingham Canyon Mine#0",
+        "Khewra Salt Mine#10",
+        "Khewra Salt Mine#12",
+        "Khewra Salt Mine#7",
+        "Khewra Salt Mine#8"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.393800000922056
+    }
+  },
+  "A": {
+    "raw": "Carlsbad, New Mexico",
+    "answer": "Carlsbad, New Mexico",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "e6186e39231bb51acfd01e5fbf904bc9383f74a4dda005f20aa4a572f0ab5650",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 7,
+      "total_duration_ns": 111767300
+    },
+    {
+      "prompt_sha256": "bc154b7dc3a1a5f48c9b0293f72f726cfe6808036960fa4f265ddd268d809297",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 82461500
+    },
+    {
+      "prompt_sha256": "b631189b34c184c6af071f5123774bc3fe7450265ab123b1dd7619593033a905",
+      "done_reason": "stop",
+      "tok_in": 581,
+      "tok_out": 7,
+      "total_duration_ns": 239058500
+    },
+    {
+      "prompt_sha256": "bd3b6f8e9ab1e034571b167049e652f078f942e3609d9a935d2b3d8b64530d80",
+      "done_reason": "stop",
+      "tok_in": 670,
+      "tok_out": 96,
+      "total_duration_ns": 1320899800
+    },
+    {
+      "prompt_sha256": "fc8903f85e827b1272e7f5dde4fe73918dc2fbbeaab851291aa23da3f74aa5f5",
+      "done_reason": "stop",
+      "tok_in": 904,
+      "tok_out": 7,
+      "total_duration_ns": 327005700
+    },
+    {
+      "prompt_sha256": "8e83808564266f4e3528f669e1f3dd9f0f9a2fe25d4bbcfc8259218f53c27b4d",
+      "done_reason": "stop",
+      "tok_in": 993,
+      "tok_out": 68,
+      "total_duration_ns": 1108935600
+    },
+    {
+      "prompt_sha256": "86e42f3c7c1d980f92eed286d1c6cd2c64dddf8b2ecd7010bbc9322a199fe1ab",
+      "done_reason": "stop",
+      "tok_in": 1658,
+      "tok_out": 7,
+      "total_duration_ns": 585904100
+    },
+    {
+      "prompt_sha256": "976b7bdc40bd3068d6542e52f0ec6225a03ed108727259e841da344af71e499a",
+      "done_reason": "stop",
+      "tok_in": 1747,
+      "tok_out": 92,
+      "total_duration_ns": 1652967100
+    }
+  ]
+}

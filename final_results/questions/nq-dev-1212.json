@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1212",
+  "question": "when does mexico play in the winter olympics",
+  "answers": [
+    "9 to 25 February 2018"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 528,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Mexico\nREASON: The passages do not provide any information about when or if Mexico plays in the Winter Olympics. They discuss various aspects of the Winter Olympic Games, including host cities and medal counts, but do not mention Mexico's participation.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when or if Mexico plays in the Winter Olympics. They discuss various aspects of the Winter Olympic Games, including host cities and medal counts, but do not mention Mexico's participation.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1143,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#66",
+        "Winter Olympic Games#51",
+        "Winter Olympic Games#61"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.611299998156028
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 837,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about Mexico participating in the Winter Olympics or when they might play. They focus on various aspects of the Winter Olympic Games and their history, but do not mention Mexico's participation timeline.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about Mexico participating in the Winter Olympics or when they might play. They focus on various aspects of the Winter Olympic Games and their history, but do not mention Mexico's participation timeline.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1761,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#66",
+        "Winter Olympic Games#51",
+        "Winter Olympic Games#61",
+        "Winter Olympic Games#11",
+        "Australia at the Winter Olympics#19"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.22069999980158
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1459,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Mexico does not play in the Winter Olympics.\nREASON: The passages provided do not mention any information about when or if Mexico participates in the Winter Olympics. They focus on various aspects of the Winter Olympics, such as host cities, medal counts, and historical events related to different countries' participation in the Winter Olympics.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provided do not mention any information about when or if Mexico participates in the Winter Olympics. They focus on various aspects of the Winter Olympics, such as host cities, medal counts, and historical events related to different countries' participation in the Winter Olympics.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3005,
+        "tok_out": 78,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#66",
+        "Winter Olympic Games#51",
+        "Winter Olympic Games#61",
+        "Winter Olympic Games#11",
+        "Australia at the Winter Olympics#19",
+        "Australia at the Winter Olympics#5",
+        "Figure skating at the 2018 Winter Olympics#11",
+        "Australia at the Winter Olympics#6",
+        "Jamaica at the 1988 Winter Olympics#9",
+        "Australia at the Winter Olympics#46"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.421299999114126
+    }
+  },
+  "A": {
+    "raw": "Mexico does not host Winter Olympics events; they only participate as athletes.",
+    "answer": "Mexico does not host Winter Olympics events; they only participate as athletes",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 15,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "396fe4f2544f826bdd6cf109f83273aa290a24a7358238c05cee741de01917fa",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 15,
+      "total_duration_ns": 198686100
+    },
+    {
+      "prompt_sha256": "65076baf638fcbd5221ad8f8d58b03864d7213907852bf38e5894f8c8b5385ad",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 82315300
+    },
+    {
+      "prompt_sha256": "25da380ed81b26a647f6107cef4ed5d341efd93d67f16e9fb24bd9c26d8f551f",
+      "done_reason": "stop",
+      "tok_in": 528,
+      "tok_out": 5,
+      "total_duration_ns": 195531300
+    },
+    {
+      "prompt_sha256": "1598b6f2afa3225c88bff0717e7e50afd2ad8a9cfa41c124d85148b16f31ed47",
+      "done_reason": "stop",
+      "tok_in": 615,
+      "tok_out": 58,
+      "total_duration_ns": 865963600
+    },
+    {
+      "prompt_sha256": "d937f3501e08450b969bd05cb08a41c4aa103629062c04757d58410b2d1b2fad",
+      "done_reason": "stop",
+      "tok_in": 837,
+      "tok_out": 5,
+      "total_duration_ns": 306954400
+    },
+    {
+      "prompt_sha256": "a28d5390dfff378300aede513526dad28d7a8b9c016eb92fdcd23f3fa502afd6",
+      "done_reason": "stop",
+      "tok_in": 924,
+      "tok_out": 57,
+      "total_duration_ns": 968256700
+    },
+    {
+      "prompt_sha256": "72ab749b1c9b398eedd6b04837628547afabdb6569d49548706a7058a42b7454",
+      "done_reason": "stop",
+      "tok_in": 1459,
+      "tok_out": 5,
+      "total_duration_ns": 500852500
+    },
+    {
+      "prompt_sha256": "eb60fad814a62f8c3e9178c45af3108c7dd61424db9b0e6b64a82367094ed616",
+      "done_reason": "stop",
+      "tok_in": 1546,
+      "tok_out": 73,
+      "total_duration_ns": 1394251600
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1302",
+  "question": "how long has tom brady been playing professional football",
+  "answers": [
+    "18-season career"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "23 seasons",
+        "answer": "23 seasons",
+        "calls": 1,
+        "tok_in": 520,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 23 seasons\nREASON: Passage [1] explicitly states \"He spent his first 20 seasons with the New England Patriots and was a central contributor to the team's dynasty from 2001 to 2019. In his final three seasons, he played for the Tampa Bay Buccaneers.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"He spent his first 20 seasons with the New England Patriots and was a central contributor to the team's dynasty from 2001 to 2019. In his final three seasons, he played for the Tampa Bay Buccaneers.\"",
+        "answer": "23 seasons",
+        "calls": 2,
+        "tok_in": 1127,
+        "tok_out": 78,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Tom Brady#0",
+        "Tom Brady#164",
+        "Alex Guerrero (alternative medicine)#7"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 34.77230000135023
+    },
+    "5": {
+      "C": {
+        "raw": "23 seasons",
+        "answer": "23 seasons",
+        "calls": 1,
+        "tok_in": 810,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 23 seasons\nREASON: Passage [1] explicitly states \"He spent his first 20 seasons with the New England Patriots and was a central contributor to the team's dynasty from 2001 to 2019. In his final three seasons, he played for the Tampa Bay Buccaneers.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"He spent his first 20 seasons with the New England Patriots and was a central contributor to the team's dynasty from 2001 to 2019. In his final three seasons, he played for the Tampa Bay Buccaneers.\"",
+        "answer": "23 seasons",
+        "calls": 2,
+        "tok_in": 1707,
+        "tok_out": 78,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Tom Brady#0",
+        "Tom Brady#164",
+        "Alex Guerrero (alternative medicine)#7",
+        "Tom Brady#116",
+        "Tom Brady#122"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 40.80249999969965
+    },
+    "10": {
+      "C": {
+        "raw": "23 seasons",
+        "answer": "23 seasons",
+        "calls": 1,
+        "tok_in": 1535,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 23 seasons\nREASON: Passage [7] states, \"Brady was raised Catholic. His mother has Swedish, Norwegian, German, and Polish ancestry, while his father is of Irish descent; Brady has said his father is 100% Irish.\" This implies that Brady started playing professional football at a young age, which aligns with the draft answer of 23 seasons based on his NFL career timeline.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [7] states, \"Brady was raised Catholic. His mother has Swedish, Norwegian, German, and Polish ancestry, while his father is of Irish descent; Brady has said his father is 100% Irish.\" This implies that Brady started playing professional football at a young age, which aligns with the draft answer of 23 seasons based on his NFL career timeline.",
+        "answer": "23 seasons",
+        "calls": 2,
+        "tok_in": 3157,
+        "tok_out": 100,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Tom Brady#0",
+        "Tom Brady#164",
+        "Alex Guerrero (alternative medicine)#7",
+        "Tom Brady#116",
+        "Tom Brady#122",
+        "Tom Brady#75",
+        "Tom Brady#4",
+        "Tom Brady#16",
+        "Tom Brady#165",
+        "Tom Brady#9"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 37.61640000084299
+    }
+  },
+  "A": {
+    "raw": "Since 2000",
+    "answer": "Since 2000",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "eda080f4f4f86cb676fb8954c2943fd517fb296e664ad4b7a9773fbbec4f81aa",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 7,
+      "total_duration_ns": 120003300
+    },
+    {
+      "prompt_sha256": "cf658560557f05a68bc6d0ec0ce1c74f0e3672a595f081e990bf78755c6dacb9",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 88351500
+    },
+    {
+      "prompt_sha256": "6431632e2c7bdc773af66dfadc6ae8225b63e56e0b60c53db14b7b931483f7ee",
+      "done_reason": "stop",
+      "tok_in": 520,
+      "tok_out": 4,
+      "total_duration_ns": 203770900
+    },
+    {
+      "prompt_sha256": "e3f5a327797b530582b04229937ebe88c470e77d31f21bf06d06b71afee537ab",
+      "done_reason": "stop",
+      "tok_in": 607,
+      "tok_out": 74,
+      "total_duration_ns": 1075103000
+    },
+    {
+      "prompt_sha256": "7263211c428b88fc73f912a029d6b8a85dcbdfb7379a052a8196efc5fdb71db2",
+      "done_reason": "stop",
+      "tok_in": 810,
+      "tok_out": 4,
+      "total_duration_ns": 286939600
+    },
+    {
+      "prompt_sha256": "1ff1b0f64a6d24d0ffbbec0a4e80a35aeb1c1e3e3964deba76e4103e04bc3281",
+      "done_reason": "stop",
+      "tok_in": 897,
+      "tok_out": 74,
+      "total_duration_ns": 1154856200
+    },
+    {
+      "prompt_sha256": "20d567cb8458551ec2b9029f7bd55453dc1e10bd5d0eca4eebdd4a6d6cb5f597",
+      "done_reason": "stop",
+      "tok_in": 1535,
+      "tok_out": 4,
+      "total_duration_ns": 537768600
+    },
+    {
+      "prompt_sha256": "db17a386577fbbb4b09c353f98b0f5d07dcd9f52d2e1580d25445a5c457aae20",
+      "done_reason": "stop",
+      "tok_in": 1622,
+      "tok_out": 96,
+      "total_duration_ns": 1738067300
+    }
+  ]
+}

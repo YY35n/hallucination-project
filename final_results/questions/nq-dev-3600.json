@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3600",
+  "question": "oklahoma's 10 geographic regions are defined by surface features called",
+  "answers": [
+    "ecological regions"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 472,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Hardiness zone\nREASON: The passages do not mention Oklahoma's 10 geographic regions or define them by surface features. Instead, they discuss various types of geographic features and climate zones.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention Oklahoma's 10 geographic regions or define them by surface features. Instead, they discuss various types of geographic features and climate zones.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1031,
+        "tok_out": 54,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Outline of geography#31",
+        "Outline of geography#55",
+        "Earth#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 41.20409999814001
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 724,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Location and place\nREASON: The passages support that Oklahoma's 10 geographic regions are defined by surface features called \"Location\" and \"Place,\" as mentioned in passage [4].",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages support that Oklahoma's 10 geographic regions are defined by surface features called \"Location\" and \"Place,\" as mentioned in passage [4].",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1535,
+        "tok_out": 53,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Outline of geography#31",
+        "Outline of geography#55",
+        "Earth#2",
+        "Outline of geography#72",
+        "Outline of geography#59"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 39.54429999794229
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1424,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: surface features called Hardiness zone\nREASON: The passages do not mention any geographic regions of Oklahoma defined by surface features. Instead, they discuss various geographical features such as rivers, forests, and climate zones, but do not specify 10 geographic regions in Oklahoma.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention any geographic regions of Oklahoma defined by surface features. Instead, they discuss various geographical features such as rivers, forests, and climate zones, but do not specify 10 geographic regions in Oklahoma.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2935,
+        "tok_out": 69,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Outline of geography#31",
+        "Outline of geography#55",
+        "Earth#2",
+        "Outline of geography#72",
+        "Outline of geography#59",
+        "Earth#41",
+        "Outline of geography#43",
+        "Titan (moon)#36",
+        "Outline of geography#60",
+        "Amazon Web Services#35"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.98950000034529
+    }
+  },
+  "A": {
+    "raw": "Oklahoma's 10 geographic regions are defined by surface features called physiographic divisions.",
+    "answer": "Oklahoma's 10 geographic regions are defined by surface features called physiographic divisions",
+    "calls": 1,
+    "tok_in": 64,
+    "tok_out": 21,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 81,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ad585ebb268fe8f913c9a9418ebdc19d1147df10ee25e15c644c3fa32a17dbce",
+      "done_reason": "stop",
+      "tok_in": 64,
+      "tok_out": 21,
+      "total_duration_ns": 261929800
+    },
+    {
+      "prompt_sha256": "6620837e162ff56d0784f95b13a159a062accc7468b31eac324644660c9688ba",
+      "done_reason": "stop",
+      "tok_in": 81,
+      "tok_out": 5,
+      "total_duration_ns": 83086900
+    },
+    {
+      "prompt_sha256": "57a9b6473da3ebbe061791340362ae1dc9b104208cd21d1d1ed2d28ffd69eb87",
+      "done_reason": "stop",
+      "tok_in": 472,
+      "tok_out": 5,
+      "total_duration_ns": 165420900
+    },
+    {
+      "prompt_sha256": "da4d1768bc73a89ce0e25a62d52e0fc729d6136c212ca75fbb2d8a3a19ca383d",
+      "done_reason": "stop",
+      "tok_in": 559,
+      "tok_out": 49,
+      "total_duration_ns": 728083000
+    },
+    {
+      "prompt_sha256": "0a43cbbeb525203783562f6b4817f46dd80d434b5bfa23c673648aeab92fad38",
+      "done_reason": "stop",
+      "tok_in": 724,
+      "tok_out": 5,
+      "total_duration_ns": 245111100
+    },
+    {
+      "prompt_sha256": "fed51969257dc6bf40c55d16f332d28163b6b70dbdf2cc891b795f25474d89e5",
+      "done_reason": "stop",
+      "tok_in": 811,
+      "tok_out": 48,
+      "total_duration_ns": 780308500
+    },
+    {
+      "prompt_sha256": "12643a79fd1722a9d36e12744f9305eaff3e66f107d70860f39020b6f340cde8",
+      "done_reason": "stop",
+      "tok_in": 1424,
+      "tok_out": 5,
+      "total_duration_ns": 450923400
+    },
+    {
+      "prompt_sha256": "fcda796b84cb6288678b3a8ef488e394e45651189846f2325b5e756cadcdd1b7",
+      "done_reason": "stop",
+      "tok_in": 1511,
+      "tok_out": 64,
+      "total_duration_ns": 1194927400
+    }
+  ]
+}

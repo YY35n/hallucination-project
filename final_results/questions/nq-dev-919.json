@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-919",
+  "question": "when did the crucifix become the symbol of christianity",
+  "answers": [
+    "in the 2nd century",
+    "4th century",
+    "the 4th century"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 499,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide a specific time when the crucifix became the symbol of Christianity. They discuss various aspects and uses of the crucifix but do not give a clear timeline for its adoption as a central Christian symbol.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a specific time when the crucifix became the symbol of Christianity. They discuss various aspects and uses of the crucifix but do not give a clear timeline for its adoption as a central Christian symbol.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1085,
+        "tok_out": 67,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Crucifix#0",
+        "Crucifix#18",
+        "Jesus#141"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.108200001734076
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 782,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide a specific time when the crucifix became the symbol of Christianity. Instead, they discuss various aspects and uses of the crucifix in different Christian traditions over time.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a specific time when the crucifix became the symbol of Christianity. Instead, they discuss various aspects and uses of the crucifix in different Christian traditions over time.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1651,
+        "tok_out": 56,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Crucifix#0",
+        "Crucifix#18",
+        "Jesus#141",
+        "Ichthys#8",
+        "Crucifix#14"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.38290000159759
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1452,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages contradict each other and do not provide a clear timeline for when the crucifix became a symbol of Christianity. Some passages suggest it was common in Western Christianity by the 13th century, while others indicate its use varied across different denominations and periods. There is no consensus on when the crucifix specifically became the central ornament of the altar or a universal symbol within Roman Catholic churches.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other and do not provide a clear timeline for when the crucifix became a symbol of Christianity. Some passages suggest it was common in Western Christianity by the 13th century, while others indicate its use varied across different denominations and periods. There is no consensus on when the crucifix specifically became the central ornament of the altar or a universal symbol within Roman Catholic churches.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2991,
+        "tok_out": 98,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Crucifix#0",
+        "Crucifix#18",
+        "Jesus#141",
+        "Ichthys#8",
+        "Crucifix#14",
+        "Crucifix#1",
+        "Crucifix#11",
+        "Crucifix#15",
+        "Crucifix#2",
+        "Ichthys#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.434400001046015
+    }
+  },
+  "A": {
+    "raw": "4th century",
+    "answer": "4th century",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 4,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "2d31404ce814283594a8df22775b48d2925f2f3ca274ddbad10eb1e8d027a3af",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 4,
+      "total_duration_ns": 82462600
+    },
+    {
+      "prompt_sha256": "f7d82e9d1c621e13108c6a57cf2343a980792006cf01544dc41cfa13ae62d381",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 91020300
+    },
+    {
+      "prompt_sha256": "4d46e16e70a5f66e1fc5a2ec6852f337bf7e32a97af0f3fa46b3822c1aa68b01",
+      "done_reason": "stop",
+      "tok_in": 499,
+      "tok_out": 5,
+      "total_duration_ns": 193984100
+    },
+    {
+      "prompt_sha256": "5e37fb8618db6bbc14cd964beef6a7d6887d31ee6f5e3be43e2b6b68ada65570",
+      "done_reason": "stop",
+      "tok_in": 586,
+      "tok_out": 62,
+      "total_duration_ns": 939425400
+    },
+    {
+      "prompt_sha256": "5708ac299fe94dcc04ef2880f0834e10e209695ba43e88419bbe8536a2c6fc71",
+      "done_reason": "stop",
+      "tok_in": 782,
+      "tok_out": 5,
+      "total_duration_ns": 292064900
+    },
+    {
+      "prompt_sha256": "c2e23c7ece10e7150122a3a3df26326c6bc33dc6eaa77c0d5a2cff58f8d11422",
+      "done_reason": "stop",
+      "tok_in": 869,
+      "tok_out": 51,
+      "total_duration_ns": 880178600
+    },
+    {
+      "prompt_sha256": "c2bfbbc04a5e4118887f2601bddf8f367c3599c1fe269a72c290e7098f1e7c0b",
+      "done_reason": "stop",
+      "tok_in": 1452,
+      "tok_out": 5,
+      "total_duration_ns": 529730200
+    },
+    {
+      "prompt_sha256": "ff08f7b7d9544e2aabb9657674b2a05500044739e9251a46839b29149d2734f9",
+      "done_reason": "stop",
+      "tok_in": 1539,
+      "tok_out": 93,
+      "total_duration_ns": 1640870100
+    }
+  ]
+}

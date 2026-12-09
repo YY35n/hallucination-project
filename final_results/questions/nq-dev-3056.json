@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3056",
+  "question": "who won the first season of america's got talent",
+  "answers": [
+    "Bianca Ryan"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Kenichi Ebina",
+        "answer": "Kenichi Ebina",
+        "calls": 1,
+        "tok_in": 418,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: No winner is mentioned for the first season.\nREASON: The passages do not provide any information about who won the first season of America's Got Talent. They only mention that Kenichi Ebina won a later season in 2014.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about who won the first season of America's Got Talent. They only mention that Kenichi Ebina won a later season in 2014.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 923,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "America's Got Talent#44",
+        "America's Got Talent: The Champions#15",
+        "America's Got Talent: The Champions#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 32.521799999813084
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 713,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Kenichi Ebina\nREASON: Passage [1] states that Kenichi Ebina won the first season of America's Got Talent, while other passages do not provide a clear winner for the first season.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] states that Kenichi Ebina won the first season of America's Got Talent, while other passages do not provide a clear winner for the first season.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1513,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "America's Got Talent#44",
+        "America's Got Talent: The Champions#15",
+        "America's Got Talent: The Champions#2",
+        "America's Got Talent#65",
+        "America's Got Talent#68"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.69179999936023
+    },
+    "10": {
+      "C": {
+        "raw": "Kenichi Ebina",
+        "answer": "Kenichi Ebina",
+        "calls": 1,
+        "tok_in": 1464,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Kenichi Ebina\nREASON: Passage [1] states that \"This season was won by martial arts dancer/mime Kenichi Ebina, becoming the first foreign act to win America's Got Talent,\" which directly supports the draft answer.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states that \"This season was won by martial arts dancer/mime Kenichi Ebina, becoming the first foreign act to win America's Got Talent,\" which directly supports the draft answer.",
+        "answer": "Kenichi Ebina",
+        "calls": 2,
+        "tok_in": 3015,
+        "tok_out": 63,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "America's Got Talent#44",
+        "America's Got Talent: The Champions#15",
+        "America's Got Talent: The Champions#2",
+        "America's Got Talent#65",
+        "America's Got Talent#68",
+        "America's Got Talent season 21#0",
+        "America's Got Talent: The Champions#13",
+        "America's Got Talent#3",
+        "America's Got Talent#46",
+        "America's Got Talent: The Champions#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.20679999989807
+    }
+  },
+  "A": {
+    "raw": "Nick Lachey",
+    "answer": "Nick Lachey",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "6e8613a81adf03b13053ae5d68f0ac9744c4e5e70df3575cdc77dd255c65ceb3",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 5,
+      "total_duration_ns": 89387400
+    },
+    {
+      "prompt_sha256": "f75ebc1a8b3d000e2745ea598f913a289cf453b69d4e4cdfb08da47c8b453938",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 84777500
+    },
+    {
+      "prompt_sha256": "d57e92db40c1fafad2edf2cbe989254d65035da7ee25b330c5b2526831e20e90",
+      "done_reason": "stop",
+      "tok_in": 418,
+      "tok_out": 5,
+      "total_duration_ns": 168680800
+    },
+    {
+      "prompt_sha256": "55c9b2914933544db76dcbd930f9dd01dcb7c9630f774458f075797018a76b40",
+      "done_reason": "stop",
+      "tok_in": 505,
+      "tok_out": 60,
+      "total_duration_ns": 846107600
+    },
+    {
+      "prompt_sha256": "88c071a2827b5b4b0a9b8c672b32b91c63b38ae85a3148fa4ace28852b4d5b4c",
+      "done_reason": "stop",
+      "tok_in": 713,
+      "tok_out": 5,
+      "total_duration_ns": 252000900
+    },
+    {
+      "prompt_sha256": "31e485bb0431d0c931f77eaa52a0d38fa45786c380d03b7806d53d0ff9e49ba2",
+      "done_reason": "stop",
+      "tok_in": 800,
+      "tok_out": 52,
+      "total_duration_ns": 886291900
+    },
+    {
+      "prompt_sha256": "639b4ed469bf12f8874e8cf72d4aeeeef4ed583adff9454ec4fccba66551622c",
+      "done_reason": "stop",
+      "tok_in": 1464,
+      "tok_out": 5,
+      "total_duration_ns": 532237400
+    },
+    {
+      "prompt_sha256": "ed0bd8b1cdc0270fe3bc4cc918049346f96dad27e90308054fec6690bb5fb801",
+      "done_reason": "stop",
+      "tok_in": 1551,
+      "tok_out": 58,
+      "total_duration_ns": 1205369900
+    }
+  ]
+}

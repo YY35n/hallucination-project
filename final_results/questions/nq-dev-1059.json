@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1059",
+  "question": "which state is the richest state in nigeria",
+  "answers": [
+    "Lagos State"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Aliko Dangote",
+        "answer": "Aliko Dangote",
+        "calls": 1,
+        "tok_in": 674,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Aliko Dangote\nREASON: The passages do not provide information about which state is the richest in Nigeria, instead they list various individuals from Kano State and give details about the state's borders and demographics. There are no mentions of any state being described as the richest.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide information about which state is the richest in Nigeria, instead they list various individuals from Kano State and give details about the state's borders and demographics. There are no mentions of any state being described as the richest.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1437,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kano State#14",
+        "Kano State#15",
+        "Kano State#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 20.14480000070762
+    },
+    "5": {
+      "C": {
+        "raw": "Aminu Dantata",
+        "answer": "Aminu Dantata",
+        "calls": 1,
+        "tok_in": 991,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Aminu Dantata\nREASON: The passages do not provide any information about the wealth or richness of states in Nigeria, nor does it mention Aminu Dantata as the richest state.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the wealth or richness of states in Nigeria, nor does it mention Aminu Dantata as the richest state.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2071,
+        "tok_out": 59,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kano State#14",
+        "Kano State#15",
+        "Kano State#0",
+        "Kano State#7",
+        "Kano State#1"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 16.763800002081553
+    },
+    "10": {
+      "C": {
+        "raw": "Kano State",
+        "answer": "Kano State",
+        "calls": 1,
+        "tok_in": 1808,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Lagos State\nREASON: The passages do not provide any information about which state is the richest in Nigeria, nor do they mention Aliko Dangote or his wealth. They focus on different aspects of Kano State such as its history, geography, and industries, but do not compare states' economic standings.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about which state is the richest in Nigeria, nor do they mention Aliko Dangote or his wealth. They focus on different aspects of Kano State such as its history, geography, and industries, but do not compare states' economic standings.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3702,
+        "tok_out": 78,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Kano State#14",
+        "Kano State#15",
+        "Kano State#0",
+        "Kano State#7",
+        "Kano State#1",
+        "Kano State#3",
+        "Kano State#6",
+        "Kano State#12",
+        "Aliko Dangote#8",
+        "Aliko Dangote#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.55550000295625
+    }
+  },
+  "A": {
+    "raw": "Ondo State",
+    "answer": "Ondo State",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ad8adb1be211a13f8f762e93476c5d062e3a82022ef29b28762cb2b69c02bbb4",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 4,
+      "total_duration_ns": 77674800
+    },
+    {
+      "prompt_sha256": "d0396565fd823ed631646b3d04251a94d4f5514753576db981c108cd54ee9936",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 87728600
+    },
+    {
+      "prompt_sha256": "e0d4f12ab0371a43cab5da6bab2d5de05a7b6cb834b99c6c38ec6f3db6f3e313",
+      "done_reason": "stop",
+      "tok_in": 674,
+      "tok_out": 7,
+      "total_duration_ns": 290656000
+    },
+    {
+      "prompt_sha256": "2b00a1f0a266c51d3d2aace8fba8ecf184a67e2b53a9a14eefc0674c1a91ce3f",
+      "done_reason": "stop",
+      "tok_in": 763,
+      "tok_out": 68,
+      "total_duration_ns": 1044183600
+    },
+    {
+      "prompt_sha256": "2c1a7848b19e628e7f6d0e92cf08fe916360bbf5af92147f2e5b29d74308f809",
+      "done_reason": "stop",
+      "tok_in": 991,
+      "tok_out": 7,
+      "total_duration_ns": 384861800
+    },
+    {
+      "prompt_sha256": "7cac06bfa180605917a04b17b11951f06ac98a151283f0aa1ed711a9b442bfa2",
+      "done_reason": "stop",
+      "tok_in": 1080,
+      "tok_out": 52,
+      "total_duration_ns": 966319900
+    },
+    {
+      "prompt_sha256": "9dbfcffbd66e48c10864f06f26b3d9a32df5fab392fceb0a865d0cf419292b6c",
+      "done_reason": "stop",
+      "tok_in": 1808,
+      "tok_out": 4,
+      "total_duration_ns": 633533900
+    },
+    {
+      "prompt_sha256": "098491371f0167ca2374007cc2c605ba8b283a2bb15e3193d76687b8bc2f2ff4",
+      "done_reason": "stop",
+      "tok_in": 1894,
+      "tok_out": 74,
+      "total_duration_ns": 1567129000
+    }
+  ]
+}

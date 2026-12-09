@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3509",
+  "question": "who drove the number 18 car in nascar",
+  "answers": [
+    "Kyle Busch"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Hemric",
+        "answer": "Hemric",
+        "calls": 1,
+        "tok_in": 582,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Hemric\nREASON: The passages mention that Hemric drove the No. 18 car for Joe Gibbs Racing in 2021, but he moved to the No. 11 car for Kaulig Racing in 2022. There is no clear indication of who drove the number 18 car in NASCAR during any year mentioned.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Hemric drove the No. 18 car for Joe Gibbs Racing in 2021, but he moved to the No. 11 car for Kaulig Racing in 2022. There is no clear indication of who drove the number 18 car in NASCAR during any year mentioned.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1249,
+        "tok_out": 89,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "2026 NASCAR O'Reilly Auto Parts Series#4",
+        "NASCAR#56",
+        "2022 NASCAR Xfinity Series#1"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.506700000027195
+    },
+    "5": {
+      "C": {
+        "raw": "Hemric",
+        "answer": "Hemric",
+        "calls": 1,
+        "tok_in": 907,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Hemric\nREASON: Passage [3] mentions that Daniel Hemric drove the No. 18 car for Joe Gibbs Racing in 2021.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] mentions that Daniel Hemric drove the No. 18 car for Joe Gibbs Racing in 2021.",
+        "answer": "Hemric",
+        "calls": 2,
+        "tok_in": 1899,
+        "tok_out": 47,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "2026 NASCAR O'Reilly Auto Parts Series#4",
+        "NASCAR#56",
+        "2022 NASCAR Xfinity Series#1",
+        "2022 NASCAR Xfinity Series#0",
+        "2026 NASCAR O'Reilly Auto Parts Series#5"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.48230000017793
+    },
+    "10": {
+      "C": {
+        "raw": "Connor Zilisch",
+        "answer": "Connor Zilisch",
+        "calls": 1,
+        "tok_in": 1623,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Daniel Hemric\nREASON: Passage [3] mentions that Daniel Hemric drove the No. 18 car for Joe Gibbs Racing in 2021, but it does not confirm he was the driver of the number 18 car in NASCAR.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [3] mentions that Daniel Hemric drove the No. 18 car for Joe Gibbs Racing in 2021, but it does not confirm he was the driver of the number 18 car in NASCAR.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3333,
+        "tok_out": 69,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "2026 NASCAR O'Reilly Auto Parts Series#4",
+        "NASCAR#56",
+        "2022 NASCAR Xfinity Series#1",
+        "2022 NASCAR Xfinity Series#0",
+        "2026 NASCAR O'Reilly Auto Parts Series#5",
+        "NASCAR#0",
+        "NASCAR#58",
+        "NASCAR#52",
+        "NASCAR#17",
+        "NASCAR#64"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.388599998725113
+    }
+  },
+  "A": {
+    "raw": "Dale Earnhardt Jr.",
+    "answer": "Dale Earnhardt Jr",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "5d91ab958eb121451e694267aaed61a121e5a2867fca557cfdcd1f834e99e4a4",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 7,
+      "total_duration_ns": 116887200
+    },
+    {
+      "prompt_sha256": "191eb5dd976c3147984ce8ea429ceed727fe892638102bf6dc0a8e2b76f87acf",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 85512200
+    },
+    {
+      "prompt_sha256": "035b44c591af2ae716d670bde9d753ecf6b62f3e99934f3615146fa43201bc1a",
+      "done_reason": "stop",
+      "tok_in": 582,
+      "tok_out": 4,
+      "total_duration_ns": 229664400
+    },
+    {
+      "prompt_sha256": "db1090d28042a0ee1199d3aee77643769734449e3d53bc2a91a01e23f92dc375",
+      "done_reason": "stop",
+      "tok_in": 667,
+      "tok_out": 85,
+      "total_duration_ns": 1265685200
+    },
+    {
+      "prompt_sha256": "3de6226ca69c45b1b1cf32c614b41741417462bccf7fd7a8f13248219893bed8",
+      "done_reason": "stop",
+      "tok_in": 907,
+      "tok_out": 4,
+      "total_duration_ns": 319085800
+    },
+    {
+      "prompt_sha256": "bb6d0d5eec1a25341540a65cd9c1ec77a248d9c9820bbe9b19ab6edc82c07714",
+      "done_reason": "stop",
+      "tok_in": 992,
+      "tok_out": 43,
+      "total_duration_ns": 876985000
+    },
+    {
+      "prompt_sha256": "06e7bb70bdc262c31321effcfaee244c8c2cd6708c9a43c5b788ed5aa4edd71f",
+      "done_reason": "stop",
+      "tok_in": 1623,
+      "tok_out": 5,
+      "total_duration_ns": 624025500
+    },
+    {
+      "prompt_sha256": "195346891c3765acbd1dd4431c4c259216b3e940feb00c1de4da5b901a5a8b45",
+      "done_reason": "stop",
+      "tok_in": 1710,
+      "tok_out": 64,
+      "total_duration_ns": 1424115300
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2612",
+  "question": "by 1914 which of the following african countries were still independent",
+  "answers": [
+    "Liberia",
+    "Ethiopia"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 519,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nigeria, Sudan, and possibly some other African countries\nREASON: The passages do not provide any information about which African countries were independent by 1914. They discuss various historical events in Africa but do not specify the independence status of different countries at that time.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about which African countries were independent by 1914. They discuss various historical events in Africa but do not specify the independence status of different countries at that time.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1125,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Africa#62",
+        "Africa#60",
+        "The African Queen#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.787799998099217
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 784,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nigeria, Sudan, and possibly some other countries\nREASON: The passages mention that the Nigerian Civil War (1967–1970) and two civil wars in Sudan (1955-1972) occurred by 1914, indicating these were still independent African countries.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that the Nigerian Civil War (1967–1970) and two civil wars in Sudan (1955-1972) occurred by 1914, indicating these were still independent African countries.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1655,
+        "tok_out": 80,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Africa#62",
+        "Africa#60",
+        "The African Queen#15",
+        "Africa#105",
+        "Africa#6"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.421200000389945
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1512,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nigeria\nREASON: The passages mention that Rhodesia unilaterally declared independence from the United Kingdom in 1965, and South Africa was one of the first African countries to gain independence. By 1914, these countries were not yet independent as they would become so later in the mid-20th century.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Rhodesia unilaterally declared independence from the United Kingdom in 1965, and South Africa was one of the first African countries to gain independence. By 1914, these countries were not yet independent as they would become so later in the mid-20th century.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3111,
+        "tok_out": 84,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Africa#62",
+        "Africa#60",
+        "The African Queen#15",
+        "Africa#105",
+        "Africa#6",
+        "Land of Oz#29",
+        "Africa#58",
+        "Balfour Declaration#121",
+        "The African Queen#1",
+        "Africa#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.414799999562092
+    }
+  },
+  "A": {
+    "raw": "Morocco, Liberia, and Ethiopia",
+    "answer": "Morocco, Liberia, and Ethiopia",
+    "calls": 1,
+    "tok_in": 65,
+    "tok_out": 8,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 82,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "738a83d20c188bea10540e463972204772f000f9d83a6d1c146534810cd76833",
+      "done_reason": "stop",
+      "tok_in": 65,
+      "tok_out": 8,
+      "total_duration_ns": 123917500
+    },
+    {
+      "prompt_sha256": "fe8b2243b914ec7e638d85b2e8201c2f36ca37914b836b713600dda61e4c7b1e",
+      "done_reason": "stop",
+      "tok_in": 82,
+      "tok_out": 5,
+      "total_duration_ns": 86907300
+    },
+    {
+      "prompt_sha256": "a9f27a76eaa3c933ffcb636cb1fff27bb82edd3906768549dcfe9e5cf55ea731",
+      "done_reason": "stop",
+      "tok_in": 519,
+      "tok_out": 5,
+      "total_duration_ns": 197809100
+    },
+    {
+      "prompt_sha256": "c6ce83de2d8ae9b42da417693dbcc4c93ddd9892cd2ec751fde73a0a5b5a3cdd",
+      "done_reason": "stop",
+      "tok_in": 606,
+      "tok_out": 65,
+      "total_duration_ns": 974599700
+    },
+    {
+      "prompt_sha256": "765766e45cecd1ece2bb20c580ef0c8963589356eafdede5beef78a28afd9883",
+      "done_reason": "stop",
+      "tok_in": 784,
+      "tok_out": 5,
+      "total_duration_ns": 271971400
+    },
+    {
+      "prompt_sha256": "955ccef44caa0bad0c7daf55848191646dacffe3d374a925634af1db1b5a1052",
+      "done_reason": "stop",
+      "tok_in": 871,
+      "tok_out": 75,
+      "total_duration_ns": 1156335700
+    },
+    {
+      "prompt_sha256": "035cb901472fb69ad7a18a7b789b9718829cbb8c837b14016e5f4ce3bbba3d36",
+      "done_reason": "stop",
+      "tok_in": 1512,
+      "tok_out": 5,
+      "total_duration_ns": 538485500
+    },
+    {
+      "prompt_sha256": "e7bcb7d80c421d2b80b945748e1f4877090a27328c5de26624e9479554d294af",
+      "done_reason": "stop",
+      "tok_in": 1599,
+      "tok_out": 79,
+      "total_duration_ns": 1522746500
+    }
+  ]
+}

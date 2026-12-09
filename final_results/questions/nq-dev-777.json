@@ -1,0 +1,180 @@
+{
+  "qid": "nq-dev-777",
+  "question": "five tools of security management to overcome computer crime",
+  "answers": [
+    "Pre-evaluation",
+    "operative planning",
+    "post-evaluation",
+    "implementation",
+    "strategic planning"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 501,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: AI video tools, breaking up large transactions into micro-transactions, synthetic bank accounts, money mules, and fake IDs.\nREASON: The passages do not provide specific information about five tools of security management to overcome computer crime. Instead, they discuss various methods used by criminals to evade financial checks and mention AI video tools as one method.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about five tools of security management to overcome computer crime. Instead, they discuss various methods used by criminals to evade financial checks and mention AI video tools as one method.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1089,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Financial crime#30",
+        "Patriot Act#76",
+        "Amazon Web Services#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.419000003050314
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 766,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: AI video tools, breaking up large transactions into micro-transactions, synthetic bank accounts, money mules, and fake IDs.\nREASON: The passages do not provide any specific information about five tools of security management to overcome computer crime. Instead, they discuss various methods used by criminals to evade financial crime checks and mention AI video tools as one method.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any specific information about five tools of security management to overcome computer crime. Instead, they discuss various methods used by criminals to evade financial crime checks and mention AI video tools as one method.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1619,
+        "tok_out": 85,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Financial crime#30",
+        "Patriot Act#76",
+        "Amazon Web Services#2",
+        "Patriot Act#75",
+        "Financial crime#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.48440000001574
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1487,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: AI video tools, automated tools, synthetic bank accounts with a track record of transactions, onboarding money mules, and creating fake IDs.\nREASON: The passages do not mention these as five tools to overcome computer crime; instead, they describe various methods used by perpetrators.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention these as five tools to overcome computer crime; instead, they describe various methods used by perpetrators.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3061,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Financial crime#30",
+        "Patriot Act#76",
+        "Amazon Web Services#2",
+        "Patriot Act#75",
+        "Financial crime#12",
+        "Financial crime#27",
+        "Financial crime#1",
+        "Glossary of firefighting#68",
+        "Amazon Web Services#4",
+        "University of Texas at Austin#51"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 39.94089999832795
+    }
+  },
+  "A": {
+    "raw": "Audit logs, firewalls, antivirus, encryption, intrusion detection",
+    "answer": "Audit logs, firewalls, antivirus, encryption, intrusion detection",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 13,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Risk assessment, access control, encryption, monitoring, incident response",
+    "answer": "Risk assessment, access control, encryption, monitoring, incident response",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 13,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "feaf5f492ade91be5b97775043eb5d13ced70cb17bb5e38b82fdf62a88babb73",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 13,
+      "total_duration_ns": 261185200
+    },
+    {
+      "prompt_sha256": "912f3b7d72f7a8c07ccae575abef40cafdf61c018da68d8bf2c3a9a0c74462e2",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 13,
+      "total_duration_ns": 250267400
+    },
+    {
+      "prompt_sha256": "b5e68c2fce520212b024e61abf25422f5843b7a1b7c593748968392859e392bb",
+      "done_reason": "stop",
+      "tok_in": 501,
+      "tok_out": 5,
+      "total_duration_ns": 212711700
+    },
+    {
+      "prompt_sha256": "6024f723a70a271cdf15f4e170b14d7dba9808dbc71a618541c6d3202a17ac77",
+      "done_reason": "stop",
+      "tok_in": 588,
+      "tok_out": 78,
+      "total_duration_ns": 1620852900
+    },
+    {
+      "prompt_sha256": "a1a61367f63fe950f4a4fd387cac6dafbb3f8f51a0579dfae1cc45a239998c78",
+      "done_reason": "stop",
+      "tok_in": 766,
+      "tok_out": 5,
+      "total_duration_ns": 315642900
+    },
+    {
+      "prompt_sha256": "1ba7527c05df8f7c595d173d50aa00e280653ac94efa246c0e8e47678b40c725",
+      "done_reason": "stop",
+      "tok_in": 853,
+      "tok_out": 80,
+      "total_duration_ns": 1828045900
+    },
+    {
+      "prompt_sha256": "d3786cb5d296782f4e394617a14665fb67aa15389a841e3b077b5647d94713f1",
+      "done_reason": "stop",
+      "tok_in": 1487,
+      "tok_out": 5,
+      "total_duration_ns": 559331300
+    },
+    {
+      "prompt_sha256": "27348672fa5a791f705a6db486e7f24800a8786ff2a785197b3e93fd417882a2",
+      "done_reason": "stop",
+      "tok_in": 1574,
+      "tok_out": 65,
+      "total_duration_ns": 1746045300
+    }
+  ]
+}

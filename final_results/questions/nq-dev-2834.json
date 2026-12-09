@@ -1,0 +1,180 @@
+{
+  "qid": "nq-dev-2834",
+  "question": "why the hole in the ozone layer over antarctica",
+  "answers": [
+    "bromine",
+    "chlorine",
+    "methyl bromide",
+    "CFCs",
+    "halons"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol.",
+        "answer": "Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol",
+        "calls": 1,
+        "tok_in": 527,
+        "tok_out": 17,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: full compliance with the Montreal Protocol\nREASON: The passages do not support the draft answer of \"Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol.\" Instead, they mention that the Antarctic ozone hole is expected to continue for decades due to declining ozone-depleting substances. Additionally, they discuss other aspects such as storm clouds over the United States and a large all-season ozone hole over the tropics.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not support the draft answer of \"Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol.\" Instead, they mention that the Antarctic ozone hole is expected to continue for decades due to declining ozone-depleting substances. Additionally, they discuss other aspects such as storm clouds over the United States and a large all-season ozone hole over the tropics.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1152,
+        "tok_out": 113,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Ozone depletion#82",
+        "Ozone depletion#59",
+        "Ozone depletion#78"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.208099999872502
+    },
+    "5": {
+      "C": {
+        "raw": "Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol.",
+        "answer": "Declining ozone-depleting substance concentrations and full compliance with the Montreal Protocol",
+        "calls": 1,
+        "tok_in": 825,
+        "tok_out": 17,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: solar wind activity and ozone layer natural variability\nREASON: The passages mention the influence of solar wind activity on the Arctic ozone \"mini-hole\" (passage [1]) and discuss the natural variability in ozone depletion, contradicting the draft answer which focuses solely on declining ozone-depleting substance concentrations.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention the influence of solar wind activity on the Arctic ozone \"mini-hole\" (passage [1]) and discuss the natural variability in ozone depletion, contradicting the draft answer which focuses solely on declining ozone-depleting substance concentrations.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1748,
+        "tok_out": 88,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Ozone depletion#82",
+        "Ozone depletion#59",
+        "Ozone depletion#78",
+        "Ozone depletion#96",
+        "Ozone depletion#76"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.14669999841135
+    },
+    "10": {
+      "C": {
+        "raw": "Manufactured chemicals, especially halocarbon refrigerants and solvents, cause ozone depletion. Extreme cold conditions in Antarctica allow polar stratospheric clouds to form,",
+        "answer": "Manufactured chemicals, especially halocarbon refrigerants and solvents, cause ozone depletion. Extreme cold conditions in Antarctica allow polar stratospheric clouds to form,",
+        "calls": 1,
+        "tok_in": 1572,
+        "tok_out": 32,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Extreme cold conditions in Antarctica allow polar stratospheric clouds to form. These clouds act as catalysts for chemical reactions, which eventually lead to the destruction of ozone.\nREASON: Passages [9] and [10] explicitly state that the main causes of ozone depletion over Antarctica are manufactured chemicals (especially halocarbon refrigerants) and extreme cold conditions allowing polar stratospheric clouds to form.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passages [9] and [10] explicitly state that the main causes of ozone depletion over Antarctica are manufactured chemicals (especially halocarbon refrigerants) and extreme cold conditions allowing polar stratospheric clouds to form.",
+        "answer": "Extreme cold conditions in Antarctica allow polar stratospheric clouds to form. These clouds act as catalysts for chemical reactions, which eventually lead to the destruction of ozone",
+        "calls": 2,
+        "tok_in": 3258,
+        "tok_out": 123,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Ozone depletion#82",
+        "Ozone depletion#59",
+        "Ozone depletion#78",
+        "Ozone depletion#96",
+        "Ozone depletion#76",
+        "Ozone depletion#14",
+        "Ozone depletion#61",
+        "Ozone depletion#72",
+        "Ozone depletion#0",
+        "Antarctica#27"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 28.04679999826476
+    }
+  },
+  "A": {
+    "raw": "Human activities producing CFCs.",
+    "answer": "Human activities producing CFCs",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 8,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "chlorine gases from chemicals",
+    "answer": "chlorine gases from chemicals",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 6,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b49fbae426aa75fe368d4c7384abeb4f92df25c3fab5737e82336dcf42c70f88",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 8,
+      "total_duration_ns": 122689600
+    },
+    {
+      "prompt_sha256": "0fbe58e616849797cf17f3393a14c7d7a2bb8db552927804b81eb54b4c2f21e0",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 6,
+      "total_duration_ns": 93614800
+    },
+    {
+      "prompt_sha256": "83f3d7d8f674f21f6d331f663a6dbb386a2cbff87c5c33e2e8b990d026a422f8",
+      "done_reason": "stop",
+      "tok_in": 527,
+      "tok_out": 17,
+      "total_duration_ns": 338154200
+    },
+    {
+      "prompt_sha256": "8a0e9b6f3b6bfc124b0349e91f9f7e9d5f419d53e9c10e9c5a8d6c8cc1b33eb0",
+      "done_reason": "stop",
+      "tok_in": 625,
+      "tok_out": 96,
+      "total_duration_ns": 1302570100
+    },
+    {
+      "prompt_sha256": "a355987aed172fa2adc810f45020e58c3a5069299b6196739f4931ccd47adbda",
+      "done_reason": "stop",
+      "tok_in": 825,
+      "tok_out": 17,
+      "total_duration_ns": 438663100
+    },
+    {
+      "prompt_sha256": "c1ed39ee7188057c973adea78d283fe5187e7af1e4cc211143d8eb2c3790ab86",
+      "done_reason": "stop",
+      "tok_in": 923,
+      "tok_out": 71,
+      "total_duration_ns": 1170786400
+    },
+    {
+      "prompt_sha256": "f5c47d1edc0b633675ec7270ec0ef51b10e3f02d0ded834f2a3b439b6b9d858b",
+      "done_reason": "length",
+      "tok_in": 1572,
+      "tok_out": 32,
+      "total_duration_ns": 904825400
+    },
+    {
+      "prompt_sha256": "61cbc81f450f3dc225a809d86b80d66b4459dba08ffe3250429bb25689adfd16",
+      "done_reason": "stop",
+      "tok_in": 1686,
+      "tok_out": 91,
+      "total_duration_ns": 1675586000
+    }
+  ]
+}

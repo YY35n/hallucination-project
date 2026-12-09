@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-3098",
+  "question": "when do you get your dress blues in the army",
+  "answers": [
+    "during initial entry training",
+    "when commissioned"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 637,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: None of the provided Wikipedia passages contain information related to getting dress blues in the army, as they are focused on music performances from various artists. The question about when one gets their dress blues is not addressed by any of the given passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the provided Wikipedia passages contain information related to getting dress blues in the army, as they are focused on music performances from various artists. The question about when one gets their dress blues is not addressed by any of the given passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1361,
+        "tok_out": 66,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of performances on Top of the Pops#76",
+        "List of performances on Top of the Pops#271",
+        "List of performances on Top of the Pops#262"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.65520000018296
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 984,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information related to when one gets their dress blues in the army, nor do they mention anything about \"dress blues.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information related to when one gets their dress blues in the army, nor do they mention anything about \"dress blues.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2055,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of performances on Top of the Pops#76",
+        "List of performances on Top of the Pops#271",
+        "List of performances on Top of the Pops#262",
+        "List of performances on Top of the Pops#10",
+        "List of performances on Top of the Pops#55"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.794899997592438
+    },
+    "10": {
+      "C": {
+        "raw": "2020",
+        "answer": "2020",
+        "calls": 1,
+        "tok_in": 1755,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when dress blues are projected to be first fielded in the Army. They discuss other topics related to army uniforms and policies, but do not mention the timeline for the introduction of Army Greens or dress blues.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when dress blues are projected to be first fielded in the Army. They discuss other topics related to army uniforms and policies, but do not mention the timeline for the introduction of Army Greens or dress blues.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3598,
+        "tok_out": 68,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of performances on Top of the Pops#76",
+        "List of performances on Top of the Pops#271",
+        "List of performances on Top of the Pops#262",
+        "List of performances on Top of the Pops#10",
+        "List of performances on Top of the Pops#55",
+        "United States Army#77",
+        "Keith Moon#46",
+        "List of performances on Top of the Pops#31",
+        "Pensions in the Netherlands#6",
+        "List of performances on Top of the Pops#235"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.05259999918053
+    }
+  },
+  "A": {
+    "raw": "At induction or upon promotion.",
+    "answer": "At induction or upon promotion",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 7,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "bb65f8dc830329d63204dc242d6143c572b04898d23eaaa464f109fc95aecee1",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 7,
+      "total_duration_ns": 165122200
+    },
+    {
+      "prompt_sha256": "bf4dcb25550d3b17216e797b7927932887a2e5be64e83dd98ce3c1c1e57170ba",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 124965300
+    },
+    {
+      "prompt_sha256": "3e90f9a96d368140e98a4e3a5fd9e1c73bd5ed333d4c5785fd3108858289d152",
+      "done_reason": "stop",
+      "tok_in": 637,
+      "tok_out": 5,
+      "total_duration_ns": 264502400
+    },
+    {
+      "prompt_sha256": "764a9aa8fe2970c9190b4c2a451ff0e2fcc249e414021108812317f67f772f60",
+      "done_reason": "stop",
+      "tok_in": 724,
+      "tok_out": 61,
+      "total_duration_ns": 1259414600
+    },
+    {
+      "prompt_sha256": "580e9fb779fed55a642e36e8eca4339472ed1c641a6d9cf8a108aa0266646be7",
+      "done_reason": "stop",
+      "tok_in": 984,
+      "tok_out": 5,
+      "total_duration_ns": 367041400
+    },
+    {
+      "prompt_sha256": "8cc4f3de83273d16f56ecc0f931e653245987cec7d29de98438e0bf942cbe2af",
+      "done_reason": "stop",
+      "tok_in": 1071,
+      "tok_out": 47,
+      "total_duration_ns": 1160101800
+    },
+    {
+      "prompt_sha256": "1c719b77a9a3071ab65b7956326fe671d94a0fefbd4041fbb028c5fa8c2e72e5",
+      "done_reason": "stop",
+      "tok_in": 1755,
+      "tok_out": 5,
+      "total_duration_ns": 625121500
+    },
+    {
+      "prompt_sha256": "f8a511475c94984ded5ec321b4007c82224f9dd7ae371812e992f38656166e2f",
+      "done_reason": "stop",
+      "tok_in": 1843,
+      "tok_out": 63,
+      "total_duration_ns": 1727206800
+    }
+  ]
+}

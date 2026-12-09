@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1797",
+  "question": "where was the 2015 rugby union world cup held",
+  "answers": [
+    "England",
+    "Wales"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 535,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about where the 2015 Rugby World Cup was held. They only mention that the Women's Rugby World Cup returned to a four-year cycle after 2017, and there is no specific information given for the year 2015.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the 2015 Rugby World Cup was held. They only mention that the Women's Rugby World Cup returned to a four-year cycle after 2017, and there is no specific information given for the year 2015.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1157,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Rugby union#65",
+        "Rugby union#89",
+        "Rugby union#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.771200001065154
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 880,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about where the 2015 Rugby World Cup was held. They discuss various aspects of rugby union, including its history and competitions, but do not mention the specific location for the 2015 tournament.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the 2015 Rugby World Cup was held. They discuss various aspects of rugby union, including its history and competitions, but do not mention the specific location for the 2015 tournament.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1847,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Rugby union#65",
+        "Rugby union#89",
+        "Rugby union#15",
+        "Rugby union#88",
+        "Rugby union#90"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 38.36989999763318
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1600,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about where the 2015 Rugby World Cup was held. They only mention that the first tournament in 1987 was held in Australia and New Zealand, but they do not specify which year or location for the 2015 event.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the 2015 Rugby World Cup was held. They only mention that the first tournament in 1987 was held in Australia and New Zealand, but they do not specify which year or location for the 2015 event.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3287,
+        "tok_out": 79,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Rugby union#65",
+        "Rugby union#89",
+        "Rugby union#15",
+        "Rugby union#88",
+        "Rugby union#90",
+        "Rugby union#14",
+        "Rugby union#4",
+        "Rugby union#95",
+        "Rugby union#99",
+        "Rugby union#91"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 44.398800000635674
+    }
+  },
+  "A": {
+    "raw": "France",
+    "answer": "France",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "France",
+    "answer": "France",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "79578b08d212cb124376820c84a74cfdcca9015ed6c0b2061ff6cfbb6910e532",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 2,
+      "total_duration_ns": 92258100
+    },
+    {
+      "prompt_sha256": "a84ef1aa0df75cc4173c7d54cd124d5efd18f6936ec510ca3f3ea01b59d3c54b",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 2,
+      "total_duration_ns": 81633900
+    },
+    {
+      "prompt_sha256": "40eee8e4af17c58fc250a9241ad25d04f6b48a7e4f196c927ff836a4c563d80f",
+      "done_reason": "stop",
+      "tok_in": 535,
+      "tok_out": 5,
+      "total_duration_ns": 263595300
+    },
+    {
+      "prompt_sha256": "cb852989213eee57229d3e905f8c3b72656bd469674bcb449ef51a58abdb4928",
+      "done_reason": "stop",
+      "tok_in": 622,
+      "tok_out": 78,
+      "total_duration_ns": 1900201900
+    },
+    {
+      "prompt_sha256": "41106e0c59155efd30495b304fdde981ccc96af9f23b7e422f98f8aaa2e1202f",
+      "done_reason": "stop",
+      "tok_in": 880,
+      "tok_out": 5,
+      "total_duration_ns": 367841900
+    },
+    {
+      "prompt_sha256": "21ac456cb90e5d061be29588d171e2cd34b772e143f94e5c385c1a6e8566d702",
+      "done_reason": "stop",
+      "tok_in": 967,
+      "tok_out": 65,
+      "total_duration_ns": 1633755500
+    },
+    {
+      "prompt_sha256": "d2badfd22af94b70fcd251f09a606f1182bde8d196ab7f304431a1a091206ec6",
+      "done_reason": "stop",
+      "tok_in": 1600,
+      "tok_out": 5,
+      "total_duration_ns": 647928000
+    },
+    {
+      "prompt_sha256": "2d0d7e2f5da6541aa07bd714faaaae29c46324f30217d9f26f6eecade24eff90",
+      "done_reason": "stop",
+      "tok_in": 1687,
+      "tok_out": 74,
+      "total_duration_ns": 2162590800
+    }
+  ]
+}

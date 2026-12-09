@@ -1,0 +1,180 @@
+{
+  "qid": "nq-dev-361",
+  "question": "kings and queens of england in the 1900s",
+  "answers": [
+    "George V",
+    "George VI",
+    "Edward VIII",
+    "Elizabeth II",
+    "Edward VII"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 494,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about kings and queens of England in the 1900s, focusing instead on drag culture and terminology.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about kings and queens of England in the 1900s, focusing instead on drag culture and terminology.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1075,
+        "tok_out": 53,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Drag queen#12",
+        "Drag queen#14",
+        "Drag queen#29"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.86300000094343
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 787,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Oonagh, Una or Nuala\nREASON: The passages do not provide any information about the kings and queens of England in the 1900s. They discuss drag queens, female impersonation, and fairy queens but do not address English royalty from that time period.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the kings and queens of England in the 1900s. They discuss drag queens, female impersonation, and fairy queens but do not address English royalty from that time period.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1661,
+        "tok_out": 73,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Drag queen#12",
+        "Drag queen#14",
+        "Drag queen#29",
+        "Rugby union#92",
+        "Fairy Queen#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.638200002897065
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1490,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the Kings and Queens of England in the 1900s. They focus on various topics related to drag queens, Brooklyn, and other unrelated subjects.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the Kings and Queens of England in the 1900s. They focus on various topics related to drag queens, Brooklyn, and other unrelated subjects.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3067,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Drag queen#12",
+        "Drag queen#14",
+        "Drag queen#29",
+        "Rugby union#92",
+        "Fairy Queen#0",
+        "Brooklyn#0",
+        "Drag queen#20",
+        "Drag queen#25",
+        "Brooklyn#7",
+        "Brooklyn#36"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.12969999789493
+    }
+  },
+  "A": {
+    "raw": "None",
+    "answer": "None",
+    "calls": 1,
+    "tok_in": 64,
+    "tok_out": 2,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 81,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9b6b7fd8c0642eacaf99f96ab20bdf1eebef5bbae52634f17a0386a2ff7176b1",
+      "done_reason": "stop",
+      "tok_in": 64,
+      "tok_out": 2,
+      "total_duration_ns": 66801600
+    },
+    {
+      "prompt_sha256": "0b4648f3e4b179ff0d6fc95de86808a3da942121dc357e9910a2f367fde169b7",
+      "done_reason": "stop",
+      "tok_in": 81,
+      "tok_out": 5,
+      "total_duration_ns": 116427500
+    },
+    {
+      "prompt_sha256": "d3b2c94c19e86bff349ce938871d04669eab72b0c84c67821fce936e3cf1cd88",
+      "done_reason": "stop",
+      "tok_in": 494,
+      "tok_out": 5,
+      "total_duration_ns": 216585100
+    },
+    {
+      "prompt_sha256": "16a74dcea0428c49bb5437e8c6cc29b9b0e316d32a9d477c5e0a37d366919cb7",
+      "done_reason": "stop",
+      "tok_in": 581,
+      "tok_out": 48,
+      "total_duration_ns": 1002593200
+    },
+    {
+      "prompt_sha256": "457b613e57e895272307eb8dabc2db59ab827f7470f8f1e509192e85e113e0e4",
+      "done_reason": "stop",
+      "tok_in": 787,
+      "tok_out": 5,
+      "total_duration_ns": 344480400
+    },
+    {
+      "prompt_sha256": "b195ebd57859f7ad80fa111c39f692facfb1b82cb15ac2a1367eb1c1fc25a2a3",
+      "done_reason": "stop",
+      "tok_in": 874,
+      "tok_out": 68,
+      "total_duration_ns": 1436685200
+    },
+    {
+      "prompt_sha256": "5e43d92ed07006d7ba3f4bc55567ef9aa9a6639e87d97d02ac06ae4f77f80309",
+      "done_reason": "stop",
+      "tok_in": 1490,
+      "tok_out": 5,
+      "total_duration_ns": 538491000
+    },
+    {
+      "prompt_sha256": "7f21ac9c8a4235ab2ffaadd8aa9c24f2257985483c1d70eccd33d3185e23a136",
+      "done_reason": "stop",
+      "tok_in": 1577,
+      "tok_out": 58,
+      "total_duration_ns": 1529426100
+    }
+  ]
+}

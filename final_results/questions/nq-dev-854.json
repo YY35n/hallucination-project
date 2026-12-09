@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-854",
+  "question": "how many times have real madrid won the champions league in a row",
+  "answers": [
+    "five times",
+    "five"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "five",
+        "answer": "five",
+        "calls": 1,
+        "tok_in": 542,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: five\nREASON: Passage [2] states \"Only one club has won all of their matches in a single tournament en route to winning the Champions League 15 times, and Real Madrid is the only club to have won it five times in a row.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] states \"Only one club has won all of their matches in a single tournament en route to winning the Champions League 15 times, and Real Madrid is the only club to have won it five times in a row.\"",
+        "answer": "five",
+        "calls": 2,
+        "tok_in": 1168,
+        "tok_out": 64,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#0",
+        "UEFA Champions League#4",
+        "History of Real Madrid CF#2"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 34.621899998455774
+    },
+    "5": {
+      "C": {
+        "raw": "five",
+        "answer": "five",
+        "calls": 1,
+        "tok_in": 870,
+        "tok_out": 2,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: five\nREASON: Passage [1] states \"Real Madrid is the only club to have won it five times in a row (the first five editions).\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states \"Real Madrid is the only club to have won it five times in a row (the first five editions).\"",
+        "answer": "five",
+        "calls": 2,
+        "tok_in": 1824,
+        "tok_out": 43,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#0",
+        "UEFA Champions League#4",
+        "History of Real Madrid CF#2",
+        "UEFA Champions League#42",
+        "European Cup and UEFA Champions League records and statistics#164"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 38.0656999986968
+    },
+    "10": {
+      "C": {
+        "raw": "Five times",
+        "answer": "Five times",
+        "calls": 1,
+        "tok_in": 1729,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Five times\nREASON: Passage [1] states \"Real Madrid is the only club to have won it five times in a row (the first five editions).\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] states \"Real Madrid is the only club to have won it five times in a row (the first five editions).\"",
+        "answer": "Five times",
+        "calls": 2,
+        "tok_in": 3543,
+        "tok_out": 45,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "European Cup and UEFA Champions League records and statistics#0",
+        "UEFA Champions League#4",
+        "History of Real Madrid CF#2",
+        "UEFA Champions League#42",
+        "European Cup and UEFA Champions League records and statistics#164",
+        "History of Real Madrid CF#112",
+        "History of Real Madrid CF#1",
+        "European Cup and UEFA Champions League records and statistics#81",
+        "European Cup and UEFA Champions League records and statistics#159",
+        "European Cup and UEFA Champions League records and statistics#163"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 40.554499999416294
+    }
+  },
+  "A": {
+    "raw": "4 times",
+    "answer": "4 times",
+    "calls": 1,
+    "tok_in": 63,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 80,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "6951cbd4236f2ed5f68aef8aa7af79bd6a18c3a563bd44a6b41a0335c7c851de",
+      "done_reason": "stop",
+      "tok_in": 63,
+      "tok_out": 3,
+      "total_duration_ns": 66225500
+    },
+    {
+      "prompt_sha256": "43f0e0ae4dbf047ea87526664ceffcca37348a5de0efd96d2531162a5548b1d8",
+      "done_reason": "stop",
+      "tok_in": 80,
+      "tok_out": 5,
+      "total_duration_ns": 84813300
+    },
+    {
+      "prompt_sha256": "6d43367d236eedb956986ec85e9e357a6ae19ab67b603cd92c7669a2114aab9e",
+      "done_reason": "stop",
+      "tok_in": 542,
+      "tok_out": 2,
+      "total_duration_ns": 168359800
+    },
+    {
+      "prompt_sha256": "22bb8fa6238e9f9efd7b48303527b7863fa4b65f7f25fee3b93b45478f148e1e",
+      "done_reason": "stop",
+      "tok_in": 626,
+      "tok_out": 62,
+      "total_duration_ns": 915983300
+    },
+    {
+      "prompt_sha256": "d84fd7f211075630c1b3aec51f80c44398489750ba43ad44eb358d82a24b4c57",
+      "done_reason": "stop",
+      "tok_in": 870,
+      "tok_out": 2,
+      "total_duration_ns": 262448200
+    },
+    {
+      "prompt_sha256": "919c07da5354ff417e5a2a558e46e13c0d307d84761cd51c5ef3647fbf75ab70",
+      "done_reason": "stop",
+      "tok_in": 954,
+      "tok_out": 41,
+      "total_duration_ns": 825450700
+    },
+    {
+      "prompt_sha256": "09efc718ecd3010b986a787401af6eced574a3e0d6273a66eaf26f3ce072f2bf",
+      "done_reason": "stop",
+      "tok_in": 1729,
+      "tok_out": 3,
+      "total_duration_ns": 582075600
+    },
+    {
+      "prompt_sha256": "8914b7c7e8a8a330d40ae928cbba377e8881d61e47700adeb7f123002bad72be",
+      "done_reason": "stop",
+      "tok_in": 1814,
+      "tok_out": 42,
+      "total_duration_ns": 1091193200
+    }
+  ]
+}

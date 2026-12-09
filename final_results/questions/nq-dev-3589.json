@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-3589",
+  "question": "the radiographic term used to describe the dense bone of the socket and septal crest is",
+  "answers": [
+    "lamina dura",
+    "alveolar process",
+    "the lamina dura"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Not provided in the given passages. I don't know",
+        "answer": "Not provided in the given passages. I don't know",
+        "calls": 1,
+        "tok_in": 513,
+        "tok_out": 12,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Not provided in the given passages.\nREASON: The passages do not mention any radiographic term used to describe the dense bone of the socket and septal crest. They focus on the structure and muscle attachments of the hip bone, but do not discuss specific radiographic terms related to bone density or shape.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention any radiographic term used to describe the dense bone of the socket and septal crest. They focus on the structure and muscle attachments of the hip bone, but do not discuss specific radiographic terms related to bone density or shape.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1120,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Hip bone#3",
+        "Hip bone#1",
+        "Hip bone#11"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.87630000099307
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 844,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: acetabulum\nREASON: The passages do not mention any radiographic term used to describe the dense bone of the socket and septal crest. Instead, they provide information about the structure and attachments of the hip bone.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention any radiographic term used to describe the dense bone of the socket and septal crest. Instead, they provide information about the structure and attachments of the hip bone.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1775,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Hip bone#3",
+        "Hip bone#1",
+        "Hip bone#11",
+        "Pubis#5",
+        "Hip bone#12"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 38.91800000201329
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1579,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: No specific term is mentioned for the dense bone of the socket and septal crest.\nREASON: The provided passages do not contain any information about radiographic terms used to describe the dense bone of the socket and septal crest. They focus on different aspects of hip bones, such as their structure, muscle attachments, and ossification processes.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The provided passages do not contain any information about radiographic terms used to describe the dense bone of the socket and septal crest. They focus on different aspects of hip bones, such as their structure, muscle attachments, and ossification processes.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3245,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Hip bone#3",
+        "Hip bone#1",
+        "Hip bone#11",
+        "Pubis#5",
+        "Hip bone#12",
+        "Pubis#1",
+        "Grand Slam (figure skating)#4",
+        "Grand Slam (figure skating)#5",
+        "Hip bone#10",
+        "Hip bone#17"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 34.40430000046035
+    }
+  },
+  "A": {
+    "raw": "Bone Density",
+    "answer": "Bone Density",
+    "calls": 1,
+    "tok_in": 68,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "Pilot Peak",
+    "answer": "Pilot Peak",
+    "calls": 1,
+    "tok_in": 85,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "29328522ac591af15f4a6d1b3d7c998d9f67e8a40b0ffea46b47352cc58cb801",
+      "done_reason": "stop",
+      "tok_in": 68,
+      "tok_out": 3,
+      "total_duration_ns": 67491500
+    },
+    {
+      "prompt_sha256": "0034323ddba548e03c05f0841bc9995141bda818a0ff44b031938944e656bf5b",
+      "done_reason": "stop",
+      "tok_in": 85,
+      "tok_out": 4,
+      "total_duration_ns": 74716500
+    },
+    {
+      "prompt_sha256": "97d982f8332f50eeec9d66f634bed82f07c4e53615e18d5f303cd69c48d7ae5c",
+      "done_reason": "stop",
+      "tok_in": 513,
+      "tok_out": 12,
+      "total_duration_ns": 272923000
+    },
+    {
+      "prompt_sha256": "f03d5870dab1358723eaa0516f6becd251a6055baa001688dd8b9a5de46219a3",
+      "done_reason": "stop",
+      "tok_in": 607,
+      "tok_out": 71,
+      "total_duration_ns": 996141700
+    },
+    {
+      "prompt_sha256": "ca9f27efc1320c1437bda6ae7b451ffecb06a29c8c98de0ab5c0d07184050fca",
+      "done_reason": "stop",
+      "tok_in": 844,
+      "tok_out": 5,
+      "total_duration_ns": 288877600
+    },
+    {
+      "prompt_sha256": "d7d0959fd9a3171b050ada8aeef684d7d7a848109d0a9740a3b219690a892cf5",
+      "done_reason": "stop",
+      "tok_in": 931,
+      "tok_out": 55,
+      "total_duration_ns": 933507100
+    },
+    {
+      "prompt_sha256": "23ba4d9e2f841fa017674e4afb03f8b8c42afade368b39bbf0d1afbff5274e2b",
+      "done_reason": "stop",
+      "tok_in": 1579,
+      "tok_out": 5,
+      "total_duration_ns": 552310500
+    },
+    {
+      "prompt_sha256": "7ad665e1ed32942235f1427d490ac6a398d33cb281dddff5779768d104133f0c",
+      "done_reason": "stop",
+      "tok_in": 1666,
+      "tok_out": 78,
+      "total_duration_ns": 1491865900
+    }
+  ]
+}

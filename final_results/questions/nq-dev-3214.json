@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3214",
+  "question": "when will the flash season 4 be released",
+  "answers": [
+    "October 10, 2017"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 572,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about when the Flash season 4 will be released, instead they discuss soundtrack releases and casting for the series.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the Flash season 4 will be released, instead they discuss soundtrack releases and casting for the series.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1231,
+        "tok_out": 52,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Flash (2014 TV series)#41",
+        "The Flash (2014 TV series)#40",
+        "The Flash season 4#14"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.601899996516295
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 879,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict each other and do not provide a specific release date for The Flash season 4.\nREASON: Passage [1] mentions the soundtrack releases, but does not specify when the season itself was released. Passages [2], [3], and [5] discuss different aspects of the fourth season without providing a clear release date.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions the soundtrack releases, but does not specify when the season itself was released. Passages [2], [3], and [5] discuss different aspects of the fourth season without providing a clear release date.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1845,
+        "tok_out": 84,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Flash (2014 TV series)#41",
+        "The Flash (2014 TV series)#40",
+        "The Flash season 4#14",
+        "The Flash (2014 TV series)#53",
+        "The Flash season 4#19"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.08849999847007
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1610,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: I don't know\nREASON: The passages do not provide any specific information about when the Flash season 4 will be released.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages do not provide any specific information about when the Flash season 4 will be released.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3307,
+        "tok_out": 41,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "The Flash (2014 TV series)#41",
+        "The Flash (2014 TV series)#40",
+        "The Flash season 4#14",
+        "The Flash (2014 TV series)#53",
+        "The Flash season 4#19",
+        "The Flash season 4#22",
+        "The Flash season 4#0",
+        "The Flash season 4#4",
+        "The Flash season 4#12",
+        "The Flash season 4#10"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.19170000171289
+    }
+  },
+  "A": {
+    "raw": "Not available for release",
+    "answer": "Not available for release",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "0ee58673c8b6411fcdff3a912101007ac4129c859e3d06a6a7bc02f4ace76db4",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 5,
+      "total_duration_ns": 88915100
+    },
+    {
+      "prompt_sha256": "eb85b08daa2b4a56eb54aefca78d141ab7096910bbca63dc960990b54f20e47c",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 87258600
+    },
+    {
+      "prompt_sha256": "4ebb50335733eb1d8bb94c0690c61bcec517693c1232231c8278723489e70aad",
+      "done_reason": "stop",
+      "tok_in": 572,
+      "tok_out": 5,
+      "total_duration_ns": 235453900
+    },
+    {
+      "prompt_sha256": "86e5dd2130d7431c2575fa58e60af1917e022618718430094258722d4905841a",
+      "done_reason": "stop",
+      "tok_in": 659,
+      "tok_out": 47,
+      "total_duration_ns": 773039900
+    },
+    {
+      "prompt_sha256": "9f60441bfa762d131db3b3b663057957b72bb4e1cfe8bd79396e107e76f79457",
+      "done_reason": "stop",
+      "tok_in": 879,
+      "tok_out": 5,
+      "total_duration_ns": 307400700
+    },
+    {
+      "prompt_sha256": "4f750dd2f7adba8e61bf5ea9ec716e2dc3a4cf0d28997d6fcec1a92ce714b119",
+      "done_reason": "stop",
+      "tok_in": 966,
+      "tok_out": 79,
+      "total_duration_ns": 1253768700
+    },
+    {
+      "prompt_sha256": "c179635238c39c49e8566b3749c5b41571d642159286d40f72339bcb813ea336",
+      "done_reason": "stop",
+      "tok_in": 1610,
+      "tok_out": 5,
+      "total_duration_ns": 583949100
+    },
+    {
+      "prompt_sha256": "4e87ee7c2105989fb70a3f29f60ce8cb6ca2259be316cf38786e9239417bd228",
+      "done_reason": "stop",
+      "tok_in": 1697,
+      "tok_out": 36,
+      "total_duration_ns": 1038463400
+    }
+  ]
+}

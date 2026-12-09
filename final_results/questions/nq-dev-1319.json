@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1319",
+  "question": "who is the guy who walked across the twin towers",
+  "answers": [
+    "Philippe Petit"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Philippe Petit",
+        "answer": "Philippe Petit",
+        "calls": 1,
+        "tok_in": 539,
+        "tok_out": 4,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Philippe Petit\nREASON: Passages [1] and [2] both mention Philippe Petit as the person who walked between the Twin Towers of the World Trade Center in 1974.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1] and [2] both mention Philippe Petit as the person who walked between the Twin Towers of the World Trade Center in 1974.",
+        "answer": "Philippe Petit",
+        "calls": 2,
+        "tok_in": 1163,
+        "tok_out": 53,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Philippe Petit#6",
+        "World Trade Center (1973–2001)#77",
+        "The Walk (2015 film)#7"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 23.121300000639167
+    },
+    "5": {
+      "C": {
+        "raw": "Philippe Petit",
+        "answer": "Philippe Petit",
+        "calls": 1,
+        "tok_in": 850,
+        "tok_out": 4,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Philippe Petit\nREASON: Passages [1], [2], and [3] all mention Philippe Petit as the person who walked between the Twin Towers in 1974.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [2], and [3] all mention Philippe Petit as the person who walked between the Twin Towers in 1974.",
+        "answer": "Philippe Petit",
+        "calls": 2,
+        "tok_in": 1785,
+        "tok_out": 51,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Philippe Petit#6",
+        "World Trade Center (1973–2001)#77",
+        "The Walk (2015 film)#7",
+        "World Trade Center (1973–2001)#4",
+        "The Walk (2015 film)#14"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.978700002568075
+    },
+    "10": {
+      "C": {
+        "raw": "Philippe Petit",
+        "answer": "Philippe Petit",
+        "calls": 1,
+        "tok_in": 1631,
+        "tok_out": 4,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Philippe Petit\nREASON: Passages [1], [2], and [3] all mention Philippe Petit as the person who walked between the Twin Towers of the World Trade Center in 1974.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [2], and [3] all mention Philippe Petit as the person who walked between the Twin Towers of the World Trade Center in 1974.",
+        "answer": "Philippe Petit",
+        "calls": 2,
+        "tok_in": 3347,
+        "tok_out": 56,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Philippe Petit#6",
+        "World Trade Center (1973–2001)#77",
+        "The Walk (2015 film)#7",
+        "World Trade Center (1973–2001)#4",
+        "The Walk (2015 film)#14",
+        "Philippe Petit#19",
+        "Philippe Petit#4",
+        "World Trade Center (1973–2001)#37",
+        "The Walk (2015 film)#8",
+        "World Trade Center (1973–2001)#31"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 25.358099999721162
+    }
+  },
+  "A": {
+    "raw": "Jason Powell",
+    "answer": "Jason Powell",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "95527dbbedf6b9048e5078957c7a685ab9156ed92655bab2c2eb748e45a80d1c",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 3,
+      "total_duration_ns": 74164300
+    },
+    {
+      "prompt_sha256": "62c23956f451ff3009437de117d699cd8f1a1cb36a6ace7be038268d5b075674",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 92567400
+    },
+    {
+      "prompt_sha256": "2c3cfa4c841a432c457adf14aa9ad6e46cab997f408f01c408ef5cd8947e0bff",
+      "done_reason": "stop",
+      "tok_in": 539,
+      "tok_out": 4,
+      "total_duration_ns": 216089200
+    },
+    {
+      "prompt_sha256": "4201e1ed16b80eedcc6942a8fa24c96985da097900fde785e91c5611d8bb7d54",
+      "done_reason": "stop",
+      "tok_in": 624,
+      "tok_out": 49,
+      "total_duration_ns": 858508800
+    },
+    {
+      "prompt_sha256": "24270665d4c8530c72b110575cb6552dc1078de2c69dc23407dbb7792302825a",
+      "done_reason": "stop",
+      "tok_in": 850,
+      "tok_out": 4,
+      "total_duration_ns": 299897800
+    },
+    {
+      "prompt_sha256": "89f33713fcb0adebad33500f77bf2c0732f12aee53d14dfb65272cfd610f52cf",
+      "done_reason": "stop",
+      "tok_in": 935,
+      "tok_out": 47,
+      "total_duration_ns": 901267000
+    },
+    {
+      "prompt_sha256": "dc1db3a65cc191c9ef7bcb150335b14e4264abfa394e73eaf8c2ea6075cc1ad7",
+      "done_reason": "stop",
+      "tok_in": 1631,
+      "tok_out": 4,
+      "total_duration_ns": 574931100
+    },
+    {
+      "prompt_sha256": "6a7979a41ba3e51926464f0ca2458d2c2cce1c80dba2cc5f25362ebb6da6c076",
+      "done_reason": "stop",
+      "tok_in": 1716,
+      "tok_out": 52,
+      "total_duration_ns": 1341089500
+    }
+  ]
+}

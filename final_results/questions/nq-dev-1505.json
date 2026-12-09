@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1505",
+  "question": "who has the oldest team in the nba",
+  "answers": [
+    "Sacramento Kings",
+    "New York Knickerbockers"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 531,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nat Hickey\nREASON: Passages [1] and [3] both mention Nat Hickey as the oldest person ever to play in the NBA, contradicting the draft answer that \"I don't know.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [3] both mention Nat Hickey as the oldest person ever to play in the NBA, contradicting the draft answer that \"I don't know.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1149,
+        "tok_out": 59,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "All-NBA Team#6",
+        "List of oldest and youngest NBA players#1",
+        "List of oldest and youngest NBA players#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.305299997446127
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 836,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nat Hickey\nREASON: Passages [1] and [3] both mention Nat Hickey as the oldest person ever to play in the NBA, contradicting the draft answer which states \"I don't know\".",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [3] both mention Nat Hickey as the oldest person ever to play in the NBA, contradicting the draft answer which states \"I don't know\".",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1759,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "All-NBA Team#6",
+        "List of oldest and youngest NBA players#1",
+        "List of oldest and youngest NBA players#0",
+        "List of oldest and youngest NBA players#4",
+        "All-NBA Team#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.502199997077696
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1492,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Nat Hickey\nREASON: Passage [1] mentions that Nat Hickey, a coach who activated himself as a player for a game two days before his 46th birthday, was the oldest person ever to play in the NBA.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions that Nat Hickey, a coach who activated himself as a player for a game two days before his 46th birthday, was the oldest person ever to play in the NBA.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3071,
+        "tok_out": 64,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "All-NBA Team#6",
+        "List of oldest and youngest NBA players#1",
+        "List of oldest and youngest NBA players#0",
+        "List of oldest and youngest NBA players#4",
+        "All-NBA Team#0",
+        "List of oldest and youngest NBA players#7",
+        "All-NBA Team#1",
+        "List of oldest and youngest NBA players#6",
+        "List of oldest and youngest NBA players#9",
+        "All-NBA Team#5"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.3765999970783
+    }
+  },
+  "A": {
+    "raw": "San Antonio Spurs",
+    "answer": "San Antonio Spurs",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "2ead556186b31f76b76660ab357d0cbc931d50622f4092f2539611ae480e04b9",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 81805900
+    },
+    {
+      "prompt_sha256": "2b9c698c96847328e8f3de7becdda44d950156fdcaf9e7fe5a33639a32cfd2ba",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 93703400
+    },
+    {
+      "prompt_sha256": "0a9b36de0f3d97594708aca75d2f211d33cf2461197446a0df5f9ccc6dcf5be7",
+      "done_reason": "stop",
+      "tok_in": 531,
+      "tok_out": 5,
+      "total_duration_ns": 204217300
+    },
+    {
+      "prompt_sha256": "56886a443a7a4c09f590713d56682572a01167014510171b5e3632812c75f367",
+      "done_reason": "stop",
+      "tok_in": 618,
+      "tok_out": 54,
+      "total_duration_ns": 822123000
+    },
+    {
+      "prompt_sha256": "6db8d3c23c1844343ebe96c13149ba2403857afc3440cf245c7a0317bd38b809",
+      "done_reason": "stop",
+      "tok_in": 836,
+      "tok_out": 5,
+      "total_duration_ns": 293685100
+    },
+    {
+      "prompt_sha256": "3c1a3248f5e21a5b3daf97521bb24330a627f26b1ea45aab1137cbe3abfcfe63",
+      "done_reason": "stop",
+      "tok_in": 923,
+      "tok_out": 55,
+      "total_duration_ns": 931554900
+    },
+    {
+      "prompt_sha256": "af067d7c578d08b77a8110954567b3bdc829c43356c9deb79edff5dfde9d2623",
+      "done_reason": "stop",
+      "tok_in": 1492,
+      "tok_out": 5,
+      "total_duration_ns": 511007400
+    },
+    {
+      "prompt_sha256": "49fe2fd36b88d0d97ab479d2259a93693cdf672e7a22a15920d7d9f0ce614319",
+      "done_reason": "stop",
+      "tok_in": 1579,
+      "tok_out": 59,
+      "total_duration_ns": 1225925000
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1151",
+  "question": "what does a heart rate of 131 mean",
+  "answers": [
+    "Tachycardia",
+    "tachycardia in adults"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 523,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 131\nREASON: The passages do not provide a specific interpretation or meaning for a heart rate of 131, and instead focus on different aspects of the heart such as its structure and function. There is no information given that would allow us to determine what a heart rate of 131 means based solely on the provided passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a specific interpretation or meaning for a heart rate of 131, and instead focus on different aspects of the heart such as its structure and function. There is no information given that would allow us to determine what a heart rate of 131 means based solely on the provided passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1133,
+        "tok_out": 87,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Cardiotocography#9",
+        "Heart#49",
+        "Heart#45"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.546899999520974
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 796,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: 131\nREASON: The passages do not provide a specific interpretation of a heart rate of 131, and they discuss various aspects of the heart and its functions rather than defining what a particular heart rate means.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a specific interpretation of a heart rate of 131, and they discuss various aspects of the heart and its functions rather than defining what a particular heart rate means.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1679,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Cardiotocography#9",
+        "Heart#49",
+        "Heart#45",
+        "Heart#52",
+        "Cardiotocography#22"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 19.540299999789568
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1512,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages provided do not give a specific meaning for a heart rate of 131. They discuss various aspects of the heart and its function but do not define or interpret what a heart rate of 131 means in any particular context.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provided do not give a specific meaning for a heart rate of 131. They discuss various aspects of the heart and its function but do not define or interpret what a heart rate of 131 means in any particular context.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3111,
+        "tok_out": 69,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Cardiotocography#9",
+        "Heart#49",
+        "Heart#45",
+        "Heart#52",
+        "Cardiotocography#22",
+        "Heart failure with preserved ejection fraction#27",
+        "Anatomy of the human heart#18",
+        "Heart failure with preserved ejection fraction#24",
+        "Heart#28",
+        "Heart#32"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 17.760300001100404
+    }
+  },
+  "A": {
+    "raw": "It indicates a moderate to vigorous activity level.",
+    "answer": "It indicates a moderate to vigorous activity level",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 10,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "025fef638f5f3e9d5b40cd7a9cb94f9cfb76ff4f83589f762987bf53a448410f",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 10,
+      "total_duration_ns": 149932500
+    },
+    {
+      "prompt_sha256": "30953ffc8ae37af647ab66dfe7daef74239b7aa041ccbf3d4f06b8496dbef1e4",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 86774000
+    },
+    {
+      "prompt_sha256": "accfc9221e8f490aaeab3cc6f99cdebba141c9066fe2f2e624c3967e1580ab22",
+      "done_reason": "stop",
+      "tok_in": 523,
+      "tok_out": 5,
+      "total_duration_ns": 220635100
+    },
+    {
+      "prompt_sha256": "606d70c4105549a554a2cfb82f9688afdac3011ee19e7cdfb6b5f3129f911d5a",
+      "done_reason": "stop",
+      "tok_in": 610,
+      "tok_out": 82,
+      "total_duration_ns": 1120709300
+    },
+    {
+      "prompt_sha256": "7ac1e651cc93a6371cb256a70a2ee2ce4c4e12c7d8db65c9f7de531264585eb0",
+      "done_reason": "stop",
+      "tok_in": 796,
+      "tok_out": 5,
+      "total_duration_ns": 281660000
+    },
+    {
+      "prompt_sha256": "476b4d4f2c5cbaabc0df1da43f85ae61cc7f197023c6170eab710deb6999dbc3",
+      "done_reason": "stop",
+      "tok_in": 883,
+      "tok_out": 57,
+      "total_duration_ns": 951275400
+    },
+    {
+      "prompt_sha256": "1fc6fa3fb26004ed7aa677b8ee721c804351b331935e9f6fcee981c8b0f404ec",
+      "done_reason": "stop",
+      "tok_in": 1512,
+      "tok_out": 5,
+      "total_duration_ns": 530599400
+    },
+    {
+      "prompt_sha256": "1b961567dd1ab7bee855d54edab7bb0f9f13f867a8f5025995d3a9a9886ae831",
+      "done_reason": "stop",
+      "tok_in": 1599,
+      "tok_out": 64,
+      "total_duration_ns": 1306333200
+    }
+  ]
+}

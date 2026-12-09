@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-2982",
+  "question": "another name for a hairpin bend crossword clue",
+  "answers": [
+    "hairpin bend",
+    "switchback",
+    "hairpin corner",
+    "switchbacks"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Shortz",
+        "answer": "Shortz",
+        "calls": 1,
+        "tok_in": 545,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Shortz\nREASON: Passage [1] mentions that \"Shortz himself is 1 Shortz famous,\" referring to Will Shortz, who invented the measure known as the \"Shortz.\" This indicates that \"Shortz\" could be another name for a hairpin bend in crossword clues.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] mentions that \"Shortz himself is 1 Shortz famous,\" referring to Will Shortz, who invented the measure known as the \"Shortz.\" This indicates that \"Shortz\" could be another name for a hairpin bend in crossword clues.",
+        "answer": "Shortz",
+        "calls": 2,
+        "tok_in": 1175,
+        "tok_out": 73,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of humorous units of measurement#28",
+        "Aorta#1",
+        "Social Security (United States)#110"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.41959999932442
+    },
+    "5": {
+      "C": {
+        "raw": "Shortz",
+        "answer": "Shortz",
+        "calls": 1,
+        "tok_in": 831,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Shortz\nREASON: Passage [1] mentions that Will Shortz is 1 Shortz famous, suggesting \"Shortz\" could be another name for a hairpin bend crossword clue.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] mentions that Will Shortz is 1 Shortz famous, suggesting \"Shortz\" could be another name for a hairpin bend crossword clue.",
+        "answer": "Shortz",
+        "calls": 2,
+        "tok_in": 1747,
+        "tok_out": 51,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of humorous units of measurement#28",
+        "Aorta#1",
+        "Social Security (United States)#110",
+        "List of NCIS: Los Angeles characters#155",
+        "Hawaii hotspot#35"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.750799999717856
+    },
+    "10": {
+      "C": {
+        "raw": "Springfield",
+        "answer": "Springfield",
+        "calls": 1,
+        "tok_in": 1557,
+        "tok_out": 3,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Springfield\nREASON: Passage [1] mentions \"Springfield (county fairs)\" as a rating scale for county fairs, which could be interpreted as another name or reference to a hairpin bend crossword clue.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] mentions \"Springfield (county fairs)\" as a rating scale for county fairs, which could be interpreted as another name or reference to a hairpin bend crossword clue.",
+        "answer": "Springfield",
+        "calls": 2,
+        "tok_in": 3198,
+        "tok_out": 56,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of humorous units of measurement#28",
+        "Aorta#1",
+        "Social Security (United States)#110",
+        "List of NCIS: Los Angeles characters#155",
+        "Hawaii hotspot#35",
+        "Hawaii hotspot#8",
+        "Oregon#6",
+        "Lake#18",
+        "Hawaii hotspot#32",
+        "Hawaii hotspot#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.737799998751143
+    }
+  },
+  "A": {
+    "raw": "Loop Variation",
+    "answer": "Loop Variation",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "reverse curve",
+    "answer": "reverse curve",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "8070ed19150bfe81ac1a227fb7cd0572f137548251ebf7182e6cb2e7b5a70395",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 71869600
+    },
+    {
+      "prompt_sha256": "620bb39fed06a56fea6a34be48f9881c49e09b9b4fa508251ad590a240e8b4ff",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 3,
+      "total_duration_ns": 67467000
+    },
+    {
+      "prompt_sha256": "c15207053766f1c9b5df08e2f0d627f63fa791f19f48c1c799f60006a943e184",
+      "done_reason": "stop",
+      "tok_in": 545,
+      "tok_out": 3,
+      "total_duration_ns": 184472100
+    },
+    {
+      "prompt_sha256": "3d3058bed3471fd40eca09fa37a1fbfad0010e6e382dc1ba4caac7c4fb71cd56",
+      "done_reason": "stop",
+      "tok_in": 630,
+      "tok_out": 70,
+      "total_duration_ns": 1002959600
+    },
+    {
+      "prompt_sha256": "efb78cb41ded1cea8ca4a5c3027fecf639005bb3b62597f9867304547fb7d696",
+      "done_reason": "stop",
+      "tok_in": 831,
+      "tok_out": 3,
+      "total_duration_ns": 270441800
+    },
+    {
+      "prompt_sha256": "5144cb59e1d06410bd805631569a3b3131c0857150e84bf080af61fdaa095ee7",
+      "done_reason": "stop",
+      "tok_in": 916,
+      "tok_out": 48,
+      "total_duration_ns": 826980100
+    },
+    {
+      "prompt_sha256": "e92449686765ac93058537ef1c8659cae1ceb38fed6c14597dbd2187b234b7dd",
+      "done_reason": "stop",
+      "tok_in": 1557,
+      "tok_out": 3,
+      "total_duration_ns": 516420500
+    },
+    {
+      "prompt_sha256": "df3f87ef6dcffbbdac9a6b2e47bf02e0fb4fdbbfedbca6c83f9c110ce48cb740",
+      "done_reason": "stop",
+      "tok_in": 1641,
+      "tok_out": 53,
+      "total_duration_ns": 1177850900
+    }
+  ]
+}

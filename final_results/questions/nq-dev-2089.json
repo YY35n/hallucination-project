@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2089",
+  "question": "when is dancing on ice on the tv",
+  "answers": [
+    "2019"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 517,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages contradict each other regarding when Dancing on Ice is airing. Passage [1] mentions it airing from 12 January 2025, while the rest of the passages do not provide specific information about its TV schedule.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other regarding when Dancing on Ice is airing. Passage [1] mentions it airing from 12 January 2025, while the rest of the passages do not provide specific information about its TV schedule.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1121,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Dancing on Ice#30",
+        "Dancing on Ice#41",
+        "Dancing on Ice#2"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 14.397200000530574
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 821,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages contradict each other regarding when Dancing on Ice is airing. Passage [1] mentions it airing from 12 January 2025, while the rest of the passages do not provide specific information about its TV schedule.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages contradict each other regarding when Dancing on Ice is airing. Passage [1] mentions it airing from 12 January 2025, while the rest of the passages do not provide specific information about its TV schedule.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1729,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Dancing on Ice#30",
+        "Dancing on Ice#41",
+        "Dancing on Ice#2",
+        "Dancing with the Stars (American TV series)#38",
+        "Dancing on Ice#36"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 15.260600001056446
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1546,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: I don't know\nREASON: The passages do not provide specific information about when Dancing on Ice is airing on TV.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about when Dancing on Ice is airing on TV.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3179,
+        "tok_out": 39,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Dancing on Ice#30",
+        "Dancing on Ice#41",
+        "Dancing on Ice#2",
+        "Dancing with the Stars (American TV series)#38",
+        "Dancing on Ice#36",
+        "Dancing on Ice#35",
+        "Dancing on Ice#38",
+        "Dancing on Ice#37",
+        "Dancing on Ice#32",
+        "Dancing on Ice#5"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 12.82300000093528
+    }
+  },
+  "A": {
+    "raw": "Not available in 2023 schedule",
+    "answer": "Not available in 2023 schedule",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 10,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "f3163e1b10db87f6cb9dfa9a3a1c7f763f6cf0206ae79f60178431adbffcfb89",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 10,
+      "total_duration_ns": 149259400
+    },
+    {
+      "prompt_sha256": "f8177436771d83c68d2c7333a194d4395f92f1c4ca13f19caf07c4f2b09a895c",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 88654900
+    },
+    {
+      "prompt_sha256": "fa5a524723eebfcf5d39c32916685bc2c31da8abcb605b6aadf3108c7c3ca419",
+      "done_reason": "stop",
+      "tok_in": 517,
+      "tok_out": 5,
+      "total_duration_ns": 204144000
+    },
+    {
+      "prompt_sha256": "2fa83e4d4ab16435b2bf9182a934dd02a9bd488608fa1b7b6fdbb68552b37076",
+      "done_reason": "stop",
+      "tok_in": 604,
+      "tok_out": 65,
+      "total_duration_ns": 961404800
+    },
+    {
+      "prompt_sha256": "11838e844fe0543370704045fee9a446c87c7192f562ee7adfa11b8cdf9befa8",
+      "done_reason": "stop",
+      "tok_in": 821,
+      "tok_out": 5,
+      "total_duration_ns": 291567500
+    },
+    {
+      "prompt_sha256": "05756bd568e83a9d40cc57a02d547b97ff4f5c1327a13a55e58575f00153f515",
+      "done_reason": "stop",
+      "tok_in": 908,
+      "tok_out": 65,
+      "total_duration_ns": 1039164300
+    },
+    {
+      "prompt_sha256": "a4e12631919bfb438c45ec5ba1f38b1a0f3adbe95a9fd2a77c80ffb949393cf7",
+      "done_reason": "stop",
+      "tok_in": 1546,
+      "tok_out": 5,
+      "total_duration_ns": 537015400
+    },
+    {
+      "prompt_sha256": "6e2e2ad939e2ca3c9422d44b9a6bf34b046fbaec6af34fafdce7479980924b42",
+      "done_reason": "stop",
+      "tok_in": 1633,
+      "tok_out": 34,
+      "total_duration_ns": 935041900
+    }
+  ]
+}

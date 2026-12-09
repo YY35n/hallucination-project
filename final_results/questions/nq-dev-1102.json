@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1102",
+  "question": "distance from one side of a bridge to the other crossword",
+  "answers": [
+    "span"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 490,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the distance from one side of a bridge to the other, nor do they mention any crossword clue related to bridges. They discuss various aspects of bridges and ships but do not answer the specific question asked in the crossword clue.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the distance from one side of a bridge to the other, nor do they mention any crossword clue related to bridges. They discuss various aspects of bridges and ships but do not answer the specific question asked in the crossword clue.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1067,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Guitar#64",
+        "Iceberg that sank the Titanic#26",
+        "Brooklyn#114"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 31.79870000167284
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 789,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the distance from one side of a bridge to the other, nor do they mention anything related to crossword clues or answers. They focus on different aspects of bridges and guitars.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the distance from one side of a bridge to the other, nor do they mention anything related to crossword clues or answers. They focus on different aspects of bridges and guitars.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1665,
+        "tok_out": 65,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Guitar#64",
+        "Iceberg that sank the Titanic#26",
+        "Brooklyn#114",
+        "Guitar#65",
+        "Guitar#49"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 34.94249999857857
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1531,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict the draft, as they do not provide any information about the distance from one side of a bridge to the other crossword.\nREASON: The provided Wikipedia passages are focused on various topics related to bridges and guitars, but none mention anything specific about distances for a crossword puzzle.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The provided Wikipedia passages are focused on various topics related to bridges and guitars, but none mention anything specific about distances for a crossword puzzle.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3149,
+        "tok_out": 72,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Guitar#64",
+        "Iceberg that sank the Titanic#26",
+        "Brooklyn#114",
+        "Guitar#65",
+        "Guitar#49",
+        "Guitar#48",
+        "Bathymetry#3",
+        "Rugby union#33",
+        "List of humorous units of measurement#28",
+        "Guitar#38"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 32.84160000112024
+    }
+  },
+  "A": {
+    "raw": "Bridge span length",
+    "answer": "Bridge span length",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 4,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "8ef53b6fd238cb218225cf47cce9516572538a3318fcd9a267bf94d16505ab0f",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 4,
+      "total_duration_ns": 100714600
+    },
+    {
+      "prompt_sha256": "257b5d2bd58c6cbe4feda8640c1a76cf59d69253d2dcd52f61cccc0f625147a4",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 115187100
+    },
+    {
+      "prompt_sha256": "90de1f4f28d73843684ad3ac71c5d7a3ac8b22ec16b89c60f9f691bee51e3288",
+      "done_reason": "stop",
+      "tok_in": 490,
+      "tok_out": 5,
+      "total_duration_ns": 214362600
+    },
+    {
+      "prompt_sha256": "5e2653a69cd817da572260ebcf7853e39f7dbb8869b1ced2393b88e2c9d176c9",
+      "done_reason": "stop",
+      "tok_in": 577,
+      "tok_out": 70,
+      "total_duration_ns": 1399452200
+    },
+    {
+      "prompt_sha256": "cd683b7f98d5b265494a34ca073164cc717dbeb210830be1adcb9c9541e8f52d",
+      "done_reason": "stop",
+      "tok_in": 789,
+      "tok_out": 5,
+      "total_duration_ns": 303000400
+    },
+    {
+      "prompt_sha256": "be1b270c736e3f6690fa9d4446c451d891849838b6255fff22692662844aaca6",
+      "done_reason": "stop",
+      "tok_in": 876,
+      "tok_out": 60,
+      "total_duration_ns": 1295086900
+    },
+    {
+      "prompt_sha256": "aa8aa475217264c1427decee73534a3e1ae956205f1d4488bb3be6f4eae86397",
+      "done_reason": "stop",
+      "tok_in": 1531,
+      "tok_out": 5,
+      "total_duration_ns": 542325500
+    },
+    {
+      "prompt_sha256": "08b42d894da8b9bc7457ec133ed05daaf9368c7183a61e26d3753a36b1849ce2",
+      "done_reason": "stop",
+      "tok_in": 1618,
+      "tok_out": 67,
+      "total_duration_ns": 1733029100
+    }
+  ]
+}

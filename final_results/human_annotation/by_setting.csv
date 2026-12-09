@@ -1,0 +1,6 @@
+setting,n,correct,incorrect,abstain,supported,contradicted,insufficient,no_claim,adjudicated,accuracy,error_rate,abstention_rate,supported_rate,contradicted_rate,insufficient_rate,no_claim_rate,selective_accuracy,support_among_claims
+A,100,16,80,4,12,16,68,4,0,0.16,0.8,0.04,0.12,0.16,0.68,0.04,0.1666666667,0.125
+B,100,12,14,74,9,4,13,74,0,0.12,0.14,0.74,0.09,0.04,0.13,0.74,0.4615384615,0.3461538462
+C,100,20,26,54,26,7,13,54,2,0.2,0.26,0.54,0.26,0.07,0.13,0.54,0.4347826087,0.5652173913
+D,100,15,20,65,22,5,8,65,2,0.15,0.2,0.65,0.22,0.05,0.08,0.65,0.4285714286,0.6285714286
+total,400,63,140,197,69,32,102,197,4,0.1575,0.35,0.4925,0.1725,0.08,0.255,0.4925,0.3103448276,0.3399014778

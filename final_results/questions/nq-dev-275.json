@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-275",
+  "question": "batman the enemy with episode 5 release date",
+  "answers": [
+    "March 27, 2018"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 430,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the release date of Batman: The Enemy Within episode 5, instead discussing other aspects such as a recalled episode and critical reception.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the release date of Batman: The Enemy Within episode 5, instead discussing other aspects such as a recalled episode and critical reception.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 947,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Batman: The Enemy Within#18",
+        "Batman: The Enemy Within#17",
+        "Batman: The Telltale Series#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.975500001048204
+    },
+    "5": {
+      "C": {
+        "raw": "August 8, 2017",
+        "answer": "August 8, 2017",
+        "calls": 1,
+        "tok_in": 765,
+        "tok_out": 10,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: August 8, 2017\nREASON: Passage [4] states \"A sequel, titled Batman: The Enemy Within, launched on August 8, 2017, for PC, consoles, and mobile devices.\" This directly supports the draft answer.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] states \"A sequel, titled Batman: The Enemy Within, launched on August 8, 2017, for PC, consoles, and mobile devices.\" This directly supports the draft answer.",
+        "answer": "August 8, 2017",
+        "calls": 2,
+        "tok_in": 1622,
+        "tok_out": 76,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Batman: The Enemy Within#18",
+        "Batman: The Enemy Within#17",
+        "Batman: The Telltale Series#0",
+        "Batman: The Telltale Series#25",
+        "Batman: The Enemy Within#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.47299999828101
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1490,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: August 8, 2017\nREASON: Passage [4] states that \"A sequel, titled Batman: The Enemy Within, launched on August 8, 2017\". This contradicts the draft answer which suggests Episode 5 release date.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [4] states that \"A sequel, titled Batman: The Enemy Within, launched on August 8, 2017\". This contradicts the draft answer which suggests Episode 5 release date.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3067,
+        "tok_out": 71,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Batman: The Enemy Within#18",
+        "Batman: The Enemy Within#17",
+        "Batman: The Telltale Series#0",
+        "Batman: The Telltale Series#25",
+        "Batman: The Enemy Within#15",
+        "Batman: The Enemy Within#0",
+        "Batman: The Enemy Within#14",
+        "Batman: The Enemy Within#3",
+        "Batman: The Enemy Within#16",
+        "Batman: The Enemy Within#5"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.094099998270394
+    }
+  },
+  "A": {
+    "raw": "Not available in recent updates",
+    "answer": "Not available in recent updates",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "2ac17e5728cb84a3a875541805f7fcb86267e62712f1f254d5a69394b8c32f82",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 6,
+      "total_duration_ns": 134091400
+    },
+    {
+      "prompt_sha256": "23deb24226958dad412af5149903cf4a1a05432a16f5cdac9ab43d5c25f1744a",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 114254900
+    },
+    {
+      "prompt_sha256": "c28c7734c0f5fffb0fd5c9ae572c2ea12221551d204488b1039d7ac523b23e98",
+      "done_reason": "stop",
+      "tok_in": 430,
+      "tok_out": 5,
+      "total_duration_ns": 215733500
+    },
+    {
+      "prompt_sha256": "9ba6d6f346ce26d3eb25d6908261ea069a09c55b7e5b3da48a3e21648396c8a4",
+      "done_reason": "stop",
+      "tok_in": 517,
+      "tok_out": 52,
+      "total_duration_ns": 1075391400
+    },
+    {
+      "prompt_sha256": "9a636c60cd25ae0555232324a217a9ef4213524cba515bd03a6d94b55df51fb0",
+      "done_reason": "stop",
+      "tok_in": 765,
+      "tok_out": 10,
+      "total_duration_ns": 405789900
+    },
+    {
+      "prompt_sha256": "3780007687f6d4fdfc5b0f64b576f48d04ce4f32628ede193e482522f68dde07",
+      "done_reason": "stop",
+      "tok_in": 857,
+      "tok_out": 66,
+      "total_duration_ns": 1429025100
+    },
+    {
+      "prompt_sha256": "c83477ad571ccef2ca0cd4d8268d2fa68bd5b3082739505d842e98464b3a1d96",
+      "done_reason": "stop",
+      "tok_in": 1490,
+      "tok_out": 5,
+      "total_duration_ns": 560754700
+    },
+    {
+      "prompt_sha256": "7a51e8c4bdf25065ac467e7456becf7d9ffb6b3964dc4219aa54076366f47d18",
+      "done_reason": "stop",
+      "tok_in": 1577,
+      "tok_out": 66,
+      "total_duration_ns": 1722643200
+    }
+  ]
+}

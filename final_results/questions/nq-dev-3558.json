@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3558",
+  "question": "who played little ricky on i love lucy show",
+  "answers": [
+    "Keith Thibodeaux"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 540,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: a number of\nREASON: Passage [1] states that Little Ricky was played by a number of porters, indicating multiple actors portrayed the character. This contradicts the draft answer which suggests an unknown actor.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] states that Little Ricky was played by a number of porters, indicating multiple actors portrayed the character. This contradicts the draft answer which suggests an unknown actor.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1167,
+        "tok_out": 58,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Ricky Ricardo Jr.#0",
+        "Lucy and Ricky Ricardo#0",
+        "The Lucy–Desi Comedy Hour#5"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.22910000133561
+    },
+    "5": {
+      "C": {
+        "raw": "Keith Thibodeaux",
+        "answer": "Keith Thibodeaux",
+        "calls": 1,
+        "tok_in": 824,
+        "tok_out": 6,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: James John Ganzer, Richard and Ronald Lee Simmons, Michael and Joseph Mayer, and later Keith Thibodeaux (credited as \"Little Ricky\")\nREASON: The passages mention multiple actors who played Little Ricky on the show, including James John Ganzer, twin sets of actors, and later Keith Thibodeaux.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention multiple actors who played Little Ricky on the show, including James John Ganzer, twin sets of actors, and later Keith Thibodeaux.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1736,
+        "tok_out": 81,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Ricky Ricardo Jr.#0",
+        "Lucy and Ricky Ricardo#0",
+        "The Lucy–Desi Comedy Hour#5",
+        "Ricky Ricardo Jr.#2",
+        "The Lucy–Desi Comedy Hour#12"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 33.45989999797894
+    },
+    "10": {
+      "C": {
+        "raw": "Keith Thibodeaux",
+        "answer": "Keith Thibodeaux",
+        "calls": 1,
+        "tok_in": 1569,
+        "tok_out": 6,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Keith Thibodeaux\nREASON: Passage [4] explicitly states \"He was also played by two unidentified older actors, a boy and a man, as part of a dream sequence in 'Ricky's Old Girlfriend'. When Little Ricky was aged to an older child, Keith Thibodeaux, a child prodigy drummer, was hired to portray Little Ricky.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] explicitly states \"He was also played by two unidentified older actors, a boy and a man, as part of a dream sequence in 'Ricky's Old Girlfriend'. When Little Ricky was aged to an older child, Keith Thibodeaux, a child prodigy drummer, was hired to portray Little Ricky.\"",
+        "answer": "Keith Thibodeaux",
+        "calls": 2,
+        "tok_in": 3226,
+        "tok_out": 90,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Ricky Ricardo Jr.#0",
+        "Lucy and Ricky Ricardo#0",
+        "The Lucy–Desi Comedy Hour#5",
+        "Ricky Ricardo Jr.#2",
+        "The Lucy–Desi Comedy Hour#12",
+        "The Lucy–Desi Comedy Hour#13",
+        "Lucy and Ricky Ricardo#4",
+        "Lucy and Ricky Ricardo#12",
+        "Ricky Ricardo Jr.#3",
+        "The Lucy–Desi Comedy Hour#23"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 30.60900000127731
+    }
+  },
+  "A": {
+    "raw": "Jerry Stiller",
+    "answer": "Jerry Stiller",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "71cb392cee551394edd62efbb5e34b9d9321707dc7b5902e5e9512e81cf9e738",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 4,
+      "total_duration_ns": 78167700
+    },
+    {
+      "prompt_sha256": "1814d883ee8b97ae68f8c6aa30da49f57cbb352f1b6e80931ed6e68a50d8e51c",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 86428400
+    },
+    {
+      "prompt_sha256": "1b3479f6c1634e8104e0f091ed5122f471bb9de9b296fc1eb19a745ced6603df",
+      "done_reason": "stop",
+      "tok_in": 540,
+      "tok_out": 5,
+      "total_duration_ns": 213800000
+    },
+    {
+      "prompt_sha256": "54e0725253306f9b0c346a3cfc00ded92ed559e7a1c52f2e7004577fb8a7358f",
+      "done_reason": "stop",
+      "tok_in": 627,
+      "tok_out": 53,
+      "total_duration_ns": 868269400
+    },
+    {
+      "prompt_sha256": "18ce20943ed31bd5e5d005b7332aa752ee932552b9cca402f1a71ab33eb37490",
+      "done_reason": "stop",
+      "tok_in": 824,
+      "tok_out": 6,
+      "total_duration_ns": 303332500
+    },
+    {
+      "prompt_sha256": "465a66526db29941c172b57f9418cc107b22d5141fa437fbf1ede3c17c27aa2d",
+      "done_reason": "stop",
+      "tok_in": 912,
+      "tok_out": 75,
+      "total_duration_ns": 1189865700
+    },
+    {
+      "prompt_sha256": "d1f60c487f30e64ec9fe654b2e304322a435ac2e3435036ce074abd7aa20f98c",
+      "done_reason": "stop",
+      "tok_in": 1569,
+      "tok_out": 6,
+      "total_duration_ns": 575375600
+    },
+    {
+      "prompt_sha256": "5d031556aae89a6f0cf5c13fb5b05f425f67a0079cafaf9933a43b4455224a5d",
+      "done_reason": "stop",
+      "tok_in": 1657,
+      "tok_out": 84,
+      "total_duration_ns": 1561293400
+    }
+  ]
+}

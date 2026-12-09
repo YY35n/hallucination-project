@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3401",
+  "question": "what is the spelling of lakh in english",
+  "answers": [
+    "lakh"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "lakh /lɑːkʰ/",
+        "answer": "lakh /lɑːkʰ/",
+        "calls": 1,
+        "tok_in": 532,
+        "tok_out": 10,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: lakh /lɑːkʰ/\nREASON: Passage [2] provides the pronunciation of \"lakh\" as /lɑːkʰ/.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [2] provides the pronunciation of \"lakh\" as /lɑːkʰ/.",
+        "answer": "lakh /lɑːkʰ/",
+        "calls": 2,
+        "tok_in": 1154,
+        "tok_out": 50,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Indian English#35",
+        "Indian numbering system#4",
+        "Indian English#15"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 16.80359999954817
+    },
+    "5": {
+      "C": {
+        "raw": "lakh",
+        "answer": "lakh",
+        "calls": 1,
+        "tok_in": 806,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide a specific spelling for lakh, but rather discuss the Indian numbering system and its usage in various contexts. Passage [4] mentions that lakh is used with crore for Indian currency and International numbering for foreign currencies, but does not specify how it should be spelled in English.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide a specific spelling for lakh, but rather discuss the Indian numbering system and its usage in various contexts. Passage [4] mentions that lakh is used with crore for Indian currency and International numbering for foreign currencies, but does not specify how it should be spelled in English.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1696,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Indian English#35",
+        "Indian numbering system#4",
+        "Indian English#15",
+        "Indian numbering system#6",
+        "Indian English#50"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.176200000511017
+    },
+    "10": {
+      "C": {
+        "raw": "lakh",
+        "answer": "lakh",
+        "calls": 1,
+        "tok_in": 1679,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: lakh\nREASON: Passage [4] mentions that \"Formal written publications in English in India tend to use lakh/crore for Indian currency and International numbering for foreign currencies.\" This implies that the spelling of lakh is used in formal English contexts.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] mentions that \"Formal written publications in English in India tend to use lakh/crore for Indian currency and International numbering for foreign currencies.\" This implies that the spelling of lakh is used in formal English contexts.",
+        "answer": "lakh",
+        "calls": 2,
+        "tok_in": 3442,
+        "tok_out": 63,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Indian English#35",
+        "Indian numbering system#4",
+        "Indian English#15",
+        "Indian numbering system#6",
+        "Indian English#50",
+        "Indian English#36",
+        "Indian English#40",
+        "Indian English#29",
+        "Indian numbering system#1",
+        "Hawaii#8"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 16.92449999973178
+    }
+  },
+  "A": {
+    "raw": "Lakh",
+    "answer": "Lakh",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Lakh",
+    "answer": "Lakh",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b383a7528da0af91a231c72bb1a3f101955cd52b473cc32f9c0225303375475c",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 3,
+      "total_duration_ns": 103854700
+    },
+    {
+      "prompt_sha256": "9d1d645dad36442b8dcfcac1e5a6204dcdf391e318567145a1125764c67070e8",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 3,
+      "total_duration_ns": 96012300
+    },
+    {
+      "prompt_sha256": "b2615541aa397036fbd95e7de699508f38b1bcc805e8fd91ab97c944e3da4951",
+      "done_reason": "stop",
+      "tok_in": 532,
+      "tok_out": 10,
+      "total_duration_ns": 347929900
+    },
+    {
+      "prompt_sha256": "2622d581b1c2abafed27f4b5ad59f8bbdac62d2d52a94643c25acafa53e363a9",
+      "done_reason": "stop",
+      "tok_in": 622,
+      "tok_out": 40,
+      "total_duration_ns": 902748300
+    },
+    {
+      "prompt_sha256": "43fe66b54fdeeb9a7068b09758c5fea6c9b7cda565d6ad6aafea9e8f0bbd03bf",
+      "done_reason": "stop",
+      "tok_in": 806,
+      "tok_out": 3,
+      "total_duration_ns": 286141400
+    },
+    {
+      "prompt_sha256": "f5524476b7063aab079727219ccbf066811c3d4900f24d1807de2f728d6355b9",
+      "done_reason": "stop",
+      "tok_in": 890,
+      "tok_out": 72,
+      "total_duration_ns": 1581578300
+    },
+    {
+      "prompt_sha256": "526c85a9d9b7115025c451535667fbe238ce2b95e0b1ff08b5bba89918797fa6",
+      "done_reason": "stop",
+      "tok_in": 1679,
+      "tok_out": 3,
+      "total_duration_ns": 573533000
+    },
+    {
+      "prompt_sha256": "1415db853f3b7e12fbd2cd18f9f3f20ffd65cbc4f322d1cbe3302dec8af30e80",
+      "done_reason": "stop",
+      "tok_in": 1763,
+      "tok_out": 60,
+      "total_duration_ns": 1786415000
+    }
+  ]
+}

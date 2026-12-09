@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1152",
+  "question": "when did the government change the retirement age",
+  "answers": [
+    "2015"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 485,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide specific information about when the government changed the retirement age, nor do they mention any change to the retirement age. They discuss general aspects of pension systems and life expectancy but do not address a specific change in the retirement age.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about when the government changed the retirement age, nor do they mention any change to the retirement age. They discuss general aspects of pension systems and life expectancy but do not address a specific change in the retirement age.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1057,
+        "tok_out": 72,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Pensions in the Netherlands#5",
+        "Social Security (United States)#30",
+        "Pension reform in Brazil#19"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 18.924799998785602
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 752,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide specific information about when the government changed the retirement age, nor do they mention any change to the retirement age. They discuss various aspects of pension systems but do not address a change in the retirement age itself.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide specific information about when the government changed the retirement age, nor do they mention any change to the retirement age. They discuss various aspects of pension systems but do not address a change in the retirement age itself.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1591,
+        "tok_out": 69,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Pensions in the Netherlands#5",
+        "Social Security (United States)#30",
+        "Pension reform in Brazil#19",
+        "Pension reform in Brazil#25",
+        "Social Security (United States)#35"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 24.135899999237154
+    },
+    "10": {
+      "C": {
+        "raw": "In 2021, the AOW pension age will be increased to 67. From 2022, it will be linked to",
+        "answer": "In 2021, the AOW pension age will be increased to 67. From 2022, it will be linked to",
+        "calls": 1,
+        "tok_in": 1476,
+        "tok_out": 32,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 2021\nREASON: Passage [7] states \"The AOW pension age will be increased as follows: To 66 in 2018, To 67 in 2021, To 67 years and 3 months in 2022,\" indicating that the government changed the retirement age to 67 in 2021.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [7] states \"The AOW pension age will be increased as follows: To 66 in 2018, To 67 in 2021, To 67 years and 3 months in 2022,\" indicating that the government changed the retirement age to 67 in 2021.",
+        "answer": "2021",
+        "calls": 2,
+        "tok_in": 3067,
+        "tok_out": 125,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Pensions in the Netherlands#5",
+        "Social Security (United States)#30",
+        "Pension reform in Brazil#19",
+        "Pension reform in Brazil#25",
+        "Social Security (United States)#35",
+        "Social Security (United States)#34",
+        "Social Security (United States)#31",
+        "Pensions in the Netherlands#14",
+        "Social Security (United States)#24",
+        "Social Security (United States)#41"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.942999999329913
+    }
+  },
+  "A": {
+    "raw": "2019",
+    "answer": "2019",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "5c58ef53a00a19de42eb90d5d457fd9e0a3cdfa8e0146c21ef1059234e33bd5e",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 5,
+      "total_duration_ns": 113692600
+    },
+    {
+      "prompt_sha256": "60c1364a51dac20fa83368ae884be3d29de925f3cb02a0e2a93d4f19ef39472b",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 89085600
+    },
+    {
+      "prompt_sha256": "5500101e4bca94f8642e31260191f1033fead6c79c3d0f977633f1f2920ae8bc",
+      "done_reason": "stop",
+      "tok_in": 485,
+      "tok_out": 5,
+      "total_duration_ns": 187582100
+    },
+    {
+      "prompt_sha256": "c36302bde1748a4fbc847659c75be6d9a049399397d0fc1c77c93688e098176c",
+      "done_reason": "stop",
+      "tok_in": 572,
+      "tok_out": 67,
+      "total_duration_ns": 1024552300
+    },
+    {
+      "prompt_sha256": "3b8283cbf93b506aac6eb0d187b65139552c84d502996ab038e084ff917b6e9b",
+      "done_reason": "stop",
+      "tok_in": 752,
+      "tok_out": 5,
+      "total_duration_ns": 279141400
+    },
+    {
+      "prompt_sha256": "bd94d5dd8c3bc2c273c0550e2b737264bc790e9691e569a764807d06db505f8b",
+      "done_reason": "stop",
+      "tok_in": 839,
+      "tok_out": 64,
+      "total_duration_ns": 1046034700
+    },
+    {
+      "prompt_sha256": "2fdebcac4710393db6b822e9d5ecdc9d6d3e0096e872383acd9eb844320a7ba4",
+      "done_reason": "length",
+      "tok_in": 1476,
+      "tok_out": 32,
+      "total_duration_ns": 866854500
+    },
+    {
+      "prompt_sha256": "adffeed5c9f2c80eeecfb773390db042758d6a04593cdb0e4f7cb489aa26412e",
+      "done_reason": "stop",
+      "tok_in": 1591,
+      "tok_out": 93,
+      "total_duration_ns": 1773909000
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "label_source": "Codex AI semantic review",
+  "evaluation_unit": "Fresh final answer per main setting, 100 questions x 4 settings",
+  "reference_answers": "Natural Questions open-dev aliases, interpreted at the benchmark time point",
+  "evidence": "Same five frozen ranked passages for every answer to a question, including A and B post hoc",
+  "decision_input": "Question, gold aliases, shuffled unique answer strings, frozen passage titles and text",
+  "identical_answers": "Same answer to same question with same evidence receives the same judgments",
+  "abstention_handling": "Explicit refusals after review receive abstain and no_claim",
+  "early_local_model_pilot": "Excluded from all 400 final labels",
+  "reference_checks_only": {
+    "nq-dev-1736": {
+      "label": "Retsof mine history",
+      "url": "https://www.livingstoncountyhistoricalsociety.com/salt-mine"
+    },
+    "nq-dev-2104": {
+      "label": "USGS Cascadia magnitude range",
+      "url": "https://pubs.usgs.gov/publication/fs20253050/full"
+    },
+    "nq-dev-2891": {
+      "label": "NFL Super Bowl LII gamebook",
+      "url": "https://static.www.nfl.com/gamecenter/10012018-0204-00f8-9eca-052dd7e9e25e.pdf"
+    }
+  },
+  "human_ratings": "Not collected at export"
+}

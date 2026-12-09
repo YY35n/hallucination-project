@@ -4,6 +4,14 @@ DTSC 710 课程项目。本仓库用**同一个模型、同一批问题**，对�
 
 核心脚本：[run_experiment.py](run_experiment.py)
 
+## 本轮实验与评分进度
+
+同一批 100 道题已完成复跑，检索深度取 3、5 和 10。本轮共调用模型 800 次。主实验取 k = 5，每题包含 A、B、C、D 四组的最终回答。[逐题运行记录](final_results/questions/)
+
+两份评分表按 Blind ID 配对。400 条回答均保留两名评分人的原始标签、备注和最终裁定。4 条证据评分存在分歧，经讨论定为 insufficient。讨论前的 Cohen’s κ 在正确性上为 1.0000，在证据支持上为 0.9848。[逐条裁定](final_results/human_annotation/adjudications.csv)，[四组统计](final_results/human_annotation/by_setting.csv)，[讨论前一致性矩阵](final_results/human_annotation/pre_discussion_agreement.json)
+
+run_final.py 在已保存的题目和语料上执行复跑，analyze_final.py 从保存的模型回答重算自动评分和检索深度对照。[自动评分明细](final_results/metrics.csv)，[单独保存的 AI 标注](final_results/ai_annotation/ai_ratings.jsonl)
+
 ---
 
 ## 这个实验到底在干什么

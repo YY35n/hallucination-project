@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2170",
+  "question": "what percentage of the earth's surface is water",
+  "answers": [
+    "78%",
+    "roughly 78%"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "70.8%",
+        "answer": "70.8%",
+        "calls": 1,
+        "tok_in": 495,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 70.8%\nREASON: Passage [1] explicitly states \"Most of Earth's surface is ocean water: 70.8% or 361 million km2 (139 million sq mi).\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"Most of Earth's surface is ocean water: 70.8% or 361 million km2 (139 million sq mi).\"",
+        "answer": "70.8%",
+        "calls": 2,
+        "tok_in": 1078,
+        "tok_out": 62,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Earth#35",
+        "Earth#71",
+        "Earth#77"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 24.688900000910508
+    },
+    "5": {
+      "C": {
+        "raw": "70.8%",
+        "answer": "70.8%",
+        "calls": 1,
+        "tok_in": 746,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 70.8%\nREASON: Passage [1] explicitly states \"Most of Earth's surface is ocean water: 70.8% or 361 million km2 (139 million sq mi).\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"Most of Earth's surface is ocean water: 70.8% or 361 million km2 (139 million sq mi).\"",
+        "answer": "70.8%",
+        "calls": 2,
+        "tok_in": 1580,
+        "tok_out": 62,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Earth#35",
+        "Earth#71",
+        "Earth#77",
+        "Lake#0",
+        "Earth#78"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.165200000221375
+    },
+    "10": {
+      "C": {
+        "raw": "70.8%",
+        "answer": "70.8%",
+        "calls": 1,
+        "tok_in": 1435,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: 70.8%\nREASON: Passage [9] explicitly states \"Water molecules would have escaped Earth's gravity more easily when it was less massive during its formation, and this is called atmospheric escape.\" It also mentions that \"During planetary formation, Earth possibly had magma oceans. Subsequently, outgassing, volcanic activity, and meteorite impacts produced an early atmosphere of carbon dioxide, nitrogen, and water vapor,\" indicating the significant",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [9] explicitly states \"Water molecules would have escaped Earth's gravity more easily when it was less massive during its formation, and this is called atmospheric escape.\" It also mentions that \"During planetary formation, Earth possibly had magma oceans. Subsequently, outgassing, volcanic activity, and meteorite impacts produced an early atmosphere of carbon dioxide, nitrogen, and water vapor,\" indicating the significant",
+        "answer": "70.8%",
+        "calls": 2,
+        "tok_in": 2958,
+        "tok_out": 102,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Earth#35",
+        "Earth#71",
+        "Earth#77",
+        "Lake#0",
+        "Earth#78",
+        "Earth#1",
+        "Earth#0",
+        "Earth#12",
+        "Ocean#10",
+        "Earth#37"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 23.235200002091005
+    }
+  },
+  "A": {
+    "raw": "71%",
+    "answer": "71%",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "71%",
+    "answer": "71%",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "a4d57d1d20ca12b5799fbb072a2cb1af3669f7bf950527c1666c6623413e16a8",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 105987400
+    },
+    {
+      "prompt_sha256": "efd9a61607885e7dafe3ec50cbc0d2607cc18da7216dcfda2c7dfbcd7af54ab8",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 4,
+      "total_duration_ns": 98571700
+    },
+    {
+      "prompt_sha256": "40820a0e4de06cc86c358cb3bf7fafdb0b643cdbebcc19552269786e1a8fa2c5",
+      "done_reason": "stop",
+      "tok_in": 495,
+      "tok_out": 6,
+      "total_duration_ns": 240555500
+    },
+    {
+      "prompt_sha256": "18b97010367dd1ca2cb8d2933afc4874e6a02ee8789ec12686ad5666287808d1",
+      "done_reason": "stop",
+      "tok_in": 583,
+      "tok_out": 56,
+      "total_duration_ns": 1165406100
+    },
+    {
+      "prompt_sha256": "37fb1f3fcbbdaf0842d4735c2321cbf9eb281b1724e1d9f3ebb361d92588f997",
+      "done_reason": "stop",
+      "tok_in": 746,
+      "tok_out": 6,
+      "total_duration_ns": 310313600
+    },
+    {
+      "prompt_sha256": "4178a8a75953679a6bc34b6568d40f054524164b40964debcde0f7c7b26f0755",
+      "done_reason": "stop",
+      "tok_in": 834,
+      "tok_out": 56,
+      "total_duration_ns": 1229586900
+    },
+    {
+      "prompt_sha256": "c58f2671e2568df49e4268853999fba40ecdfd52945f46fd42451f933dedad0f",
+      "done_reason": "stop",
+      "tok_in": 1435,
+      "tok_out": 6,
+      "total_duration_ns": 536147900
+    },
+    {
+      "prompt_sha256": "b56b5b8ebfb9b2f4171f75d1dcdfeb28644eab1310955d8c2d52e56e1796d9eb",
+      "done_reason": "length",
+      "tok_in": 1523,
+      "tok_out": 96,
+      "total_duration_ns": 2236924200
+    }
+  ]
+}

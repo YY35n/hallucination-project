@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-2628",
+  "question": "the removal of temperature in fire fighting method is known as",
+  "answers": [
+    "cooling",
+    "penciling"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Cooling",
+        "answer": "Cooling",
+        "calls": 1,
+        "tok_in": 469,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Cooling\nREASON: The passages do not provide information about removing temperature as a method of fire fighting, instead they discuss other methods such as fuel removal and chemical flame inhibition.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide information about removing temperature as a method of fire fighting, instead they discuss other methods such as fuel removal and chemical flame inhibition.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1022,
+        "tok_out": 48,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Firefighting#15",
+        "Firefighting#34",
+        "Firefighting#31"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.3885999971244
+    },
+    "5": {
+      "C": {
+        "raw": "Cooling",
+        "answer": "Cooling",
+        "calls": 1,
+        "tok_in": 744,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Flashover\nREASON: The passages do not support any specific method of removing temperature as a fire fighting technique, and instead focus on other methods such as fuel removal, chemical flame inhibition, and cooling (as seen in passage [4]). Passage [3] mentions the four elements needed for a fire but does not specify how to remove one element.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not support any specific method of removing temperature as a fire fighting technique, and instead focus on other methods such as fuel removal, chemical flame inhibition, and cooling (as seen in passage [4]). Passage [3] mentions the four elements needed for a fire but does not specify how to remove one element.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1572,
+        "tok_out": 83,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Firefighting#15",
+        "Firefighting#34",
+        "Firefighting#31",
+        "Firefighting#45",
+        "Glossary of firefighting#48"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 31.195400002616225
+    },
+    "10": {
+      "C": {
+        "raw": "Cooling",
+        "answer": "Cooling",
+        "calls": 1,
+        "tok_in": 1405,
+        "tok_out": 3,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Cooling\nREASON: Passage [3] states, \"A fire can be extinguished by taking away any of the four components. The fuel is the substance that requires removal of heat (temperature) to extinguish.\" This directly supports the answer that removing temperature is a method in fire fighting methods.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [3] states, \"A fire can be extinguished by taking away any of the four components. The fuel is the substance that requires removal of heat (temperature) to extinguish.\" This directly supports the answer that removing temperature is a method in fire fighting methods.",
+        "answer": "Cooling",
+        "calls": 2,
+        "tok_in": 2894,
+        "tok_out": 72,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Firefighting#15",
+        "Firefighting#34",
+        "Firefighting#31",
+        "Firefighting#45",
+        "Glossary of firefighting#48",
+        "Glossary of firefighting#52",
+        "Firefighting#52",
+        "Firefighting#18",
+        "Glossary of firefighting#44",
+        "Glossary of firefighting#131"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 36.099699998885626
+    }
+  },
+  "A": {
+    "raw": "Cooling",
+    "answer": "Cooling",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "Cooling",
+    "answer": "Cooling",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 3,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "b145b6c57e59ade5d29da45481f5c451f0aa2188b828a47c62b66eb8832fd2a6",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 3,
+      "total_duration_ns": 63756100
+    },
+    {
+      "prompt_sha256": "b0e6996eb63b446ef7cea95edc092e9d687f8c4d0ab7f30b9592715a3eb0e252",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 3,
+      "total_duration_ns": 63375200
+    },
+    {
+      "prompt_sha256": "746a051a76a1e819e99b8331ccc3c27cbe122a531cdcb89d14b546fa390d4be6",
+      "done_reason": "stop",
+      "tok_in": 469,
+      "tok_out": 3,
+      "total_duration_ns": 143133400
+    },
+    {
+      "prompt_sha256": "e2bbf64ba781d2820d6326847db6770888049205e78a7374d9b9214a9f775b45",
+      "done_reason": "stop",
+      "tok_in": 553,
+      "tok_out": 45,
+      "total_duration_ns": 666356200
+    },
+    {
+      "prompt_sha256": "fe658549964fe20dcdfee71db18a56d02c87e4a6aace756e31ae11477620bd79",
+      "done_reason": "stop",
+      "tok_in": 744,
+      "tok_out": 3,
+      "total_duration_ns": 234266400
+    },
+    {
+      "prompt_sha256": "5457eb8803ab997aa5a3c8f1bcca8ecb39e4fb947fc52891dd3bece691c6fe3c",
+      "done_reason": "stop",
+      "tok_in": 828,
+      "tok_out": 80,
+      "total_duration_ns": 1169162000
+    },
+    {
+      "prompt_sha256": "16ce44da7eb1719e4759a2a93ad1934a90f2ebbb3371ed1e44d8d7babb48139e",
+      "done_reason": "stop",
+      "tok_in": 1405,
+      "tok_out": 3,
+      "total_duration_ns": 426261400
+    },
+    {
+      "prompt_sha256": "c3a07eec5e43262219d6399cc2757424b87577b58df997b8573d5e3367c86c7b",
+      "done_reason": "stop",
+      "tok_in": 1489,
+      "tok_out": 69,
+      "total_duration_ns": 1260954500
+    }
+  ]
+}

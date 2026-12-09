@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-2075",
+  "question": "how many students attend university of texas at austin",
+  "answers": [
+    "51,331 (Fall 2016)",
+    "over 50,000",
+    "51,331"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "53,864",
+        "answer": "53,864",
+        "calls": 1,
+        "tok_in": 543,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 53,864\nREASON: Passage [2] explicitly states \"With 53,864 students as of fall 2024\", which matches the draft answer.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states \"With 53,864 students as of fall 2024\", which matches the draft answer.",
+        "answer": "53,864",
+        "calls": 2,
+        "tok_in": 1176,
+        "tok_out": 59,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "University of Texas at Austin#59",
+        "University of Texas at Austin#0",
+        "Texas State University#28"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.893399997992674
+    },
+    "5": {
+      "C": {
+        "raw": "53,864",
+        "answer": "53,864",
+        "calls": 1,
+        "tok_in": 813,
+        "tok_out": 7,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 53,864\nREASON: Passage [2] explicitly states \"With 53,864 students as of fall 2024\", which matches the draft answer.",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [2] explicitly states \"With 53,864 students as of fall 2024\", which matches the draft answer.",
+        "answer": "53,864",
+        "calls": 2,
+        "tok_in": 1716,
+        "tok_out": 59,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "University of Texas at Austin#59",
+        "University of Texas at Austin#0",
+        "Texas State University#28",
+        "University of Texas at Austin#31",
+        "University of Texas at Austin#32"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.03570000146283
+    },
+    "10": {
+      "C": {
+        "raw": "43,165 undergraduate students as of fall 2024.",
+        "answer": "43,165 undergraduate students as of fall 2024",
+        "calls": 1,
+        "tok_in": 1618,
+        "tok_out": 18,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: 43,165 undergraduate students as of fall 2024\nREASON: Passage [6] states \"In 1987, the university enrolled 43,165 undergraduate students and 10,699 postgraduate students, bringing the total student count to 53,864.\"",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [6] states \"In 1987, the university enrolled 43,165 undergraduate students and 10,699 postgraduate students, bringing the total student count to 53,864.\"",
+        "answer": "43,165 undergraduate students as of fall 2024",
+        "calls": 2,
+        "tok_in": 3336,
+        "tok_out": 100,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "University of Texas at Austin#59",
+        "University of Texas at Austin#0",
+        "Texas State University#28",
+        "University of Texas at Austin#31",
+        "University of Texas at Austin#32",
+        "University of Texas at Austin#50",
+        "University of Texas at Austin#5",
+        "University of Texas at Austin#55",
+        "University of Texas at Austin#35",
+        "University of Texas at Austin#17"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 25.555100000929087
+    }
+  },
+  "A": {
+    "raw": "Approximately 40,000",
+    "answer": "Approximately 40,000",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 10,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "83791258e386c79ec8838deff14cdfd3c6c1c18f05a80be3ffd57170df607790",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 10,
+      "total_duration_ns": 149818200
+    },
+    {
+      "prompt_sha256": "e0a72bdb42fdfc032a886bc6bff567fbe68cbf0821578df5246fb96d1686c349",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 90544000
+    },
+    {
+      "prompt_sha256": "dccfb69a906f18609f9153d39bc0bfd2f496c220b2dae1e93e8501d41069dab1",
+      "done_reason": "stop",
+      "tok_in": 543,
+      "tok_out": 7,
+      "total_duration_ns": 235552400
+    },
+    {
+      "prompt_sha256": "e3eab96605c8752ebfa9bcf4c5565094275df3dcb273d6fab89808ad48b3fefa",
+      "done_reason": "stop",
+      "tok_in": 633,
+      "tok_out": 52,
+      "total_duration_ns": 836552400
+    },
+    {
+      "prompt_sha256": "a07ba9c34bf57fba4f3859a6464796871d8864e419e200adb4c3e79196c41b0a",
+      "done_reason": "stop",
+      "tok_in": 813,
+      "tok_out": 7,
+      "total_duration_ns": 331028900
+    },
+    {
+      "prompt_sha256": "76900f48d611dcc19d1e1aba15068f8f187567728690dec74c10cf51d7d9a0ca",
+      "done_reason": "stop",
+      "tok_in": 903,
+      "tok_out": 52,
+      "total_duration_ns": 914453300
+    },
+    {
+      "prompt_sha256": "7f6d89ffdd54a5d7e7dbb713935bea1a6a843e1ed3342187f2c08bd41851d363",
+      "done_reason": "stop",
+      "tok_in": 1618,
+      "tok_out": 18,
+      "total_duration_ns": 785325900
+    },
+    {
+      "prompt_sha256": "c26481837d9c8cbb5f8d5834b731c0224e9ed6ee26c5be70408273b1fda0b799",
+      "done_reason": "stop",
+      "tok_in": 1718,
+      "tok_out": 82,
+      "total_duration_ns": 1579659800
+    }
+  ]
+}

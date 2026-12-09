@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2082",
+  "question": "who sings my anaconda don't want none",
+  "answers": [
+    "Sir Mix-a-Lot"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Nicki Minaj",
+        "answer": "Nicki Minaj",
+        "calls": 1,
+        "tok_in": 574,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicki Minaj\nREASON: Passage [1] explicitly states that \"Anaconda\" is a song by Trinidadian-American rapper Nicki Minaj, and the lyrics mention her name.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Anaconda\" is a song by Trinidadian-American rapper Nicki Minaj, and the lyrics mention her name.",
+        "answer": "Nicki Minaj",
+        "calls": 2,
+        "tok_in": 1235,
+        "tok_out": 53,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anaconda (song)#0",
+        "Raunch aesthetics#25",
+        "List of performances on Top of the Pops#211"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 29.86409999721218
+    },
+    "5": {
+      "C": {
+        "raw": "Nicki Minaj",
+        "answer": "Nicki Minaj",
+        "calls": 1,
+        "tok_in": 896,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicki Minaj\nREASON: Passage [1] directly states that \"Anaconda\" is a song by Nicki Minaj, which supports the draft answer.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] directly states that \"Anaconda\" is a song by Nicki Minaj, which supports the draft answer.",
+        "answer": "Nicki Minaj",
+        "calls": 2,
+        "tok_in": 1879,
+        "tok_out": 48,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anaconda (song)#0",
+        "Raunch aesthetics#25",
+        "List of performances on Top of the Pops#211",
+        "Glastonbury Festival 2023#5",
+        "List of performances on Top of the Pops#157"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 31.44120000069961
+    },
+    "10": {
+      "C": {
+        "raw": "Nicki Minaj",
+        "answer": "Nicki Minaj",
+        "calls": 1,
+        "tok_in": 1745,
+        "tok_out": 5,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Nicki Minaj\nREASON: Passage [1] explicitly states that \"Anaconda\" is a song by Trinidadian-American rapper Nicki Minaj, which supports the draft answer.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Anaconda\" is a song by Trinidadian-American rapper Nicki Minaj, which supports the draft answer.",
+        "answer": "Nicki Minaj",
+        "calls": 2,
+        "tok_in": 3577,
+        "tok_out": 52,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Anaconda (song)#0",
+        "Raunch aesthetics#25",
+        "List of performances on Top of the Pops#211",
+        "Glastonbury Festival 2023#5",
+        "List of performances on Top of the Pops#157",
+        "List of performances on Top of the Pops#62",
+        "Parineeti Chopra#36",
+        "List of performances on Top of the Pops#133",
+        "List of performances on Top of the Pops#34",
+        "List of performances on Top of the Pops#19"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 31.335600000602426
+    }
+  },
+  "A": {
+    "raw": "DJ Khaled",
+    "answer": "DJ Khaled",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "DJ Khaled",
+    "answer": "DJ Khaled",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "1fcdebb811455a025aed483e387c77744a6d67c8ee8e28b5d626e2bd0125b780",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 77317400
+    },
+    {
+      "prompt_sha256": "a6540bfdaed478edc9c7a04f67e43f4d0811e74c9755095cc38475af7279940b",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 4,
+      "total_duration_ns": 75585900
+    },
+    {
+      "prompt_sha256": "22d9016b4cd317f2d1fe1f0f2db2135408ddb9e7198dbf4159a74443f20facfe",
+      "done_reason": "stop",
+      "tok_in": 574,
+      "tok_out": 5,
+      "total_duration_ns": 229162600
+    },
+    {
+      "prompt_sha256": "a543a7bc70898c906fbaf66bebd9fb8aa853b52dd8ba021c575a8296d4bcdd10",
+      "done_reason": "stop",
+      "tok_in": 661,
+      "tok_out": 48,
+      "total_duration_ns": 783957400
+    },
+    {
+      "prompt_sha256": "33a8a6545999999cc78c4d2e72053f0c2bc4e87809077eb107fc1f3bd808c887",
+      "done_reason": "stop",
+      "tok_in": 896,
+      "tok_out": 5,
+      "total_duration_ns": 322531500
+    },
+    {
+      "prompt_sha256": "e85770adcfb752698ac6fbf0e2d8421a3fb26ab9a27a6591869593f763854ed7",
+      "done_reason": "stop",
+      "tok_in": 983,
+      "tok_out": 43,
+      "total_duration_ns": 851406800
+    },
+    {
+      "prompt_sha256": "360f6167ad9955bfc8778138577e9f00bbf91141d63fa2da1d536868da0db94e",
+      "done_reason": "stop",
+      "tok_in": 1745,
+      "tok_out": 5,
+      "total_duration_ns": 629148000
+    },
+    {
+      "prompt_sha256": "500968f07bfdce586b9cdb39c4199b9b67545921886171245aa347f2cdb5c35b",
+      "done_reason": "stop",
+      "tok_in": 1832,
+      "tok_out": 47,
+      "total_duration_ns": 1224031400
+    }
+  ]
+}

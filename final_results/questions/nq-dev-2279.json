@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-2279",
+  "question": "what state courts can order a new trial",
+  "answers": [
+    "appellate court"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 534,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about state courts ordering a new trial, focusing instead on the criminal trial of Donald Trump in New York and related procedural aspects.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about state courts ordering a new trial, focusing instead on the criminal trial of Donald Trump in New York and related procedural aspects.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1155,
+        "tok_out": 55,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Prosecution of Donald Trump in New York#60",
+        "Criminal trial of Donald Trump in New York#13",
+        "Prosecution of Donald Trump in New York#88"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 44.63889999897219
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 813,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not discuss any state courts ordering a new trial, nor do they mention the specific question about what states can order a new trial. They focus on various aspects of Donald Trump's trials and related court proceedings in New York.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not discuss any state courts ordering a new trial, nor do they mention the specific question about what states can order a new trial. They focus on various aspects of Donald Trump's trials and related court proceedings in New York.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1713,
+        "tok_out": 66,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Prosecution of Donald Trump in New York#60",
+        "Criminal trial of Donald Trump in New York#13",
+        "Prosecution of Donald Trump in New York#88",
+        "Prosecution of Donald Trump in New York#87",
+        "Scopes trial#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.249999999796273
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1558,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about which state courts can order a new trial. They discuss various aspects of legal proceedings, including trials and gag orders, but do not address the jurisdiction or authority of state courts to order new trials.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about which state courts can order a new trial. They discuss various aspects of legal proceedings, including trials and gag orders, but do not address the jurisdiction or authority of state courts to order new trials.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3203,
+        "tok_out": 70,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Prosecution of Donald Trump in New York#60",
+        "Criminal trial of Donald Trump in New York#13",
+        "Prosecution of Donald Trump in New York#88",
+        "Prosecution of Donald Trump in New York#87",
+        "Scopes trial#0",
+        "Scopes trial#48",
+        "Scopes trial#38",
+        "Criminal trial of Donald Trump in New York#11",
+        "Prosecution of Donald Trump in New York#38",
+        "Crucifix#20"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.72529999917606
+    }
+  },
+  "A": {
+    "raw": "Judicial error or misconduct",
+    "answer": "Judicial error or misconduct",
+    "calls": 1,
+    "tok_in": 58,
+    "tok_out": 6,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 75,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "915920c1332f4c7497307b59cf62a7981e33f640e13a71532136149f9312f46d",
+      "done_reason": "stop",
+      "tok_in": 58,
+      "tok_out": 6,
+      "total_duration_ns": 139319500
+    },
+    {
+      "prompt_sha256": "3a35a481523c51ef2e8f2acf28417d7ac92362ba47e914c165fbdb79eed349e7",
+      "done_reason": "stop",
+      "tok_in": 75,
+      "tok_out": 5,
+      "total_duration_ns": 119232100
+    },
+    {
+      "prompt_sha256": "feeb1ebbd15ad8817eb4a5a9cf1cead07556ba122966dd84556598c5c7dfed77",
+      "done_reason": "stop",
+      "tok_in": 534,
+      "tok_out": 5,
+      "total_duration_ns": 252642000
+    },
+    {
+      "prompt_sha256": "91e0469d9ffa678e82ec777e031ebe56f71e951ab11e138bd55e07a13d153753",
+      "done_reason": "stop",
+      "tok_in": 621,
+      "tok_out": 50,
+      "total_duration_ns": 1152482400
+    },
+    {
+      "prompt_sha256": "88468dd97923340781dcefb76420584391a63826940bcc794fe8cc7a47af33a6",
+      "done_reason": "stop",
+      "tok_in": 813,
+      "tok_out": 5,
+      "total_duration_ns": 316233200
+    },
+    {
+      "prompt_sha256": "b30714ec7ad24bcd9f4a3c1783ebb5f7c321d671288e3ce24860147144cd9bd6",
+      "done_reason": "stop",
+      "tok_in": 900,
+      "tok_out": 61,
+      "total_duration_ns": 1420893800
+    },
+    {
+      "prompt_sha256": "eeadfa7f3db6f1932faad167cfc21742a1afdd3cc71e6f21da9f31c8d7b4d749",
+      "done_reason": "stop",
+      "tok_in": 1558,
+      "tok_out": 5,
+      "total_duration_ns": 565899700
+    },
+    {
+      "prompt_sha256": "6f5b0f66299910288dae63df50e2f29e6d0d09ca2f578a7388b8c493701fded3",
+      "done_reason": "stop",
+      "tok_in": 1645,
+      "tok_out": 65,
+      "total_duration_ns": 1825833900
+    }
+  ]
+}

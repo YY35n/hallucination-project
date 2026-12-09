@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-1525",
+  "question": "who was tammy from basketball wives married to",
+  "answers": [
+    "basketball player Kenny Anderson",
+    "Kenny Anderson"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 534,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Tammy from Parks and Recreation\nREASON: The passages provided do not mention any character named Tammy from \"Basketball Wives,\" but instead discuss a character named Tammy Swanson from \"Parks and Recreation.\"",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages provided do not mention any character named Tammy from \"Basketball Wives,\" but instead discuss a character named Tammy Swanson from \"Parks and Recreation.\"",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1155,
+        "tok_out": 60,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Parks and Recreation characters#59",
+        "List of Parks and Recreation characters#67",
+        "Criticism of the Quran#138"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 37.58969999762485
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 820,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Tammy Swanson\nREASON: The passages do not mention any connection to \"Basketball Wives\" or Tammy being married to someone from that show. They discuss the character Tammy Swanson in relation to Parks and Recreation, but provide no information about her marital status or who she might be married to.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention any connection to \"Basketball Wives\" or Tammy being married to someone from that show. They discuss the character Tammy Swanson in relation to Parks and Recreation, but provide no information about her marital status or who she might be married to.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1727,
+        "tok_out": 79,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of Parks and Recreation characters#59",
+        "List of Parks and Recreation characters#67",
+        "Criticism of the Quran#138",
+        "List of Parks and Recreation characters#61",
+        "List of Parks and Recreation characters#64"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.97730000142474
+    },
+    "10": {
+      "C": {
+        "raw": "Ron Swanson",
+        "answer": "Ron Swanson",
+        "calls": 1,
+        "tok_in": 1517,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Ron Swanson\nREASON: The passages consistently mention that Tammy is Ron Swanson's ex-wife, as seen in passage [1] and referenced multiple times throughout the list of Parks and Recreation characters.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passages consistently mention that Tammy is Ron Swanson's ex-wife, as seen in passage [1] and referenced multiple times throughout the list of Parks and Recreation characters.",
+        "answer": "Ron Swanson",
+        "calls": 2,
+        "tok_in": 3120,
+        "tok_out": 55,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "List of Parks and Recreation characters#59",
+        "List of Parks and Recreation characters#67",
+        "Criticism of the Quran#138",
+        "List of Parks and Recreation characters#61",
+        "List of Parks and Recreation characters#64",
+        "List of Parks and Recreation characters#63",
+        "List of NBA franchise career scoring leaders#0",
+        "List of Parks and Recreation characters#65",
+        "List of Parks and Recreation characters#60",
+        "List of oldest and youngest NBA players#0"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.6362999973353
+    }
+  },
+  "A": {
+    "raw": "Chris Bosh",
+    "answer": "Chris Bosh",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 4,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "30402e6ac7cb4eee65e7a202c78e6385d1b049bb1e23e6504981ee0dda765365",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 4,
+      "total_duration_ns": 111056800
+    },
+    {
+      "prompt_sha256": "f988bb49013842f48cf466337f3b3b936ba9bd57b12f6a079d509025942b71ed",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 142910000
+    },
+    {
+      "prompt_sha256": "b0bf10ed9dc050886e67c4f0e9d5d68289c8d0f4f31762db0f95e6355159dfc3",
+      "done_reason": "stop",
+      "tok_in": 534,
+      "tok_out": 5,
+      "total_duration_ns": 263585300
+    },
+    {
+      "prompt_sha256": "fbe575aa441f4e1dac0f42075de92ad27b9cebb7eae16ab131166b5d0016a004",
+      "done_reason": "stop",
+      "tok_in": 621,
+      "tok_out": 55,
+      "total_duration_ns": 1290005500
+    },
+    {
+      "prompt_sha256": "31a896fede5358cc3f6e5ef259d3d3bba7d5e65a5446fd2ea8fb18b010bd4854",
+      "done_reason": "stop",
+      "tok_in": 820,
+      "tok_out": 5,
+      "total_duration_ns": 338787800
+    },
+    {
+      "prompt_sha256": "ba64120872376bf1a73153ec3da9f8e76851bb56ac92a0a2d1099c7b757d5120",
+      "done_reason": "stop",
+      "tok_in": 907,
+      "tok_out": 74,
+      "total_duration_ns": 1642004800
+    },
+    {
+      "prompt_sha256": "34bdb9e6405f2e1523cc5f7f99d482faf4d4327408b36feaa55bd2eeac1d87f6",
+      "done_reason": "stop",
+      "tok_in": 1517,
+      "tok_out": 4,
+      "total_duration_ns": 554671600
+    },
+    {
+      "prompt_sha256": "50365c2225a724b6190b129da4031ff51e8638b3fadde46711afcd348d97e676",
+      "done_reason": "stop",
+      "tok_in": 1603,
+      "tok_out": 51,
+      "total_duration_ns": 1548121300
+    }
+  ]
+}

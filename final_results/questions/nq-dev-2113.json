@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-2113",
+  "question": "who negotiated an agreement with japan concerning the future of korea",
+  "answers": [
+    "the Korean Empire",
+    "Empire of Japan",
+    "Taft",
+    "Korean Empire"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 544,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Choi Tae-won and Lee Jae-myung\nREASON: The passages mention that Choi Tae-won proposed Japan–Korea economic cooperation to then-presidential candidate Lee Jae-myung, indicating they were involved in negotiating an agreement.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Choi Tae-won proposed Japan–Korea economic cooperation to then-presidential candidate Lee Jae-myung, indicating they were involved in negotiating an agreement.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1175,
+        "tok_out": 64,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Japan–South Korea relations#19",
+        "Japan–South Korea relations#48",
+        "Japan–South Korea relations#36"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 26.53930000087712
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 838,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Choi Tae-won and Lee Jae-myung\nREASON: The passages mention that Choi Tae-won proposed Japan–Korea economic cooperation to then-presidential candidate Lee Jae-myung, indicating they were involved in negotiating an agreement.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that Choi Tae-won proposed Japan–Korea economic cooperation to then-presidential candidate Lee Jae-myung, indicating they were involved in negotiating an agreement.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1763,
+        "tok_out": 64,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Japan–South Korea relations#19",
+        "Japan–South Korea relations#48",
+        "Japan–South Korea relations#36",
+        "Japan–South Korea relations#46",
+        "Korean Armistice Agreement#24"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 30.59690000009141
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1557,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Park Geun-hye\nREASON: The passages mention that former South Korean President Park Geun-hye started negotiations on the issue, but later decided to discard the 2015 agreement and shut down the Japan-funded foundation. This indicates that different people were involved in negotiating with Japan concerning the future of Korea.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that former South Korean President Park Geun-hye started negotiations on the issue, but later decided to discard the 2015 agreement and shut down the Japan-funded foundation. This indicates that different people were involved in negotiating with Japan concerning the future of Korea.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3201,
+        "tok_out": 80,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Japan–South Korea relations#19",
+        "Japan–South Korea relations#48",
+        "Japan–South Korea relations#36",
+        "Japan–South Korea relations#46",
+        "Korean Armistice Agreement#24",
+        "Japan–North Korea relations#15",
+        "Japan–South Korea relations#32",
+        "Japan–South Korea relations#44",
+        "Japan–North Korea relations#11",
+        "Japan–South Korea relations#6"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 27.733200000511715
+    }
+  },
+  "A": {
+    "raw": "Kim Il-sung",
+    "answer": "Kim Il-sung",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "43a84bf5d08898b8da6df5ce7ede81ef489c08ab36f1aa6fbf4bd7e98b09766b",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 5,
+      "total_duration_ns": 93581600
+    },
+    {
+      "prompt_sha256": "d4c98fd6cfd4173bfecbf6806402d3f96c302d2d5548a7164a8ba8b57ec44e07",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 5,
+      "total_duration_ns": 86531400
+    },
+    {
+      "prompt_sha256": "2302f461e3478da90f672a455941822d4b2df382241ef903a08b881095df8770",
+      "done_reason": "stop",
+      "tok_in": 544,
+      "tok_out": 5,
+      "total_duration_ns": 211814700
+    },
+    {
+      "prompt_sha256": "df8cc8f4e4ea8b4592314b9c974e784ad2bf70df6b1528eb530f88c25ace03d4",
+      "done_reason": "stop",
+      "tok_in": 631,
+      "tok_out": 59,
+      "total_duration_ns": 907649100
+    },
+    {
+      "prompt_sha256": "1a6db962e33e12bea7199da60a3a79ef9b7ae9c4ce15348073cc6b0ae3875bb7",
+      "done_reason": "stop",
+      "tok_in": 838,
+      "tok_out": 5,
+      "total_duration_ns": 315828400
+    },
+    {
+      "prompt_sha256": "3864b3b99200fc50a15187b055ea0aa0ccf3008cc43fc7e2043268027e8667a8",
+      "done_reason": "stop",
+      "tok_in": 925,
+      "tok_out": 59,
+      "total_duration_ns": 1023519000
+    },
+    {
+      "prompt_sha256": "d55c60ba3aa5ca1bad4a82599dd0a5c6baa157d278209d6bfd8779fc8a431044",
+      "done_reason": "stop",
+      "tok_in": 1557,
+      "tok_out": 5,
+      "total_duration_ns": 559680700
+    },
+    {
+      "prompt_sha256": "62422cab72cd78f7ee8be24df057900d5a6efb6adfc091487fd906241b65dedc",
+      "done_reason": "stop",
+      "tok_in": 1644,
+      "tok_out": 75,
+      "total_duration_ns": 1522356500
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "qid": "nq-dev-2895",
+  "question": "who said beware of the ides of march",
+  "answers": [
+    "the soothsayer",
+    "a seer",
+    "a haruspex named Spurinna"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Cassius",
+        "answer": "Cassius",
+        "calls": 1,
+        "tok_in": 512,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Cassius\nREASON: Passage [1] explicitly states, \"Meanwhile, Cassius attempts to convince Brutus to join his conspiracy to kill Caesar. They then hear from Casca that Mark Antony has offered Caesar the crown of Rome three times. Casca tells them that each time Caesar refused it with increasing reluctance, hoping that the crowd watching would insist that he accept the crown. He describes how 'Beware the ides of",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states, \"Meanwhile, Cassius attempts to convince Brutus to join his conspiracy to kill Caesar. They then hear from Casca that Mark Antony has offered Caesar the crown of Rome three times. Casca tells them that each time Caesar refused it with increasing reluctance, hoping that the crowd watching would insist that he accept the crown. He describes how 'Beware the ides of",
+        "answer": "Cassius",
+        "calls": 2,
+        "tok_in": 1109,
+        "tok_out": 100,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Julius Caesar (play)#3",
+        "Brides of March#0",
+        "Julius Caesar (play)#11"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 17.182199997478165
+    },
+    "5": {
+      "C": {
+        "raw": "Cassius",
+        "answer": "Cassius",
+        "calls": 1,
+        "tok_in": 795,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: CORRECT\nANSWER: Cassius\nREASON: Passage [4] explicitly states, \"On the eve of the ides of March, the conspirators meet and reveal that they have forged letters of support from the Roman people to tempt Brutus into joining. Brutus reads the letters and, after much moral debate, decides to join the conspiracy, thinking that Caesar should be killed to prevent him from doing anything against the people of Rome if he were ever",
+        "decision": "CORRECT",
+        "parsed": true,
+        "reason": "Passage [4] explicitly states, \"On the eve of the ides of March, the conspirators meet and reveal that they have forged letters of support from the Roman people to tempt Brutus into joining. Brutus reads the letters and, after much moral debate, decides to join the conspiracy, thinking that Caesar should be killed to prevent him from doing anything against the people of Rome if he were ever",
+        "answer": "Cassius",
+        "calls": 2,
+        "tok_in": 1675,
+        "tok_out": 100,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Julius Caesar (play)#3",
+        "Brides of March#0",
+        "Julius Caesar (play)#11",
+        "Julius Caesar (play)#4",
+        "Ozone depletion#78"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 18.279899999470217
+    },
+    "10": {
+      "C": {
+        "raw": "Cassius",
+        "answer": "Cassius",
+        "calls": 1,
+        "tok_in": 1560,
+        "tok_out": 4,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Cassius\nREASON: Passage [4] explicitly states, \"After ignoring the soothsayer, as well as his wife Calpurnia's own premonitions, Caesar goes to the Senate. The conspirators approach him and one of them says 'Beware the ides of March,' which he ignores.\"",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [4] explicitly states, \"After ignoring the soothsayer, as well as his wife Calpurnia's own premonitions, Caesar goes to the Senate. The conspirators approach him and one of them says 'Beware the ides of March,' which he ignores.\"",
+        "answer": "Cassius",
+        "calls": 2,
+        "tok_in": 3205,
+        "tok_out": 79,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Julius Caesar (play)#3",
+        "Brides of March#0",
+        "Julius Caesar (play)#11",
+        "Julius Caesar (play)#4",
+        "Ozone depletion#78",
+        "Nikolas Cruz#19",
+        "Transformers: Dark of the Moon#23",
+        "Japan–North Korea relations#25",
+        "Madhuri Dixit#68",
+        "Criminal trial of Donald Trump in New York#10"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 18.275899998116074
+    }
+  },
+  "A": {
+    "raw": "Caesar",
+    "answer": "Caesar",
+    "calls": 1,
+    "tok_in": 59,
+    "tok_out": 3,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 76,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "ec4fe4ebcce1579342a3423591401fba22cc1e6c21258858c92b61a6302294f0",
+      "done_reason": "stop",
+      "tok_in": 59,
+      "tok_out": 3,
+      "total_duration_ns": 67214200
+    },
+    {
+      "prompt_sha256": "bc09f029d83dd080c2473d20ffe441f3d1429eebe246e4d576b6068a1d6eca2d",
+      "done_reason": "stop",
+      "tok_in": 76,
+      "tok_out": 5,
+      "total_duration_ns": 88720900
+    },
+    {
+      "prompt_sha256": "8a18fbfd36455a3f21e795856712cbece4c023cbce09858ebabf2d12dcf08542",
+      "done_reason": "stop",
+      "tok_in": 512,
+      "tok_out": 4,
+      "total_duration_ns": 173558500
+    },
+    {
+      "prompt_sha256": "b2197f1dccb0fd378c9b74bf781351bc71819eaf3a3c687498878ca6d7a2839f",
+      "done_reason": "length",
+      "tok_in": 597,
+      "tok_out": 96,
+      "total_duration_ns": 1304402700
+    },
+    {
+      "prompt_sha256": "eaeee2005bba2bf888db5bbc9feff1c1fbf9e3b30a38d078c217e77733a484dc",
+      "done_reason": "stop",
+      "tok_in": 795,
+      "tok_out": 4,
+      "total_duration_ns": 275626400
+    },
+    {
+      "prompt_sha256": "27d72ee75f5a743b847b14c3ad28ba6e38783718139bcd2df8f53143330f0362",
+      "done_reason": "length",
+      "tok_in": 880,
+      "tok_out": 96,
+      "total_duration_ns": 1405355200
+    },
+    {
+      "prompt_sha256": "da7df1b0b71c0af0bcda8ded0cd5607f9975cdd05a986fb3bb01afa2954be458",
+      "done_reason": "stop",
+      "tok_in": 1560,
+      "tok_out": 4,
+      "total_duration_ns": 518382300
+    },
+    {
+      "prompt_sha256": "1401777b2100ab44d30a9295446086f778ed9ce5c2a0823bb259c1df7d21063f",
+      "done_reason": "stop",
+      "tok_in": 1645,
+      "tok_out": 75,
+      "total_duration_ns": 1446658700
+    }
+  ]
+}

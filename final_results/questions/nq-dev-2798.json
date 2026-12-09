@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-2798",
+  "question": "what year did bennie and the jets come out",
+  "answers": [
+    "in 1973",
+    "4 February 1974",
+    "1974",
+    "1973"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 537,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: None of the passages mention when \"Bennie and the Jets\" came out, instead they focus on Haley Reinhart's performances of the song.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "None of the passages mention when \"Bennie and the Jets\" came out, instead they focus on Haley Reinhart's performances of the song.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1161,
+        "tok_out": 49,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Haley Reinhart#13",
+        "Haley Reinhart#27",
+        "Haley Reinhart#81"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 37.621999999828404
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 849,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide any information about the release year of \"Bennie and the Jets\". They discuss Haley Reinhart's performances of this song but do not mention when it was released.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about the release year of \"Bennie and the Jets\". They discuss Haley Reinhart's performances of this song but do not mention when it was released.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1785,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Haley Reinhart#13",
+        "Haley Reinhart#27",
+        "Haley Reinhart#81",
+        "Haley Reinhart#16",
+        "Haley Reinhart#15"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 39.148299998487346
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1619,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when \"Bennie and the Jets\" came out. They discuss Haley Reinhart's performance of the song but do not mention its release year.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when \"Bennie and the Jets\" came out. They discuss Haley Reinhart's performance of the song but do not mention its release year.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3325,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Haley Reinhart#13",
+        "Haley Reinhart#27",
+        "Haley Reinhart#81",
+        "Haley Reinhart#16",
+        "Haley Reinhart#15",
+        "West Side Story (2021 film)#12",
+        "West Side Story#23",
+        "Haley Reinhart#20",
+        "List of performances on Top of the Pops#228",
+        "Glastonbury Festival 2023#11"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 33.48120000009658
+    }
+  },
+  "A": {
+    "raw": "1969",
+    "answer": "1969",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "4bc306282194d278cfdfef23544a2e70e7f1cff0fa2f462f0110c0b92dc9be16",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 5,
+      "total_duration_ns": 148458700
+    },
+    {
+      "prompt_sha256": "1053fdd9191e07e71f37cca7ec450ecb22d01e2919183aca7259fae75cca96b1",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 145613800
+    },
+    {
+      "prompt_sha256": "207c2e1919649587af803f7cae7be55b8855eaab31b49fddd2ffacb8d2e61f37",
+      "done_reason": "stop",
+      "tok_in": 537,
+      "tok_out": 5,
+      "total_duration_ns": 260242900
+    },
+    {
+      "prompt_sha256": "f7954cddfe940ddc392d2995c4672bd0e5d405603955168ff58ba5e49559b4f5",
+      "done_reason": "stop",
+      "tok_in": 624,
+      "tok_out": 44,
+      "total_duration_ns": 1064688900
+    },
+    {
+      "prompt_sha256": "880da314b7ea728fc07b067d807f3767085edafab70b9c2ab2a4205a6024cc7d",
+      "done_reason": "stop",
+      "tok_in": 849,
+      "tok_out": 5,
+      "total_duration_ns": 346280200
+    },
+    {
+      "prompt_sha256": "48a53314bfc101231252c297d060cfe343748e8f8c31f80148e5dd5b9dcab588",
+      "done_reason": "stop",
+      "tok_in": 936,
+      "tok_out": 57,
+      "total_duration_ns": 1491088800
+    },
+    {
+      "prompt_sha256": "835453252a2898255a214dfda7d7bb3ebc66284748c0db4d24244be120cb8430",
+      "done_reason": "stop",
+      "tok_in": 1619,
+      "tok_out": 5,
+      "total_duration_ns": 617669600
+    },
+    {
+      "prompt_sha256": "a1effd85eee1e3325cbe9d4ca5981a40eb61f76035a0c0302a03f3f1981094b1",
+      "done_reason": "stop",
+      "tok_in": 1706,
+      "tok_out": 52,
+      "total_duration_ns": 1506724700
+    }
+  ]
+}

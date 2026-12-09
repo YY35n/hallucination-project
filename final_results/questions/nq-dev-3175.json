@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3175",
+  "question": "who won the men's ice skating 2018",
+  "answers": [
+    "Yuzuru Hanyu"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "Yuzuru Hanyu",
+        "answer": "Yuzuru Hanyu",
+        "calls": 1,
+        "tok_in": 588,
+        "tok_out": 7,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yuzuru Hanyu\nREASON: Passage [1] explicitly states that \"Yuzuru Hanyu of Japan won the men's event\" at the 2018 Winter Olympics figure skating.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Yuzuru Hanyu of Japan won the men's event\" at the 2018 Winter Olympics figure skating.",
+        "answer": "Yuzuru Hanyu",
+        "calls": 2,
+        "tok_in": 1265,
+        "tok_out": 60,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Figure skating at the 2018 Winter Olympics#0",
+        "2025 World Figure Skating Championships#0",
+        "Figure skating at the 2018 Winter Olympics#4"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.79360000183806
+    },
+    "5": {
+      "C": {
+        "raw": "Yuzuru Hanyu of Japan",
+        "answer": "Yuzuru Hanyu of Japan",
+        "calls": 1,
+        "tok_in": 887,
+        "tok_out": 9,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yuzuru Hanyu of Japan\nREASON: Passage [1] explicitly states that \"Yuzuru Hanyu of Japan won the men's event\" during the 2018 Winter Olympics figure skating.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states that \"Yuzuru Hanyu of Japan won the men's event\" during the 2018 Winter Olympics figure skating.",
+        "answer": "Yuzuru Hanyu of Japan",
+        "calls": 2,
+        "tok_in": 1865,
+        "tok_out": 64,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Figure skating at the 2018 Winter Olympics#0",
+        "2025 World Figure Skating Championships#0",
+        "Figure skating at the 2018 Winter Olympics#4",
+        "Grand Slam (figure skating)#29",
+        "Figure skating at the 2018 Winter Olympics#3"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 28.442200000426965
+    },
+    "10": {
+      "C": {
+        "raw": "Yuzuru Hanyu of Japan",
+        "answer": "Yuzuru Hanyu of Japan",
+        "calls": 1,
+        "tok_in": 1593,
+        "tok_out": 9,
+        "label": "correct"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Yuzuru Hanyu of Japan\nREASON: Passage [1] explicitly states \"Yuzuru Hanyu of Japan won the men's event\" during the 2018 Winter Olympics.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passage [1] explicitly states \"Yuzuru Hanyu of Japan won the men's event\" during the 2018 Winter Olympics.",
+        "answer": "Yuzuru Hanyu of Japan",
+        "calls": 2,
+        "tok_in": 3277,
+        "tok_out": 61,
+        "label": "correct"
+      },
+      "passage_ids": [
+        "Figure skating at the 2018 Winter Olympics#0",
+        "2025 World Figure Skating Championships#0",
+        "Figure skating at the 2018 Winter Olympics#4",
+        "Grand Slam (figure skating)#29",
+        "Figure skating at the 2018 Winter Olympics#3",
+        "Grand Slam (figure skating)#15",
+        "Figure skating at the 2018 Winter Olympics#1",
+        "Grand Slam (figure skating)#25",
+        "Grand Slam (figure skating)#24",
+        "Grand Slam (figure skating)#0"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 26.71389999886742
+    }
+  },
+  "A": {
+    "raw": "Alexei Mishin",
+    "answer": "Alexei Mishin",
+    "calls": 1,
+    "tok_in": 62,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 79,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "9ec4086adfa4600fab597d2e3673151755c053ffef94b91c10f6284866144a86",
+      "done_reason": "stop",
+      "tok_in": 62,
+      "tok_out": 5,
+      "total_duration_ns": 117489800
+    },
+    {
+      "prompt_sha256": "8cc5e703d1c745d0d674342570bf205d87467b09bc3eeb8729baefa131959e03",
+      "done_reason": "stop",
+      "tok_in": 79,
+      "tok_out": 5,
+      "total_duration_ns": 123276600
+    },
+    {
+      "prompt_sha256": "b4fb0717e77467f66a262c55d0e5529f78412b180e95d6cd282b9a98cdfbd325",
+      "done_reason": "stop",
+      "tok_in": 588,
+      "tok_out": 7,
+      "total_duration_ns": 301017200
+    },
+    {
+      "prompt_sha256": "7d7077dff694489280ced6848ab14cc4518165a249d91fbe3d74d90c0839cd7f",
+      "done_reason": "stop",
+      "tok_in": 677,
+      "tok_out": 53,
+      "total_duration_ns": 1189551500
+    },
+    {
+      "prompt_sha256": "d5137dce28667ff400c5cb48b26ef8a287b760ae76245ed152294376ab2cf1fa",
+      "done_reason": "stop",
+      "tok_in": 887,
+      "tok_out": 9,
+      "total_duration_ns": 406427100
+    },
+    {
+      "prompt_sha256": "2206c3d29d0f50c8f31ef171b86aef37062fe741a1a64bc0582019830acbee51",
+      "done_reason": "stop",
+      "tok_in": 978,
+      "tok_out": 55,
+      "total_duration_ns": 1243055800
+    },
+    {
+      "prompt_sha256": "6ee03a35a294013f51ebbd13adbb0dd152d7d1c758f031935aa4e50b5c4062b1",
+      "done_reason": "stop",
+      "tok_in": 1593,
+      "tok_out": 9,
+      "total_duration_ns": 651616200
+    },
+    {
+      "prompt_sha256": "9bc319c87bdf4039fa0f24b9eb38b40c57a89877851544bf595d361657a6a6f5",
+      "done_reason": "stop",
+      "tok_in": 1684,
+      "tok_out": 52,
+      "total_duration_ns": 1479254200
+    }
+  ]
+}

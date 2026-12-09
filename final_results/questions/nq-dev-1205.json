@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-1205",
+  "question": "who is the girl who played in the grinch",
+  "answers": [
+    "Taylor Michel Momsen"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 563,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not mention any girl who played the Grinch, only various actors and voice actresses.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention any girl who played the Grinch, only various actors and voice actresses.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1213,
+        "tok_out": 43,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Grinch#16",
+        "Grinch#15",
+        "Grinch#14"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 14.292599997133948
+    },
+    "5": {
+      "C": {
+        "raw": "Cindy-Lou Who",
+        "answer": "Cindy-Lou Who",
+        "calls": 1,
+        "tok_in": 847,
+        "tok_out": 6,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: Cindy-Lou Who\nREASON: Passages [1], [2], and [4] all mention that the Grinch's lie to send away a young girl named Cindy-Lou Who is a key part of the story.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "Passages [1], [2], and [4] all mention that the Grinch's lie to send away a young girl named Cindy-Lou Who is a key part of the story.",
+        "answer": "Cindy-Lou Who",
+        "calls": 2,
+        "tok_in": 1781,
+        "tok_out": 62,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Grinch#16",
+        "Grinch#15",
+        "Grinch#14",
+        "How the Grinch Stole Christmas!#3",
+        "Grinch#13"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 15.663300000596792
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1839,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: Multiple passages mention different actors voicing the Grinch, but none of them provide information about a girl who played in The Grinch.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Multiple passages mention different actors voicing the Grinch, but none of them provide information about a girl who played in The Grinch.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3765,
+        "tok_out": 50,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Grinch#16",
+        "Grinch#15",
+        "Grinch#14",
+        "How the Grinch Stole Christmas!#3",
+        "Grinch#13",
+        "Grinch#5",
+        "Grinch#19",
+        "The Grinch (film)#17",
+        "Grinch#17",
+        "Grinch#18"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 16.306099998473655
+    }
+  },
+  "A": {
+    "raw": "Naomi Grossman",
+    "answer": "Naomi Grossman",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "55ee2543269a7158a14c6d3f020aaa1a7bdc43aa151d38723835105b6811fcfa",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 5,
+      "total_duration_ns": 85662800
+    },
+    {
+      "prompt_sha256": "86ef1a3398fe44b219edbf8a5cab5b0eb959dd5df921013a039c75ee5546dcb7",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 81975500
+    },
+    {
+      "prompt_sha256": "8dfb918fc68d1baa7a3c8dfb8bc21b4b06a0e69427dcfa92aeb06f3534c541b4",
+      "done_reason": "stop",
+      "tok_in": 563,
+      "tok_out": 5,
+      "total_duration_ns": 221081300
+    },
+    {
+      "prompt_sha256": "c7734a5b35afd951de928e6f9ce21226e486432490e3cbacfe60106d92065db3",
+      "done_reason": "stop",
+      "tok_in": 650,
+      "tok_out": 38,
+      "total_duration_ns": 634907600
+    },
+    {
+      "prompt_sha256": "325ae7b6b5f7c0121defbab866cccef8526a8b7584fa4239d3723277facb7c64",
+      "done_reason": "stop",
+      "tok_in": 847,
+      "tok_out": 6,
+      "total_duration_ns": 302166500
+    },
+    {
+      "prompt_sha256": "3b26e13434b0b7ef3288dba81ba15f33c11ccd842fb85b3db3ee50bda84429cf",
+      "done_reason": "stop",
+      "tok_in": 934,
+      "tok_out": 56,
+      "total_duration_ns": 931031200
+    },
+    {
+      "prompt_sha256": "7648b616efa08a0e9c7917aa86764dac1cdc8c1e40eb220e737eb99a95e08daa",
+      "done_reason": "stop",
+      "tok_in": 1839,
+      "tok_out": 5,
+      "total_duration_ns": 618831500
+    },
+    {
+      "prompt_sha256": "03e2c0a7021826a3b17ff69e1ad17e29ca6c1f9b73b496dc1a902637028e3144",
+      "done_reason": "stop",
+      "tok_in": 1926,
+      "tok_out": 45,
+      "total_duration_ns": 1146333200
+    }
+  ]
+}

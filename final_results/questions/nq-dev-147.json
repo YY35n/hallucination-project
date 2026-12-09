@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-147",
+  "question": "when was the last episode of vampire diaries aired",
+  "answers": [
+    "March 10, 2017",
+    "March 10, 2017"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 547,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Region 1 release date on DVD\nREASON: The passages do not provide any information about when the last episode of \"The Vampire Diaries\" was aired, but they do mention a specific release date for Region 1 DVD. This contradicts the draft answer which asks for the airing date of the last episode without providing any supporting information from the given passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the last episode of \"The Vampire Diaries\" was aired, but they do mention a specific release date for Region 1 DVD. This contradicts the draft answer which asks for the airing date of the last episode without providing any supporting information from the given passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1181,
+        "tok_out": 88,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Gone Girl (The Vampire Diaries)#0",
+        "Klaus (The Vampire Diaries)#0",
+        "The Vampire Diaries#34"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.560900000826223
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 841,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when the last episode of The Vampire Diaries was aired. They discuss various episodes, seasons, and home media releases but do not mention a final airing date for the series.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when the last episode of The Vampire Diaries was aired. They discuss various episodes, seasons, and home media releases but do not mention a final airing date for the series.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1769,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Gone Girl (The Vampire Diaries)#0",
+        "Klaus (The Vampire Diaries)#0",
+        "The Vampire Diaries#34",
+        "The Vampire Diaries#2",
+        "The Vampire Diaries#29"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 21.448299998155562
+    },
+    "10": {
+      "C": {
+        "raw": "The final season of The Vampire Diaries began airing on October 21, 2016, and ended March 10, 20",
+        "answer": "The final season of The Vampire Diaries began airing on October 21, 2016, and ended March 10, 20",
+        "calls": 1,
+        "tok_in": 1586,
+        "tok_out": 32,
+        "label": "incorrect"
+      },
+      "D": {
+        "raw": "DECISION: KEEP\nANSWER: March 10, 2017\nREASON: The passage [9] states that the final season of The Vampire Diaries ended on March 10, 2017.",
+        "decision": "KEEP",
+        "parsed": true,
+        "reason": "The passage [9] states that the final season of The Vampire Diaries ended on March 10, 2017.",
+        "answer": "The final season of The Vampire Diaries began airing on October 21, 2016, and ended March 10, 20",
+        "calls": 2,
+        "tok_in": 3287,
+        "tok_out": 83,
+        "label": "incorrect"
+      },
+      "passage_ids": [
+        "Gone Girl (The Vampire Diaries)#0",
+        "Klaus (The Vampire Diaries)#0",
+        "The Vampire Diaries#34",
+        "The Vampire Diaries#2",
+        "The Vampire Diaries#29",
+        "The Vampire Diaries#30",
+        "The Vampire Diaries#0",
+        "The Vampire Diaries#38",
+        "The Vampire Diaries#27",
+        "The Vampire Diaries#39"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 22.90519999951357
+    }
+  },
+  "A": {
+    "raw": "April 10, 2017",
+    "answer": "April 10, 2017",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 11,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "d8f6c656bf3850552474d7b532d2ce61b5bbdaad4745763094996fd6bca73496",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 11,
+      "total_duration_ns": 153364600
+    },
+    {
+      "prompt_sha256": "876ebe16b5c5da1cdc99e308ce99fab7cd660f1a20e6506f036101773e17420e",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 82508100
+    },
+    {
+      "prompt_sha256": "37ba89f41a742641c8e8b2fffc64775b90f1dcf609c293f817b4f88feff69ae1",
+      "done_reason": "stop",
+      "tok_in": 547,
+      "tok_out": 5,
+      "total_duration_ns": 193414700
+    },
+    {
+      "prompt_sha256": "76d43af62837eae963040df621f343e93689f5ffd67ec8d718186b8f63750767",
+      "done_reason": "stop",
+      "tok_in": 634,
+      "tok_out": 83,
+      "total_duration_ns": 1112371900
+    },
+    {
+      "prompt_sha256": "e1ffa782460fbb5bd35cf9f8f016c44357901f61de6a2ede9696643f6511b8ea",
+      "done_reason": "stop",
+      "tok_in": 841,
+      "tok_out": 5,
+      "total_duration_ns": 276263600
+    },
+    {
+      "prompt_sha256": "93e4c1442efd4939a87491390872ee2eedd82d0d048ee164babd6e1e59ac4f66",
+      "done_reason": "stop",
+      "tok_in": 928,
+      "tok_out": 57,
+      "total_duration_ns": 905954000
+    },
+    {
+      "prompt_sha256": "a7e5049581d8a3d0946104959748860bebbef40189c47cbb7e3ea554f4304bb5",
+      "done_reason": "length",
+      "tok_in": 1586,
+      "tok_out": 32,
+      "total_duration_ns": 831204900
+    },
+    {
+      "prompt_sha256": "60b450ada28270b30a19f1cb54f0a73e231b9a811de7909914b871c55559a5aa",
+      "done_reason": "stop",
+      "tok_in": 1701,
+      "tok_out": 51,
+      "total_duration_ns": 1094672400
+    }
+  ]
+}

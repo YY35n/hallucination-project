@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-421",
+  "question": "when did skiing halfpipe become an olympic event",
+  "answers": [
+    "2014"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 482,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not mention or provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and medalists but do not address the introduction of skiing halfpipe as a competition.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not mention or provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and medalists but do not address the introduction of skiing halfpipe as a competition.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1051,
+        "tok_out": 61,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#59",
+        "Australia at the Winter Olympics#4",
+        "Winter Olympic Games#87"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 22.148899999592686
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 785,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and athletes but do not mention the introduction of halfpipe as a competition.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and athletes but do not mention the introduction of halfpipe as a competition.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1657,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#59",
+        "Australia at the Winter Olympics#4",
+        "Winter Olympic Games#87",
+        "Australia at the Winter Olympics#42",
+        "Australia at the Winter Olympics#3"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.522100000467617
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1533,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and athletes but do not specify the timeline for the introduction of specific sports or disciplines into the Olympics.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about when skiing halfpipe became an Olympic event. They discuss various Winter Olympics events and athletes but do not specify the timeline for the introduction of specific sports or disciplines into the Olympics.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3153,
+        "tok_out": 62,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Winter Olympic Games#59",
+        "Australia at the Winter Olympics#4",
+        "Winter Olympic Games#87",
+        "Australia at the Winter Olympics#42",
+        "Australia at the Winter Olympics#3",
+        "Chloe Kim#7",
+        "Chloe Kim#0",
+        "Winter Olympic Games#1",
+        "Australia at the Winter Olympics#75",
+        "Winter Olympic Games#86"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 24.597400002676295
+    }
+  },
+  "A": {
+    "raw": "2006 Milan Winter Olympics",
+    "answer": "2006 Milan Winter Olympics",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 8,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "2014",
+    "answer": "2014",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "correct"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "fb0abf999651ae5269c49171752d709535bbb905b0b61df80eb9146b53005fc0",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 8,
+      "total_duration_ns": 120800500
+    },
+    {
+      "prompt_sha256": "4e0b177ae1f9f928265a3ab2dca3dfe6ec089c302d0780e801f74934475bb4d3",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 82964100
+    },
+    {
+      "prompt_sha256": "b0ae4aee5ff0d083b8cf4f68032d5c37f3c7235086c8175eac7aaa781bdf4e67",
+      "done_reason": "stop",
+      "tok_in": 482,
+      "tok_out": 5,
+      "total_duration_ns": 175114100
+    },
+    {
+      "prompt_sha256": "6dcf2370f4ad0043dad874c02ba78cf1d75a9fe546a20710fedb4411b8b6f88b",
+      "done_reason": "stop",
+      "tok_in": 569,
+      "tok_out": 56,
+      "total_duration_ns": 848710700
+    },
+    {
+      "prompt_sha256": "71cf1124edd43f16c29cf40d81bb038a467af913c543c010611c22334465afb1",
+      "done_reason": "stop",
+      "tok_in": 785,
+      "tok_out": 5,
+      "total_duration_ns": 273016500
+    },
+    {
+      "prompt_sha256": "eb9706f83a14c39d70ea44399bf521df9bb19d48a5caa5bbd1c73f339805bcec",
+      "done_reason": "stop",
+      "tok_in": 872,
+      "tok_out": 52,
+      "total_duration_ns": 928105500
+    },
+    {
+      "prompt_sha256": "30b99daced664bdc93e091602f60c7c26ddd408ad8cb473c4aa21548cc88d08a",
+      "done_reason": "stop",
+      "tok_in": 1533,
+      "tok_out": 5,
+      "total_duration_ns": 537293100
+    },
+    {
+      "prompt_sha256": "9f1008e3b7250ddfa04a6c3a9ec6f1cba5e38e443634653b04c62271d3fe3ac1",
+      "done_reason": "stop",
+      "tok_in": 1620,
+      "tok_out": 57,
+      "total_duration_ns": 1272156900
+    }
+  ]
+}

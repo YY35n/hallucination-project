@@ -1,0 +1,179 @@
+{
+  "qid": "nq-dev-2749",
+  "question": "where does the saskatchewan river start and end",
+  "answers": [
+    "central Saskatchewan",
+    "the Hudson Bay",
+    "Saskatchewan River Forks, Saskatchewan",
+    "Saskatchewan Glacier, Alberta"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 584,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: I don't know\nREASON: The passages do not provide information about the start and end points of the Saskatchewan River. They discuss highways in Saskatchewan, but do not mention any river or its geographical features.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide information about the start and end points of the Saskatchewan River. They discuss highways in Saskatchewan, but do not mention any river or its geographical features.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1255,
+        "tok_out": 57,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Reindeer Lake#1",
+        "List of Saskatchewan municipal roads (700–799)#52",
+        "List of Saskatchewan municipal roads (700–799)#51"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.00969999769586
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 980,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages do not provide information about where the Saskatchewan River starts and ends.\nREASON: The given Wikipedia passages are related to Saskatchewan municipal roads and historical sites, but they do not contain any information about the geographical features of the Saskatchewan River.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The given Wikipedia passages are related to Saskatchewan municipal roads and historical sites, but they do not contain any information about the geographical features of the Saskatchewan River.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2047,
+        "tok_out": 63,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Reindeer Lake#1",
+        "List of Saskatchewan municipal roads (700–799)#52",
+        "List of Saskatchewan municipal roads (700–799)#51",
+        "List of Saskatchewan municipal roads (700–799)#50",
+        "List of Saskatchewan municipal roads (700–799)#16"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.671999998536194
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1776,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages do not provide information about where the Saskatchewan River starts and ends.\nREASON: The given Wikipedia passages are related to various Saskatchewan municipal roads, historical sites, and television shows, but none of them contain information about the start or end points of the Saskatchewan River.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The given Wikipedia passages are related to various Saskatchewan municipal roads, historical sites, and television shows, but none of them contain information about the start or end points of the Saskatchewan River.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3639,
+        "tok_out": 69,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Reindeer Lake#1",
+        "List of Saskatchewan municipal roads (700–799)#52",
+        "List of Saskatchewan municipal roads (700–799)#51",
+        "List of Saskatchewan municipal roads (700–799)#50",
+        "List of Saskatchewan municipal roads (700–799)#16",
+        "Corner Gas#3",
+        "List of Saskatchewan municipal roads (700–799)#31",
+        "List of Saskatchewan municipal roads (700–799)#8",
+        "Corner Gas#33",
+        "List of Saskatchewan municipal roads (700–799)#53"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.12609999999404
+    }
+  },
+  "A": {
+    "raw": "Starts in Saskatchewan, ends in Hudson Bay",
+    "answer": "Starts in Saskatchewan, ends in Hudson Bay",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 10,
+    "label": "correct"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "f56a3933148e47978f77636cd4c73d27a6a7479e32e5f54c4bb4fb56d116f649",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 10,
+      "total_duration_ns": 205892700
+    },
+    {
+      "prompt_sha256": "ebf58d3a435c02d6339525eda4e3c308fead2f28edfbaad0cc478987523873e6",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 112329400
+    },
+    {
+      "prompt_sha256": "b7f266bb48602591ed78962080e836d677665ca27637e00e1a825c8f11687c2a",
+      "done_reason": "stop",
+      "tok_in": 584,
+      "tok_out": 5,
+      "total_duration_ns": 264696200
+    },
+    {
+      "prompt_sha256": "0bdfb17ac5b27475ad1db4a3e60f75ff7b0d0130ea09fbcf05a9b024a8963789",
+      "done_reason": "stop",
+      "tok_in": 671,
+      "tok_out": 52,
+      "total_duration_ns": 1156580000
+    },
+    {
+      "prompt_sha256": "a699f39f626662af60147f985fc762a4fb03c6bdc75fe041880b112dbf452cd0",
+      "done_reason": "stop",
+      "tok_in": 980,
+      "tok_out": 5,
+      "total_duration_ns": 394411100
+    },
+    {
+      "prompt_sha256": "e51b9648270257aee1461cf836dcb91aec0ae7f18f230f83503ad0da20f91734",
+      "done_reason": "stop",
+      "tok_in": 1067,
+      "tok_out": 58,
+      "total_duration_ns": 1407362300
+    },
+    {
+      "prompt_sha256": "35b0bacf9f21652184ed03256025c600d1f1b5c6d3e7d3bb8e1641552473bc5e",
+      "done_reason": "stop",
+      "tok_in": 1776,
+      "tok_out": 5,
+      "total_duration_ns": 664186000
+    },
+    {
+      "prompt_sha256": "daef104b874361f88e87d017ff41a0fc14299712cc541b6bc17c3424a866d536",
+      "done_reason": "stop",
+      "tok_in": 1863,
+      "tok_out": 64,
+      "total_duration_ns": 1819962500
+    }
+  ]
+}

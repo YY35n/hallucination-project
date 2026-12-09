@@ -1,0 +1,177 @@
+{
+  "qid": "nq-dev-278",
+  "question": "when did mcgee became a regular on ncis",
+  "answers": [
+    "in season two",
+    "season two"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 525,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: not provided by passages\nREASON: Passages [1] and [2] do not provide information about when McGee became a regular character on NCIS. Passage [1] discusses McGee's interactions with Grace, but does not mention his status as a regular character. Passage [2] states that McGee becomes a regular character at the end of season two, but this is not confirmed by passage [1].",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [2] do not provide information about when McGee became a regular character on NCIS. Passage [1] discusses McGee's interactions with Grace, but does not mention his status as a regular character. Passage [2] states that McGee becomes a regular character at the end of season two, but this is not confirmed by passage [1].",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1137,
+        "tok_out": 100,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of NCIS characters#161",
+        "List of NCIS characters#35",
+        "List of NCIS characters#239"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 20.585599999321857
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 812,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: not provided in passages\nREASON: Passages [1] and [2] do not provide information about when McGee became a regular character on NCIS. Passage [1] discusses McGee's interactions with Grace, but does not mention his status as a regular character. Passage [2] states that he becomes a regular character at the end of season two, but this is not confirmed by other passages.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passages [1] and [2] do not provide information about when McGee became a regular character on NCIS. Passage [1] discusses McGee's interactions with Grace, but does not mention his status as a regular character. Passage [2] states that he becomes a regular character at the end of season two, but this is not confirmed by other passages.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1711,
+        "tok_out": 98,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of NCIS characters#161",
+        "List of NCIS characters#35",
+        "List of NCIS characters#239",
+        "List of NCIS characters#180",
+        "List of NCIS characters#182"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 18.634200001542922
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1541,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: The passages contradict each other regarding when McGee became a regular character on NCIS.\nREASON: Passage [1] mentions that McGee becomes a regular character in the episode \"See No Evil\", which is part of season 2. However, passage [3] states that John McGee (Timothy's father) appears in \"Squall\" and passes away in \"House Rules\". This suggests that Timothy McGee was",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] mentions that McGee becomes a regular character in the episode \"See No Evil\", which is part of season 2. However, passage [3] states that John McGee (Timothy's father) appears in \"Squall\" and passes away in \"House Rules\". This suggests that Timothy McGee was",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 3169,
+        "tok_out": 101,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "List of NCIS characters#161",
+        "List of NCIS characters#35",
+        "List of NCIS characters#239",
+        "List of NCIS characters#180",
+        "List of NCIS characters#182",
+        "List of NCIS characters#183",
+        "List of NCIS characters#179",
+        "List of NCIS characters#6",
+        "List of NCIS characters#37",
+        "List of NCIS: Los Angeles characters#133"
+      ],
+      "gold_in_topk": true,
+      "retrieval_ms": 19.24160000271513
+    }
+  },
+  "A": {
+    "raw": "2015",
+    "answer": "2015",
+    "calls": 1,
+    "tok_in": 60,
+    "tok_out": 5,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 77,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "0adbdcfb94d57861ce298d0b86e4ae40f38bcdef409169aed7a801f4dee856e9",
+      "done_reason": "stop",
+      "tok_in": 60,
+      "tok_out": 5,
+      "total_duration_ns": 94993500
+    },
+    {
+      "prompt_sha256": "c4117f0fe87b6e2552a466e9f97391d880543bcb2371aadc2c4f2f9a1f504052",
+      "done_reason": "stop",
+      "tok_in": 77,
+      "tok_out": 5,
+      "total_duration_ns": 89873200
+    },
+    {
+      "prompt_sha256": "f8619434332444968a58956ee8fa08bc4cf5d81af3d57d18f02c4f29e42e3896",
+      "done_reason": "stop",
+      "tok_in": 525,
+      "tok_out": 5,
+      "total_duration_ns": 214729900
+    },
+    {
+      "prompt_sha256": "9566bc62edeeea6a17925ea30d1d389f3fa6c59502748b06dcc1a38a1f90eb4f",
+      "done_reason": "stop",
+      "tok_in": 612,
+      "tok_out": 95,
+      "total_duration_ns": 1333945700
+    },
+    {
+      "prompt_sha256": "eb30e3c96ffbbe2283c258944332de715dff7f56b76720649caf58fbfccd33b5",
+      "done_reason": "stop",
+      "tok_in": 812,
+      "tok_out": 5,
+      "total_duration_ns": 290313200
+    },
+    {
+      "prompt_sha256": "fc1f9c192612ca756ce49b3a47d4a1dcee8a50c859cd386fcebeb3aae932ca8f",
+      "done_reason": "stop",
+      "tok_in": 899,
+      "tok_out": 93,
+      "total_duration_ns": 1396103400
+    },
+    {
+      "prompt_sha256": "89dbe96c0090112a58b7c90bea4bd80981cc417152b1c1cff878b445c21e6c77",
+      "done_reason": "stop",
+      "tok_in": 1541,
+      "tok_out": 5,
+      "total_duration_ns": 545279000
+    },
+    {
+      "prompt_sha256": "8b316c68b2ab956e56c9b66972d65e4baeb55d78ec25580db7c75c58dd1087e5",
+      "done_reason": "length",
+      "tok_in": 1628,
+      "tok_out": 96,
+      "total_duration_ns": 1730443100
+    }
+  ]
+}

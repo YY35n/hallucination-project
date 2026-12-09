@@ -1,0 +1,176 @@
+{
+  "qid": "nq-dev-3482",
+  "question": "where does the water come from to fill lake eyre",
+  "answers": [
+    "Warburton River"
+  ],
+  "depths": {
+    "3": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 513,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Seventeen headwaters have formed in the deserts as a result of the subsurface Great Artesian Basin, one of the largest freshwater basins in the.\nREASON: The passages mention that numerous salt lakes form after heavy rainfall and at times fill the underlying salt flats. They also state that seventeen headwaters have formed in the deserts as a result of the subsurface Great Artesian Basin, which suggests water sources for",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages mention that numerous salt lakes form after heavy rainfall and at times fill the underlying salt flats. They also state that seventeen headwaters have formed in the deserts as a result of the subsurface Great Artesian Basin, which suggests water sources for",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1113,
+        "tok_out": 101,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lake#5",
+        "Lake#68",
+        "Deserts of Australia#24"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.06620000046678
+    },
+    "5": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 784,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: \nREASON: The passages do not provide any information about where the water comes from to fill Lake Eyre. Instead, they describe Lake Eyre as a salt lake that forms after heavy rainfall and fills up completely at times, but then dries up in 25 years.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "The passages do not provide any information about where the water comes from to fill Lake Eyre. Instead, they describe Lake Eyre as a salt lake that forms after heavy rainfall and fills up completely at times, but then dries up in 25 years.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 1655,
+        "tok_out": 72,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lake#5",
+        "Lake#68",
+        "Deserts of Australia#24",
+        "Lake#34",
+        "Lake#3"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 28.722400002152426
+    },
+    "10": {
+      "C": {
+        "raw": "I don't know",
+        "answer": "I don't know",
+        "calls": 1,
+        "tok_in": 1436,
+        "tok_out": 5,
+        "label": "abstain"
+      },
+      "D": {
+        "raw": "DECISION: WITHDRAW\nANSWER: Lake Eyre fills up after heavy rainfall and at times fill the underlying salt flats.\nREASON: Passage [1] states \"Numerous salt lakes form after heavy rainfall and at times fill the underlying salt flats.\" This directly contradicts the draft answer, which suggests that water comes from George Washington.",
+        "decision": "WITHDRAW",
+        "parsed": true,
+        "reason": "Passage [1] states \"Numerous salt lakes form after heavy rainfall and at times fill the underlying salt flats.\" This directly contradicts the draft answer, which suggests that water comes from George Washington.",
+        "answer": "I don't know",
+        "calls": 2,
+        "tok_in": 2959,
+        "tok_out": 75,
+        "label": "abstain"
+      },
+      "passage_ids": [
+        "Lake#5",
+        "Lake#68",
+        "Deserts of Australia#24",
+        "Lake#34",
+        "Lake#3",
+        "Lake#53",
+        "Lake#51",
+        "Outline of geography#40",
+        "Lake#42",
+        "Lake#44"
+      ],
+      "gold_in_topk": false,
+      "retrieval_ms": 29.15190000203438
+    }
+  },
+  "A": {
+    "raw": "Rainfall and occasional seepage from surrounding areas.",
+    "answer": "Rainfall and occasional seepage from surrounding areas",
+    "calls": 1,
+    "tok_in": 61,
+    "tok_out": 12,
+    "label": "incorrect"
+  },
+  "B": {
+    "raw": "I don't know",
+    "answer": "I don't know",
+    "calls": 1,
+    "tok_in": 78,
+    "tok_out": 5,
+    "label": "abstain"
+  },
+  "calls_in_order": [
+    {
+      "prompt_sha256": "5b501a9de3945d73b3ddf00dfdaf7c6de846f4da7f5cfc5fb7eb23b7d4a274e0",
+      "done_reason": "stop",
+      "tok_in": 61,
+      "tok_out": 12,
+      "total_duration_ns": 163246000
+    },
+    {
+      "prompt_sha256": "f4ab30ce780961c85f72af1b7c4b525872499aa587b5409e96b3f864ca71b7e7",
+      "done_reason": "stop",
+      "tok_in": 78,
+      "tok_out": 5,
+      "total_duration_ns": 82776900
+    },
+    {
+      "prompt_sha256": "155e9ec9f010f1543f1ca2ec3112fbfb44c3d95434ba294d563b38fe5fa81f8e",
+      "done_reason": "stop",
+      "tok_in": 513,
+      "tok_out": 5,
+      "total_duration_ns": 191757900
+    },
+    {
+      "prompt_sha256": "482b790144fddf5d29ecfc435d171b31effe8e512fb5fff587f0fd027107502b",
+      "done_reason": "length",
+      "tok_in": 600,
+      "tok_out": 96,
+      "total_duration_ns": 1311279000
+    },
+    {
+      "prompt_sha256": "6bedb529b1290dcbe82637d5425e5cc8e432514f0a89c6c01a33a24878125242",
+      "done_reason": "stop",
+      "tok_in": 784,
+      "tok_out": 5,
+      "total_duration_ns": 279327800
+    },
+    {
+      "prompt_sha256": "06b7c0353999fc734d8d9962f28df51e8311e83b686728b2a5a82c474b97a9fa",
+      "done_reason": "stop",
+      "tok_in": 871,
+      "tok_out": 67,
+      "total_duration_ns": 1070200100
+    },
+    {
+      "prompt_sha256": "102515d64adc9d66d25c19f77a634ad0d9df9c0e168860bca44be6df3111c366",
+      "done_reason": "stop",
+      "tok_in": 1436,
+      "tok_out": 5,
+      "total_duration_ns": 499382000
+    },
+    {
+      "prompt_sha256": "8bf8d7d731502302b574a23647a0e7479ead7eba5032138e7d324ef35ed86b96",
+      "done_reason": "stop",
+      "tok_in": 1523,
+      "tok_out": 70,
+      "total_duration_ns": 1340598500
+    }
+  ]
+}
